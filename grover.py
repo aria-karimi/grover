@@ -18,20 +18,33 @@ class GroverExperiment(QuantumCircuit):
         self.measurementShots = measurementShots
         self.numQubits = ceil(log2(searchSpaceSize)) + 1    # one extra qubit for the unitary oracle
         super().__init__(
-            QuantumRegister(self.numQubits),        # one quantum register for the qubits
-            ClassicalRegister(self.numQubits-1),    # one classical register for the measurement
+            QuantumRegister(    # one quantum register for the qubits
+                self.numQubits,
+                name="q"
+            ),
+            ClassicalRegister(  # one classical register for the measurement
+                self.numQubits-1,
+                name="c"
+            ),
             name = f"""
             GroverExperiment_
             N:{searchSpaceSize}_
             i:{markedItem}_
             k:{groverIteration}_
             s:{measurementShots}
-            """.replace("\n", "")
+            """.replace("\n", "").replace(" ", "")
         )
 
     def run(self):
-        simulator = AerSimulator()
-        self.buildCircuit()
+        if not self.data:  # if the circuit has not been built, build it
+            self.buildCircuit()
+        simulator = AerSimulator(
+            # A different pseudorandom seed is generated for each simulation.
+            # This prevents identical measurement distributions from always producing
+            # identical counts due to reusing the same simulator seed.
+            # Set NumPy's random seed in the caller for reproducibility.
+            seed_simulator = np.random.randint(0, 2 ** 31)
+        )
         counts = simulator.run(self, shots=self.measurementShots).result().get_counts()
         statistics = {
             int(bits, 2): count / self.measurementShots
