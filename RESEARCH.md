@@ -1,0 +1,41 @@
+# Research Log
+
+This document records research progress, significant findings, methodological decisions, and limitations. Detailed experimental results are maintained in the corresponding directories under `Findings/`.
+
+## 2026-11-13 - Preliminary Investigation
+
+### Completed Work
+
+- Derived the theoretical success probability of Grover's algorithm.
+- Implemented the oracle and diffusion operators using unitary transformations.
+- Conducted ideal simulations for N = 4 and N = 8 with 1000 shots.
+- Calculated 95% Wilson confidence intervals.
+- Presented the preliminary results.
+
+### Findings
+
+- For N = 4, one Grover iteration achieved a measured success probability of 100%, matching the theoretical prediction.
+- For N = 8, two iterations achieved a measured success probability of 94.2%, compared with the theoretical prediction of 94.53%.
+- All nine theoretical probabilities fell within their corresponding 95% Wilson confidence intervals.
+- Continuing iterations beyond the first optimum can reduce the success probability, consistent with amplitude amplification theory.
+
+### Limitations
+
+- Only two search-space sizes were investigated.
+- Only one measurement shot count was used.
+- Noise and implementation costs were not considered.
+- Complete raw measurement counts were not retained.
+- The iteration sweep was based on the asymptotic optimum.
+
+## Remaining Work
+
+- [ ] Establish the theoretical baseline for all search-space sizes.
+- [ ] Refine and validate the circuit implementation.
+- [ ] Define the experimental configuration.
+- [ ] E1: Ideal search and theoretical validation.
+- [ ] E2: Finite-shot sampling.
+- [ ] E3: Noisy search.
+- [ ] E4: Classical and quantum resource accounting.
+- [ ] E5: Break-even analysis.
+- [ ] Final presentation.
+- [ ] Final report.
