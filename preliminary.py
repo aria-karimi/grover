@@ -3,10 +3,12 @@ from math import pi, sqrt, ceil, sin, asin
 from numpy.random import randint, seed
 from matplotlib import pyplot as plt
 from scipy.stats import binomtest
+from pathlib import Path
 
 N = [4, 8]          # search space sizes for preliminary results
 SHOTS = 1000        # number of measurement shots for preliminary results
 CONFIDENCE = 0.95   # confidence level for calclulating confidence intervals
+FIGURES_DIR = Path(__file__).resolve().parent / "Findings" / "Preliminary" / "Figures"
 seed(42)            # "Answer to the Ultimate Question of Life, the Universe, and Everything"
 
 def preliminary():
@@ -49,6 +51,7 @@ def preliminary():
     return results
 
 def plotResults(results):
+    FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     for n in N:
         K = list(range(ceil(2 * (pi / 4) * sqrt(n)) ))
         y = [results[(n, k)]["successRate"] * 100 for k in K]
@@ -114,7 +117,11 @@ def plotResults(results):
         plt.ylim(0, 115)
         plt.legend()
         plt.grid(axis="y", alpha=0.4)
-        plt.savefig(f"preliminaryResults_N{n}.png", dpi=300, bbox_inches="tight")
+        plt.savefig(
+            FIGURES_DIR / f"preliminaryResults_N{n}.png",
+            dpi=300,
+            bbox_inches="tight"
+        )
         plt.close()
 
 if __name__ == "__main__":
