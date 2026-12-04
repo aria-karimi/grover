@@ -1,8 +1,13 @@
-from qiskit import QuantumCircuit, QuantumRegister, ClassicalRegister
+from qiskit import QuantumCircuit, QuantumRegister, ClassicalRegister, transpile
 from qiskit.quantum_info import Operator
 from qiskit_aer import AerSimulator
 from math import log2, ceil
 import numpy as np
+from pathlib import Path
+import tomllib
+
+with open(Path(__file__).resolve().parent / "config.toml", "rb") as f:
+    config = tomllib.load(f)
 
 class GroverExperiment(QuantumCircuit):
     def __init__(
@@ -10,13 +15,15 @@ class GroverExperiment(QuantumCircuit):
             searchSpaceSize,
             markedItem,
             groverIteration,
-            measurementShots
+            measurementShots,
+            gateBased=False,
     ):
         self.searchSpaceSize = searchSpaceSize
         self.markedItem = markedItem
         self.groverIteration = groverIteration
         self.measurementShots = measurementShots
         self.numQubits = ceil(log2(searchSpaceSize)) + 1    # one extra qubit for the unitary oracle
+        self.gateBased = gateBased
         super().__init__(
             QuantumRegister(    # one quantum register for the qubits
                 self.numQubits,
@@ -35,22 +42,34 @@ class GroverExperiment(QuantumCircuit):
             """.replace("\n", "").replace(" ", "")
         )
 
-    def run(self):
-        if not self.data:  # if the circuit has not been built, build it
+    def run(self, seedSimulator = None, rawCounts=False):
+        if not self.data:
             self.buildCircuit()
-        simulator = AerSimulator(
-            # A different pseudorandom seed is generated for each simulation.
-            # This prevents identical measurement distributions from always producing
-            # identical counts due to reusing the same simulator seed.
-            # Set NumPy's random seed in the caller for reproducibility.
-            seed_simulator = np.random.randint(0, 2 ** 31)
+        if seedSimulator is None:
+            seedSimulator = int(np.random.randint(0, 2 ** 31))
+        simulator = AerSimulator(seed_simulator=seedSimulator)
+        basisGates = config["transpilation"]["basisGates"]
+        optimizationLevel = config["transpilation"]["optimizationLevel"]
+        seedTranspiler = config["transpilation"]["seed"]
+        circuit = self if not self.gateBased else transpile(
+            self,
+            basis_gates = basisGates,
+            optimization_level = optimizationLevel,
+            seed_transpiler = seedTranspiler
         )
-        counts = simulator.run(self, shots=self.measurementShots).result().get_counts()
-        statistics = {
-            int(bits, 2): count / self.measurementShots
+        counts = simulator.run(
+            circuit,
+            shots=self.measurementShots
+        ).result().get_counts()
+        counts = {
+            int(bits, 2): count
             for bits, count in counts.items()
         }
-        return statistics
+        return counts if rawCounts else {
+            # For compatibility with the preliminary study
+            item: count / self.measurementShots
+            for item, count in counts.items()
+        }
 
     def buildCircuit(self):
         if self.data:  # if the circuit has already been built, do not rebuild it
@@ -99,19 +118,31 @@ class GroverExperiment(QuantumCircuit):
         """
         Unitary transformation for the function f:
         f(x) = 1 if x = markedItem, f(x) = 0 otherwise.
+        Two implementations are provided: one using a gate-based approach,
+        and one using the unitary transformation method.
         """
-        def f(x):
-            return 1 if x == format(self.markedItem, f"0{self.numQubits-1}b") else 0
-        self.unitaryTransformation(f)
+        markedBitstring = format(self.markedItem, f"0{self.numQubits-1}b")
+        if self.gateBased:
+            self.flipAuxiliary(markedBitstring)
+        else:
+            def f(x):
+                return 1 if x == markedBitstring else 0
+            self.unitaryTransformation(f)
 
     def ug(self):
         """
         Unitary transformation for the function g:
         g(x) = 0 if x = |0...0>, g(x) = 1 otherwise.
+        Two implementations are provided: one using a gate-based approach,
+        and one using the unitary transformation method.
         """
-        def g(x):
-            return 0 if x == "0" * (self.numQubits - 1) else 1
-        self.unitaryTransformation(g)
+        if self.gateBased:
+            self.x(self.numQubits - 1)
+            self.flipAuxiliary("0" * (self.numQubits - 1))
+        else:
+            def g(x):
+                return 0 if x == "0" * (self.numQubits - 1) else 1
+            self.unitaryTransformation(g)
 
     def reflectionAboutTheMean(self):
         """Reflect the state about the mean."""
@@ -125,3 +156,19 @@ class GroverExperiment(QuantumCircuit):
         self.uf()   # phase inversion is the same operation as uf,
                     # given that the last qubit is initialized to |->.
                     # i.e. input: |psi> = |x>|->
+
+    def flipAuxiliary(self, bitstring: str):
+        """
+        Flip the auxiliary qubit if the search register matches bitstring.
+        This function is used to construct unitary transformations
+        for arbitrary functions f: {0,1}^n -> {0,1}.
+        """
+        zeroQubits = [i for i, bit in enumerate(bitstring) if bit == "0"]
+        if zeroQubits:
+            self.x(zeroQubits)
+        self.mcx(
+            list(range(self.numQubits - 1)),
+            self.numQubits - 1
+        )
+        if zeroQubits:
+            self.x(zeroQubits)

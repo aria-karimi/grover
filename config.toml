@@ -1,0 +1,17 @@
+[search]
+searchSpaceSizes = [4, 8, 16, 32]
+
+[measurement]
+shots = [100, 1000, 10000]
+confidenceLevel = 0.95
+
+[noise]
+depolarizingProbabilities = [0.0, 0.001, 0.01, 0.05]
+
+[simulation]
+seed = 42   # "Answer to the Ultimate Question of Life, the Universe, and Everything"
+
+[transpilation]
+basisGates = ["rz", "sx", "x", "cz"]    # IBM Heron conventional gate basis
+optimizationLevel = 0
+seed = 42   # "Answer to the Ultimate Question of Life, the Universe, and Everything"
