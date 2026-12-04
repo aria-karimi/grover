@@ -2,6 +2,13 @@
 
 This document records research progress, significant findings, methodological decisions, and limitations. Detailed experimental results are maintained in the corresponding directories under `Findings/`.
 
+## 2026-12-04 - Noise Model
+
+- Gate-level depolarizing noise is applied after physical single-qubit gates (X, SX) and two-qubit gates (CZ).
+- Virtual Z rotations (RZ) are assumed noiseless (McKay et al., 2017).
+- A common depolarization parameter p is used for both single-qubit and two-qubit channels to maintain a controlled single-parameter investigation and avoid arbitrary hardware-specific error ratios.
+- Additional noise mechanisms, including readout errors, thermal relaxation, crosstalk, and correlations between separate gate-error events, are excluded to isolate the effects of gate-level depolarization.
+
 ## 2026-11-13 - Preliminary Investigation
 
 ### Completed Work
@@ -29,9 +36,9 @@ This document records research progress, significant findings, methodological de
 
 ## Remaining Work
 
-- [ ] Establish the theoretical baseline for all search-space sizes.
-- [ ] Refine and validate the circuit implementation.
-- [ ] Define the experimental configuration.
+- [x] Establish the theoretical baseline for all search-space sizes.
+- [x] Refine and validate the circuit implementation.
+- [x] Define the experimental configuration.
 - [ ] E1: Ideal search and theoretical validation.
 - [ ] E2: Finite-shot sampling.
 - [ ] E3: Noisy search.

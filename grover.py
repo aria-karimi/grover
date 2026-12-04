@@ -1,4 +1,6 @@
 from qiskit import QuantumCircuit, QuantumRegister, ClassicalRegister, transpile
+from qiskit.circuit.library import get_standard_gate_name_mapping
+from qiskit_aer.noise import NoiseModel, depolarizing_error
 from qiskit.quantum_info import Operator
 from qiskit_aer import AerSimulator
 from math import log2, ceil
@@ -8,6 +10,23 @@ import tomllib
 
 with open(Path(__file__).resolve().parent / "config.toml", "rb") as f:
     config = tomllib.load(f)
+
+def createNoiseModel(p):
+    """Create a gate-level depolarizing noise model."""
+    if not 0 <= p <= 1:
+        raise ValueError("Depolarization parameter must be between 0 and 1.")
+    basisGates = config["transpilation"]["basisGates"]
+    noiseModel = NoiseModel(basis_gates=basisGates)
+    standardGates = get_standard_gate_name_mapping()
+    for gate in basisGates:
+        if gate == "rz":    # Virtual Z rotations are assumed noiseless
+            continue
+        numQubits = standardGates[gate].num_qubits
+        noiseModel.add_all_qubit_quantum_error(
+            depolarizing_error(p, numQubits),
+            gate
+        )
+    return noiseModel
 
 class GroverExperiment(QuantumCircuit):
     def __init__(
@@ -42,12 +61,22 @@ class GroverExperiment(QuantumCircuit):
             """.replace("\n", "").replace(" ", "")
         )
 
-    def run(self, seedSimulator = None, rawCounts=False):
+    def run(self, seedSimulator = None, rawCounts = False, p = 0.0):
+        if not 0 <= p <= 1:
+            raise ValueError("Depolarization parameter must be between 0 and 1.")
+        if p > 0 and not self.gateBased:
+            raise ValueError("Gate-level noise requires a gate-based circuit.")
         if not self.data:
             self.buildCircuit()
         if seedSimulator is None:
             seedSimulator = int(np.random.randint(0, 2 ** 31))
-        simulator = AerSimulator(seed_simulator=seedSimulator)
+        simulator = AerSimulator(
+            seed_simulator = seedSimulator
+        ) if p == 0 else AerSimulator(
+            method = "density_matrix",
+            seed_simulator = seedSimulator,
+            noise_model = createNoiseModel(p)
+        )
         basisGates = config["transpilation"]["basisGates"]
         optimizationLevel = config["transpilation"]["optimizationLevel"]
         seedTranspiler = config["transpilation"]["seed"]
