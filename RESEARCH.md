@@ -2,6 +2,12 @@
 
 This document records research progress, significant findings, methodological decisions, and limitations. Detailed experimental results are maintained in the corresponding directories under `Findings/`.
 
+## 2026-12-04 - Exhaustive Marked-Item Evaluation
+
+- Every possible marked item is evaluated independently for each experimental condition, with exactly one marked item per circuit.
+- Exhaustive evaluation eliminates dependence on arbitrary marked-item selection and captures variations in noise sensitivity and resource costs.
+- Marked items are weighted uniformly when aggregating results, consistent with the classical sequential search baseline.
+
 ## 2026-12-04 - Noise Model
 
 - Gate-level depolarizing noise is applied after physical single-qubit gates (X, SX) and two-qubit gates (CZ).

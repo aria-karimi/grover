@@ -1,0 +1,5818 @@
+[
+    {
+        "searchSpaceSize": 4,
+        "markedItem": 0,
+        "groverIterations": 0,
+        "numQubits": 3,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 6,
+            "sx": 3,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 4,
+        "markedItem": 0,
+        "groverIterations": 1,
+        "numQubits": 3,
+        "depth": 93,
+        "gateCounts": {
+            "rz": 84,
+            "sx": 35,
+            "cz": 12,
+            "x": 10
+        }
+    },
+    {
+        "searchSpaceSize": 4,
+        "markedItem": 0,
+        "groverIterations": 2,
+        "numQubits": 3,
+        "depth": 177,
+        "gateCounts": {
+            "rz": 162,
+            "sx": 67,
+            "cz": 24,
+            "x": 19
+        }
+    },
+    {
+        "searchSpaceSize": 4,
+        "markedItem": 1,
+        "groverIterations": 0,
+        "numQubits": 3,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 6,
+            "sx": 3,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 4,
+        "markedItem": 1,
+        "groverIterations": 1,
+        "numQubits": 3,
+        "depth": 92,
+        "gateCounts": {
+            "rz": 84,
+            "sx": 35,
+            "cz": 12,
+            "x": 8
+        }
+    },
+    {
+        "searchSpaceSize": 4,
+        "markedItem": 1,
+        "groverIterations": 2,
+        "numQubits": 3,
+        "depth": 174,
+        "gateCounts": {
+            "rz": 162,
+            "sx": 67,
+            "cz": 24,
+            "x": 15
+        }
+    },
+    {
+        "searchSpaceSize": 4,
+        "markedItem": 2,
+        "groverIterations": 0,
+        "numQubits": 3,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 6,
+            "sx": 3,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 4,
+        "markedItem": 2,
+        "groverIterations": 1,
+        "numQubits": 3,
+        "depth": 93,
+        "gateCounts": {
+            "rz": 84,
+            "sx": 35,
+            "cz": 12,
+            "x": 8
+        }
+    },
+    {
+        "searchSpaceSize": 4,
+        "markedItem": 2,
+        "groverIterations": 2,
+        "numQubits": 3,
+        "depth": 177,
+        "gateCounts": {
+            "rz": 162,
+            "sx": 67,
+            "cz": 24,
+            "x": 15
+        }
+    },
+    {
+        "searchSpaceSize": 4,
+        "markedItem": 3,
+        "groverIterations": 0,
+        "numQubits": 3,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 6,
+            "sx": 3,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 4,
+        "markedItem": 3,
+        "groverIterations": 1,
+        "numQubits": 3,
+        "depth": 92,
+        "gateCounts": {
+            "rz": 84,
+            "sx": 35,
+            "cz": 12,
+            "x": 6
+        }
+    },
+    {
+        "searchSpaceSize": 4,
+        "markedItem": 3,
+        "groverIterations": 2,
+        "numQubits": 3,
+        "depth": 174,
+        "gateCounts": {
+            "rz": 162,
+            "sx": 67,
+            "cz": 24,
+            "x": 11
+        }
+    },
+    {
+        "searchSpaceSize": 8,
+        "markedItem": 0,
+        "groverIterations": 0,
+        "numQubits": 4,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 8,
+            "sx": 4,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 8,
+        "markedItem": 0,
+        "groverIterations": 1,
+        "numQubits": 4,
+        "depth": 214,
+        "gateCounts": {
+            "rz": 170,
+            "sx": 70,
+            "cz": 28,
+            "x": 14
+        }
+    },
+    {
+        "searchSpaceSize": 8,
+        "markedItem": 0,
+        "groverIterations": 2,
+        "numQubits": 4,
+        "depth": 420,
+        "gateCounts": {
+            "rz": 332,
+            "sx": 136,
+            "cz": 56,
+            "x": 27
+        }
+    },
+    {
+        "searchSpaceSize": 8,
+        "markedItem": 0,
+        "groverIterations": 3,
+        "numQubits": 4,
+        "depth": 626,
+        "gateCounts": {
+            "rz": 494,
+            "sx": 202,
+            "cz": 84,
+            "x": 40
+        }
+    },
+    {
+        "searchSpaceSize": 8,
+        "markedItem": 0,
+        "groverIterations": 4,
+        "numQubits": 4,
+        "depth": 832,
+        "gateCounts": {
+            "rz": 656,
+            "sx": 268,
+            "cz": 112,
+            "x": 53
+        }
+    },
+    {
+        "searchSpaceSize": 8,
+        "markedItem": 1,
+        "groverIterations": 0,
+        "numQubits": 4,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 8,
+            "sx": 4,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 8,
+        "markedItem": 1,
+        "groverIterations": 1,
+        "numQubits": 4,
+        "depth": 214,
+        "gateCounts": {
+            "rz": 170,
+            "sx": 70,
+            "cz": 28,
+            "x": 12
+        }
+    },
+    {
+        "searchSpaceSize": 8,
+        "markedItem": 1,
+        "groverIterations": 2,
+        "numQubits": 4,
+        "depth": 420,
+        "gateCounts": {
+            "rz": 332,
+            "sx": 136,
+            "cz": 56,
+            "x": 23
+        }
+    },
+    {
+        "searchSpaceSize": 8,
+        "markedItem": 1,
+        "groverIterations": 3,
+        "numQubits": 4,
+        "depth": 626,
+        "gateCounts": {
+            "rz": 494,
+            "sx": 202,
+            "cz": 84,
+            "x": 34
+        }
+    },
+    {
+        "searchSpaceSize": 8,
+        "markedItem": 1,
+        "groverIterations": 4,
+        "numQubits": 4,
+        "depth": 832,
+        "gateCounts": {
+            "rz": 656,
+            "sx": 268,
+            "cz": 112,
+            "x": 45
+        }
+    },
+    {
+        "searchSpaceSize": 8,
+        "markedItem": 2,
+        "groverIterations": 0,
+        "numQubits": 4,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 8,
+            "sx": 4,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 8,
+        "markedItem": 2,
+        "groverIterations": 1,
+        "numQubits": 4,
+        "depth": 213,
+        "gateCounts": {
+            "rz": 170,
+            "sx": 70,
+            "cz": 28,
+            "x": 12
+        }
+    },
+    {
+        "searchSpaceSize": 8,
+        "markedItem": 2,
+        "groverIterations": 2,
+        "numQubits": 4,
+        "depth": 419,
+        "gateCounts": {
+            "rz": 332,
+            "sx": 136,
+            "cz": 56,
+            "x": 23
+        }
+    },
+    {
+        "searchSpaceSize": 8,
+        "markedItem": 2,
+        "groverIterations": 3,
+        "numQubits": 4,
+        "depth": 625,
+        "gateCounts": {
+            "rz": 494,
+            "sx": 202,
+            "cz": 84,
+            "x": 34
+        }
+    },
+    {
+        "searchSpaceSize": 8,
+        "markedItem": 2,
+        "groverIterations": 4,
+        "numQubits": 4,
+        "depth": 831,
+        "gateCounts": {
+            "rz": 656,
+            "sx": 268,
+            "cz": 112,
+            "x": 45
+        }
+    },
+    {
+        "searchSpaceSize": 8,
+        "markedItem": 3,
+        "groverIterations": 0,
+        "numQubits": 4,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 8,
+            "sx": 4,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 8,
+        "markedItem": 3,
+        "groverIterations": 1,
+        "numQubits": 4,
+        "depth": 213,
+        "gateCounts": {
+            "rz": 170,
+            "sx": 70,
+            "cz": 28,
+            "x": 10
+        }
+    },
+    {
+        "searchSpaceSize": 8,
+        "markedItem": 3,
+        "groverIterations": 2,
+        "numQubits": 4,
+        "depth": 419,
+        "gateCounts": {
+            "rz": 332,
+            "sx": 136,
+            "cz": 56,
+            "x": 19
+        }
+    },
+    {
+        "searchSpaceSize": 8,
+        "markedItem": 3,
+        "groverIterations": 3,
+        "numQubits": 4,
+        "depth": 625,
+        "gateCounts": {
+            "rz": 494,
+            "sx": 202,
+            "cz": 84,
+            "x": 28
+        }
+    },
+    {
+        "searchSpaceSize": 8,
+        "markedItem": 3,
+        "groverIterations": 4,
+        "numQubits": 4,
+        "depth": 831,
+        "gateCounts": {
+            "rz": 656,
+            "sx": 268,
+            "cz": 112,
+            "x": 37
+        }
+    },
+    {
+        "searchSpaceSize": 8,
+        "markedItem": 4,
+        "groverIterations": 0,
+        "numQubits": 4,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 8,
+            "sx": 4,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 8,
+        "markedItem": 4,
+        "groverIterations": 1,
+        "numQubits": 4,
+        "depth": 213,
+        "gateCounts": {
+            "rz": 170,
+            "sx": 70,
+            "cz": 28,
+            "x": 12
+        }
+    },
+    {
+        "searchSpaceSize": 8,
+        "markedItem": 4,
+        "groverIterations": 2,
+        "numQubits": 4,
+        "depth": 417,
+        "gateCounts": {
+            "rz": 332,
+            "sx": 136,
+            "cz": 56,
+            "x": 23
+        }
+    },
+    {
+        "searchSpaceSize": 8,
+        "markedItem": 4,
+        "groverIterations": 3,
+        "numQubits": 4,
+        "depth": 621,
+        "gateCounts": {
+            "rz": 494,
+            "sx": 202,
+            "cz": 84,
+            "x": 34
+        }
+    },
+    {
+        "searchSpaceSize": 8,
+        "markedItem": 4,
+        "groverIterations": 4,
+        "numQubits": 4,
+        "depth": 825,
+        "gateCounts": {
+            "rz": 656,
+            "sx": 268,
+            "cz": 112,
+            "x": 45
+        }
+    },
+    {
+        "searchSpaceSize": 8,
+        "markedItem": 5,
+        "groverIterations": 0,
+        "numQubits": 4,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 8,
+            "sx": 4,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 8,
+        "markedItem": 5,
+        "groverIterations": 1,
+        "numQubits": 4,
+        "depth": 213,
+        "gateCounts": {
+            "rz": 170,
+            "sx": 70,
+            "cz": 28,
+            "x": 10
+        }
+    },
+    {
+        "searchSpaceSize": 8,
+        "markedItem": 5,
+        "groverIterations": 2,
+        "numQubits": 4,
+        "depth": 417,
+        "gateCounts": {
+            "rz": 332,
+            "sx": 136,
+            "cz": 56,
+            "x": 19
+        }
+    },
+    {
+        "searchSpaceSize": 8,
+        "markedItem": 5,
+        "groverIterations": 3,
+        "numQubits": 4,
+        "depth": 621,
+        "gateCounts": {
+            "rz": 494,
+            "sx": 202,
+            "cz": 84,
+            "x": 28
+        }
+    },
+    {
+        "searchSpaceSize": 8,
+        "markedItem": 5,
+        "groverIterations": 4,
+        "numQubits": 4,
+        "depth": 825,
+        "gateCounts": {
+            "rz": 656,
+            "sx": 268,
+            "cz": 112,
+            "x": 37
+        }
+    },
+    {
+        "searchSpaceSize": 8,
+        "markedItem": 6,
+        "groverIterations": 0,
+        "numQubits": 4,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 8,
+            "sx": 4,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 8,
+        "markedItem": 6,
+        "groverIterations": 1,
+        "numQubits": 4,
+        "depth": 212,
+        "gateCounts": {
+            "rz": 170,
+            "sx": 70,
+            "cz": 28,
+            "x": 10
+        }
+    },
+    {
+        "searchSpaceSize": 8,
+        "markedItem": 6,
+        "groverIterations": 2,
+        "numQubits": 4,
+        "depth": 416,
+        "gateCounts": {
+            "rz": 332,
+            "sx": 136,
+            "cz": 56,
+            "x": 19
+        }
+    },
+    {
+        "searchSpaceSize": 8,
+        "markedItem": 6,
+        "groverIterations": 3,
+        "numQubits": 4,
+        "depth": 620,
+        "gateCounts": {
+            "rz": 494,
+            "sx": 202,
+            "cz": 84,
+            "x": 28
+        }
+    },
+    {
+        "searchSpaceSize": 8,
+        "markedItem": 6,
+        "groverIterations": 4,
+        "numQubits": 4,
+        "depth": 824,
+        "gateCounts": {
+            "rz": 656,
+            "sx": 268,
+            "cz": 112,
+            "x": 37
+        }
+    },
+    {
+        "searchSpaceSize": 8,
+        "markedItem": 7,
+        "groverIterations": 0,
+        "numQubits": 4,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 8,
+            "sx": 4,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 8,
+        "markedItem": 7,
+        "groverIterations": 1,
+        "numQubits": 4,
+        "depth": 212,
+        "gateCounts": {
+            "rz": 170,
+            "sx": 70,
+            "cz": 28,
+            "x": 8
+        }
+    },
+    {
+        "searchSpaceSize": 8,
+        "markedItem": 7,
+        "groverIterations": 2,
+        "numQubits": 4,
+        "depth": 416,
+        "gateCounts": {
+            "rz": 332,
+            "sx": 136,
+            "cz": 56,
+            "x": 15
+        }
+    },
+    {
+        "searchSpaceSize": 8,
+        "markedItem": 7,
+        "groverIterations": 3,
+        "numQubits": 4,
+        "depth": 620,
+        "gateCounts": {
+            "rz": 494,
+            "sx": 202,
+            "cz": 84,
+            "x": 22
+        }
+    },
+    {
+        "searchSpaceSize": 8,
+        "markedItem": 7,
+        "groverIterations": 4,
+        "numQubits": 4,
+        "depth": 824,
+        "gateCounts": {
+            "rz": 656,
+            "sx": 268,
+            "cz": 112,
+            "x": 29
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 0,
+        "groverIterations": 0,
+        "numQubits": 5,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 10,
+            "sx": 5,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 0,
+        "groverIterations": 1,
+        "numQubits": 5,
+        "depth": 565,
+        "gateCounts": {
+            "rz": 504,
+            "sx": 209,
+            "cz": 72,
+            "x": 18
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 0,
+        "groverIterations": 2,
+        "numQubits": 5,
+        "depth": 1126,
+        "gateCounts": {
+            "rz": 998,
+            "sx": 413,
+            "cz": 144,
+            "x": 35
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 0,
+        "groverIterations": 3,
+        "numQubits": 5,
+        "depth": 1687,
+        "gateCounts": {
+            "rz": 1492,
+            "sx": 617,
+            "cz": 216,
+            "x": 52
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 0,
+        "groverIterations": 4,
+        "numQubits": 5,
+        "depth": 2248,
+        "gateCounts": {
+            "rz": 1986,
+            "sx": 821,
+            "cz": 288,
+            "x": 69
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 0,
+        "groverIterations": 5,
+        "numQubits": 5,
+        "depth": 2809,
+        "gateCounts": {
+            "rz": 2480,
+            "sx": 1025,
+            "cz": 360,
+            "x": 86
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 0,
+        "groverIterations": 6,
+        "numQubits": 5,
+        "depth": 3370,
+        "gateCounts": {
+            "rz": 2974,
+            "sx": 1229,
+            "cz": 432,
+            "x": 103
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 1,
+        "groverIterations": 0,
+        "numQubits": 5,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 10,
+            "sx": 5,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 1,
+        "groverIterations": 1,
+        "numQubits": 5,
+        "depth": 565,
+        "gateCounts": {
+            "rz": 504,
+            "sx": 209,
+            "cz": 72,
+            "x": 16
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 1,
+        "groverIterations": 2,
+        "numQubits": 5,
+        "depth": 1126,
+        "gateCounts": {
+            "rz": 998,
+            "sx": 413,
+            "cz": 144,
+            "x": 31
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 1,
+        "groverIterations": 3,
+        "numQubits": 5,
+        "depth": 1687,
+        "gateCounts": {
+            "rz": 1492,
+            "sx": 617,
+            "cz": 216,
+            "x": 46
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 1,
+        "groverIterations": 4,
+        "numQubits": 5,
+        "depth": 2248,
+        "gateCounts": {
+            "rz": 1986,
+            "sx": 821,
+            "cz": 288,
+            "x": 61
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 1,
+        "groverIterations": 5,
+        "numQubits": 5,
+        "depth": 2809,
+        "gateCounts": {
+            "rz": 2480,
+            "sx": 1025,
+            "cz": 360,
+            "x": 76
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 1,
+        "groverIterations": 6,
+        "numQubits": 5,
+        "depth": 3370,
+        "gateCounts": {
+            "rz": 2974,
+            "sx": 1229,
+            "cz": 432,
+            "x": 91
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 2,
+        "groverIterations": 0,
+        "numQubits": 5,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 10,
+            "sx": 5,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 2,
+        "groverIterations": 1,
+        "numQubits": 5,
+        "depth": 565,
+        "gateCounts": {
+            "rz": 504,
+            "sx": 209,
+            "cz": 72,
+            "x": 16
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 2,
+        "groverIterations": 2,
+        "numQubits": 5,
+        "depth": 1126,
+        "gateCounts": {
+            "rz": 998,
+            "sx": 413,
+            "cz": 144,
+            "x": 31
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 2,
+        "groverIterations": 3,
+        "numQubits": 5,
+        "depth": 1687,
+        "gateCounts": {
+            "rz": 1492,
+            "sx": 617,
+            "cz": 216,
+            "x": 46
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 2,
+        "groverIterations": 4,
+        "numQubits": 5,
+        "depth": 2248,
+        "gateCounts": {
+            "rz": 1986,
+            "sx": 821,
+            "cz": 288,
+            "x": 61
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 2,
+        "groverIterations": 5,
+        "numQubits": 5,
+        "depth": 2809,
+        "gateCounts": {
+            "rz": 2480,
+            "sx": 1025,
+            "cz": 360,
+            "x": 76
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 2,
+        "groverIterations": 6,
+        "numQubits": 5,
+        "depth": 3370,
+        "gateCounts": {
+            "rz": 2974,
+            "sx": 1229,
+            "cz": 432,
+            "x": 91
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 3,
+        "groverIterations": 0,
+        "numQubits": 5,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 10,
+            "sx": 5,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 3,
+        "groverIterations": 1,
+        "numQubits": 5,
+        "depth": 565,
+        "gateCounts": {
+            "rz": 504,
+            "sx": 209,
+            "cz": 72,
+            "x": 14
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 3,
+        "groverIterations": 2,
+        "numQubits": 5,
+        "depth": 1126,
+        "gateCounts": {
+            "rz": 998,
+            "sx": 413,
+            "cz": 144,
+            "x": 27
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 3,
+        "groverIterations": 3,
+        "numQubits": 5,
+        "depth": 1687,
+        "gateCounts": {
+            "rz": 1492,
+            "sx": 617,
+            "cz": 216,
+            "x": 40
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 3,
+        "groverIterations": 4,
+        "numQubits": 5,
+        "depth": 2248,
+        "gateCounts": {
+            "rz": 1986,
+            "sx": 821,
+            "cz": 288,
+            "x": 53
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 3,
+        "groverIterations": 5,
+        "numQubits": 5,
+        "depth": 2809,
+        "gateCounts": {
+            "rz": 2480,
+            "sx": 1025,
+            "cz": 360,
+            "x": 66
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 3,
+        "groverIterations": 6,
+        "numQubits": 5,
+        "depth": 3370,
+        "gateCounts": {
+            "rz": 2974,
+            "sx": 1229,
+            "cz": 432,
+            "x": 79
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 4,
+        "groverIterations": 0,
+        "numQubits": 5,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 10,
+            "sx": 5,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 4,
+        "groverIterations": 1,
+        "numQubits": 5,
+        "depth": 565,
+        "gateCounts": {
+            "rz": 504,
+            "sx": 209,
+            "cz": 72,
+            "x": 16
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 4,
+        "groverIterations": 2,
+        "numQubits": 5,
+        "depth": 1126,
+        "gateCounts": {
+            "rz": 998,
+            "sx": 413,
+            "cz": 144,
+            "x": 31
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 4,
+        "groverIterations": 3,
+        "numQubits": 5,
+        "depth": 1687,
+        "gateCounts": {
+            "rz": 1492,
+            "sx": 617,
+            "cz": 216,
+            "x": 46
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 4,
+        "groverIterations": 4,
+        "numQubits": 5,
+        "depth": 2248,
+        "gateCounts": {
+            "rz": 1986,
+            "sx": 821,
+            "cz": 288,
+            "x": 61
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 4,
+        "groverIterations": 5,
+        "numQubits": 5,
+        "depth": 2809,
+        "gateCounts": {
+            "rz": 2480,
+            "sx": 1025,
+            "cz": 360,
+            "x": 76
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 4,
+        "groverIterations": 6,
+        "numQubits": 5,
+        "depth": 3370,
+        "gateCounts": {
+            "rz": 2974,
+            "sx": 1229,
+            "cz": 432,
+            "x": 91
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 5,
+        "groverIterations": 0,
+        "numQubits": 5,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 10,
+            "sx": 5,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 5,
+        "groverIterations": 1,
+        "numQubits": 5,
+        "depth": 565,
+        "gateCounts": {
+            "rz": 504,
+            "sx": 209,
+            "cz": 72,
+            "x": 14
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 5,
+        "groverIterations": 2,
+        "numQubits": 5,
+        "depth": 1126,
+        "gateCounts": {
+            "rz": 998,
+            "sx": 413,
+            "cz": 144,
+            "x": 27
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 5,
+        "groverIterations": 3,
+        "numQubits": 5,
+        "depth": 1687,
+        "gateCounts": {
+            "rz": 1492,
+            "sx": 617,
+            "cz": 216,
+            "x": 40
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 5,
+        "groverIterations": 4,
+        "numQubits": 5,
+        "depth": 2248,
+        "gateCounts": {
+            "rz": 1986,
+            "sx": 821,
+            "cz": 288,
+            "x": 53
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 5,
+        "groverIterations": 5,
+        "numQubits": 5,
+        "depth": 2809,
+        "gateCounts": {
+            "rz": 2480,
+            "sx": 1025,
+            "cz": 360,
+            "x": 66
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 5,
+        "groverIterations": 6,
+        "numQubits": 5,
+        "depth": 3370,
+        "gateCounts": {
+            "rz": 2974,
+            "sx": 1229,
+            "cz": 432,
+            "x": 79
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 6,
+        "groverIterations": 0,
+        "numQubits": 5,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 10,
+            "sx": 5,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 6,
+        "groverIterations": 1,
+        "numQubits": 5,
+        "depth": 565,
+        "gateCounts": {
+            "rz": 504,
+            "sx": 209,
+            "cz": 72,
+            "x": 14
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 6,
+        "groverIterations": 2,
+        "numQubits": 5,
+        "depth": 1126,
+        "gateCounts": {
+            "rz": 998,
+            "sx": 413,
+            "cz": 144,
+            "x": 27
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 6,
+        "groverIterations": 3,
+        "numQubits": 5,
+        "depth": 1687,
+        "gateCounts": {
+            "rz": 1492,
+            "sx": 617,
+            "cz": 216,
+            "x": 40
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 6,
+        "groverIterations": 4,
+        "numQubits": 5,
+        "depth": 2248,
+        "gateCounts": {
+            "rz": 1986,
+            "sx": 821,
+            "cz": 288,
+            "x": 53
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 6,
+        "groverIterations": 5,
+        "numQubits": 5,
+        "depth": 2809,
+        "gateCounts": {
+            "rz": 2480,
+            "sx": 1025,
+            "cz": 360,
+            "x": 66
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 6,
+        "groverIterations": 6,
+        "numQubits": 5,
+        "depth": 3370,
+        "gateCounts": {
+            "rz": 2974,
+            "sx": 1229,
+            "cz": 432,
+            "x": 79
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 7,
+        "groverIterations": 0,
+        "numQubits": 5,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 10,
+            "sx": 5,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 7,
+        "groverIterations": 1,
+        "numQubits": 5,
+        "depth": 565,
+        "gateCounts": {
+            "rz": 504,
+            "sx": 209,
+            "cz": 72,
+            "x": 12
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 7,
+        "groverIterations": 2,
+        "numQubits": 5,
+        "depth": 1126,
+        "gateCounts": {
+            "rz": 998,
+            "sx": 413,
+            "cz": 144,
+            "x": 23
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 7,
+        "groverIterations": 3,
+        "numQubits": 5,
+        "depth": 1687,
+        "gateCounts": {
+            "rz": 1492,
+            "sx": 617,
+            "cz": 216,
+            "x": 34
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 7,
+        "groverIterations": 4,
+        "numQubits": 5,
+        "depth": 2248,
+        "gateCounts": {
+            "rz": 1986,
+            "sx": 821,
+            "cz": 288,
+            "x": 45
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 7,
+        "groverIterations": 5,
+        "numQubits": 5,
+        "depth": 2809,
+        "gateCounts": {
+            "rz": 2480,
+            "sx": 1025,
+            "cz": 360,
+            "x": 56
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 7,
+        "groverIterations": 6,
+        "numQubits": 5,
+        "depth": 3370,
+        "gateCounts": {
+            "rz": 2974,
+            "sx": 1229,
+            "cz": 432,
+            "x": 67
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 8,
+        "groverIterations": 0,
+        "numQubits": 5,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 10,
+            "sx": 5,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 8,
+        "groverIterations": 1,
+        "numQubits": 5,
+        "depth": 565,
+        "gateCounts": {
+            "rz": 504,
+            "sx": 209,
+            "cz": 72,
+            "x": 16
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 8,
+        "groverIterations": 2,
+        "numQubits": 5,
+        "depth": 1126,
+        "gateCounts": {
+            "rz": 998,
+            "sx": 413,
+            "cz": 144,
+            "x": 31
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 8,
+        "groverIterations": 3,
+        "numQubits": 5,
+        "depth": 1687,
+        "gateCounts": {
+            "rz": 1492,
+            "sx": 617,
+            "cz": 216,
+            "x": 46
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 8,
+        "groverIterations": 4,
+        "numQubits": 5,
+        "depth": 2248,
+        "gateCounts": {
+            "rz": 1986,
+            "sx": 821,
+            "cz": 288,
+            "x": 61
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 8,
+        "groverIterations": 5,
+        "numQubits": 5,
+        "depth": 2809,
+        "gateCounts": {
+            "rz": 2480,
+            "sx": 1025,
+            "cz": 360,
+            "x": 76
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 8,
+        "groverIterations": 6,
+        "numQubits": 5,
+        "depth": 3370,
+        "gateCounts": {
+            "rz": 2974,
+            "sx": 1229,
+            "cz": 432,
+            "x": 91
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 9,
+        "groverIterations": 0,
+        "numQubits": 5,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 10,
+            "sx": 5,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 9,
+        "groverIterations": 1,
+        "numQubits": 5,
+        "depth": 565,
+        "gateCounts": {
+            "rz": 504,
+            "sx": 209,
+            "cz": 72,
+            "x": 14
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 9,
+        "groverIterations": 2,
+        "numQubits": 5,
+        "depth": 1126,
+        "gateCounts": {
+            "rz": 998,
+            "sx": 413,
+            "cz": 144,
+            "x": 27
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 9,
+        "groverIterations": 3,
+        "numQubits": 5,
+        "depth": 1687,
+        "gateCounts": {
+            "rz": 1492,
+            "sx": 617,
+            "cz": 216,
+            "x": 40
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 9,
+        "groverIterations": 4,
+        "numQubits": 5,
+        "depth": 2248,
+        "gateCounts": {
+            "rz": 1986,
+            "sx": 821,
+            "cz": 288,
+            "x": 53
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 9,
+        "groverIterations": 5,
+        "numQubits": 5,
+        "depth": 2809,
+        "gateCounts": {
+            "rz": 2480,
+            "sx": 1025,
+            "cz": 360,
+            "x": 66
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 9,
+        "groverIterations": 6,
+        "numQubits": 5,
+        "depth": 3370,
+        "gateCounts": {
+            "rz": 2974,
+            "sx": 1229,
+            "cz": 432,
+            "x": 79
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 10,
+        "groverIterations": 0,
+        "numQubits": 5,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 10,
+            "sx": 5,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 10,
+        "groverIterations": 1,
+        "numQubits": 5,
+        "depth": 565,
+        "gateCounts": {
+            "rz": 504,
+            "sx": 209,
+            "cz": 72,
+            "x": 14
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 10,
+        "groverIterations": 2,
+        "numQubits": 5,
+        "depth": 1126,
+        "gateCounts": {
+            "rz": 998,
+            "sx": 413,
+            "cz": 144,
+            "x": 27
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 10,
+        "groverIterations": 3,
+        "numQubits": 5,
+        "depth": 1687,
+        "gateCounts": {
+            "rz": 1492,
+            "sx": 617,
+            "cz": 216,
+            "x": 40
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 10,
+        "groverIterations": 4,
+        "numQubits": 5,
+        "depth": 2248,
+        "gateCounts": {
+            "rz": 1986,
+            "sx": 821,
+            "cz": 288,
+            "x": 53
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 10,
+        "groverIterations": 5,
+        "numQubits": 5,
+        "depth": 2809,
+        "gateCounts": {
+            "rz": 2480,
+            "sx": 1025,
+            "cz": 360,
+            "x": 66
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 10,
+        "groverIterations": 6,
+        "numQubits": 5,
+        "depth": 3370,
+        "gateCounts": {
+            "rz": 2974,
+            "sx": 1229,
+            "cz": 432,
+            "x": 79
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 11,
+        "groverIterations": 0,
+        "numQubits": 5,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 10,
+            "sx": 5,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 11,
+        "groverIterations": 1,
+        "numQubits": 5,
+        "depth": 565,
+        "gateCounts": {
+            "rz": 504,
+            "sx": 209,
+            "cz": 72,
+            "x": 12
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 11,
+        "groverIterations": 2,
+        "numQubits": 5,
+        "depth": 1126,
+        "gateCounts": {
+            "rz": 998,
+            "sx": 413,
+            "cz": 144,
+            "x": 23
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 11,
+        "groverIterations": 3,
+        "numQubits": 5,
+        "depth": 1687,
+        "gateCounts": {
+            "rz": 1492,
+            "sx": 617,
+            "cz": 216,
+            "x": 34
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 11,
+        "groverIterations": 4,
+        "numQubits": 5,
+        "depth": 2248,
+        "gateCounts": {
+            "rz": 1986,
+            "sx": 821,
+            "cz": 288,
+            "x": 45
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 11,
+        "groverIterations": 5,
+        "numQubits": 5,
+        "depth": 2809,
+        "gateCounts": {
+            "rz": 2480,
+            "sx": 1025,
+            "cz": 360,
+            "x": 56
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 11,
+        "groverIterations": 6,
+        "numQubits": 5,
+        "depth": 3370,
+        "gateCounts": {
+            "rz": 2974,
+            "sx": 1229,
+            "cz": 432,
+            "x": 67
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 12,
+        "groverIterations": 0,
+        "numQubits": 5,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 10,
+            "sx": 5,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 12,
+        "groverIterations": 1,
+        "numQubits": 5,
+        "depth": 565,
+        "gateCounts": {
+            "rz": 504,
+            "sx": 209,
+            "cz": 72,
+            "x": 14
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 12,
+        "groverIterations": 2,
+        "numQubits": 5,
+        "depth": 1126,
+        "gateCounts": {
+            "rz": 998,
+            "sx": 413,
+            "cz": 144,
+            "x": 27
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 12,
+        "groverIterations": 3,
+        "numQubits": 5,
+        "depth": 1687,
+        "gateCounts": {
+            "rz": 1492,
+            "sx": 617,
+            "cz": 216,
+            "x": 40
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 12,
+        "groverIterations": 4,
+        "numQubits": 5,
+        "depth": 2248,
+        "gateCounts": {
+            "rz": 1986,
+            "sx": 821,
+            "cz": 288,
+            "x": 53
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 12,
+        "groverIterations": 5,
+        "numQubits": 5,
+        "depth": 2809,
+        "gateCounts": {
+            "rz": 2480,
+            "sx": 1025,
+            "cz": 360,
+            "x": 66
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 12,
+        "groverIterations": 6,
+        "numQubits": 5,
+        "depth": 3370,
+        "gateCounts": {
+            "rz": 2974,
+            "sx": 1229,
+            "cz": 432,
+            "x": 79
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 13,
+        "groverIterations": 0,
+        "numQubits": 5,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 10,
+            "sx": 5,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 13,
+        "groverIterations": 1,
+        "numQubits": 5,
+        "depth": 565,
+        "gateCounts": {
+            "rz": 504,
+            "sx": 209,
+            "cz": 72,
+            "x": 12
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 13,
+        "groverIterations": 2,
+        "numQubits": 5,
+        "depth": 1126,
+        "gateCounts": {
+            "rz": 998,
+            "sx": 413,
+            "cz": 144,
+            "x": 23
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 13,
+        "groverIterations": 3,
+        "numQubits": 5,
+        "depth": 1687,
+        "gateCounts": {
+            "rz": 1492,
+            "sx": 617,
+            "cz": 216,
+            "x": 34
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 13,
+        "groverIterations": 4,
+        "numQubits": 5,
+        "depth": 2248,
+        "gateCounts": {
+            "rz": 1986,
+            "sx": 821,
+            "cz": 288,
+            "x": 45
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 13,
+        "groverIterations": 5,
+        "numQubits": 5,
+        "depth": 2809,
+        "gateCounts": {
+            "rz": 2480,
+            "sx": 1025,
+            "cz": 360,
+            "x": 56
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 13,
+        "groverIterations": 6,
+        "numQubits": 5,
+        "depth": 3370,
+        "gateCounts": {
+            "rz": 2974,
+            "sx": 1229,
+            "cz": 432,
+            "x": 67
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 14,
+        "groverIterations": 0,
+        "numQubits": 5,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 10,
+            "sx": 5,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 14,
+        "groverIterations": 1,
+        "numQubits": 5,
+        "depth": 565,
+        "gateCounts": {
+            "rz": 504,
+            "sx": 209,
+            "cz": 72,
+            "x": 12
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 14,
+        "groverIterations": 2,
+        "numQubits": 5,
+        "depth": 1126,
+        "gateCounts": {
+            "rz": 998,
+            "sx": 413,
+            "cz": 144,
+            "x": 23
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 14,
+        "groverIterations": 3,
+        "numQubits": 5,
+        "depth": 1687,
+        "gateCounts": {
+            "rz": 1492,
+            "sx": 617,
+            "cz": 216,
+            "x": 34
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 14,
+        "groverIterations": 4,
+        "numQubits": 5,
+        "depth": 2248,
+        "gateCounts": {
+            "rz": 1986,
+            "sx": 821,
+            "cz": 288,
+            "x": 45
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 14,
+        "groverIterations": 5,
+        "numQubits": 5,
+        "depth": 2809,
+        "gateCounts": {
+            "rz": 2480,
+            "sx": 1025,
+            "cz": 360,
+            "x": 56
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 14,
+        "groverIterations": 6,
+        "numQubits": 5,
+        "depth": 3370,
+        "gateCounts": {
+            "rz": 2974,
+            "sx": 1229,
+            "cz": 432,
+            "x": 67
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 15,
+        "groverIterations": 0,
+        "numQubits": 5,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 10,
+            "sx": 5,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 15,
+        "groverIterations": 1,
+        "numQubits": 5,
+        "depth": 565,
+        "gateCounts": {
+            "rz": 504,
+            "sx": 209,
+            "cz": 72,
+            "x": 10
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 15,
+        "groverIterations": 2,
+        "numQubits": 5,
+        "depth": 1126,
+        "gateCounts": {
+            "rz": 998,
+            "sx": 413,
+            "cz": 144,
+            "x": 19
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 15,
+        "groverIterations": 3,
+        "numQubits": 5,
+        "depth": 1687,
+        "gateCounts": {
+            "rz": 1492,
+            "sx": 617,
+            "cz": 216,
+            "x": 28
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 15,
+        "groverIterations": 4,
+        "numQubits": 5,
+        "depth": 2248,
+        "gateCounts": {
+            "rz": 1986,
+            "sx": 821,
+            "cz": 288,
+            "x": 37
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 15,
+        "groverIterations": 5,
+        "numQubits": 5,
+        "depth": 2809,
+        "gateCounts": {
+            "rz": 2480,
+            "sx": 1025,
+            "cz": 360,
+            "x": 46
+        }
+    },
+    {
+        "searchSpaceSize": 16,
+        "markedItem": 15,
+        "groverIterations": 6,
+        "numQubits": 5,
+        "depth": 3370,
+        "gateCounts": {
+            "rz": 2974,
+            "sx": 1229,
+            "cz": 432,
+            "x": 55
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 0,
+        "groverIterations": 0,
+        "numQubits": 6,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 12,
+            "sx": 6,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 0,
+        "groverIterations": 1,
+        "numQubits": 6,
+        "depth": 864,
+        "gateCounts": {
+            "rz": 1134,
+            "sx": 476,
+            "cz": 164,
+            "x": 22
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 0,
+        "groverIterations": 2,
+        "numQubits": 6,
+        "depth": 1720,
+        "gateCounts": {
+            "rz": 2256,
+            "sx": 946,
+            "cz": 328,
+            "x": 43
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 0,
+        "groverIterations": 3,
+        "numQubits": 6,
+        "depth": 2576,
+        "gateCounts": {
+            "rz": 3378,
+            "sx": 1416,
+            "cz": 492,
+            "x": 64
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 0,
+        "groverIterations": 4,
+        "numQubits": 6,
+        "depth": 3432,
+        "gateCounts": {
+            "rz": 4500,
+            "sx": 1886,
+            "cz": 656,
+            "x": 85
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 0,
+        "groverIterations": 5,
+        "numQubits": 6,
+        "depth": 4288,
+        "gateCounts": {
+            "rz": 5622,
+            "sx": 2356,
+            "cz": 820,
+            "x": 106
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 0,
+        "groverIterations": 6,
+        "numQubits": 6,
+        "depth": 5144,
+        "gateCounts": {
+            "rz": 6744,
+            "sx": 2826,
+            "cz": 984,
+            "x": 127
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 0,
+        "groverIterations": 7,
+        "numQubits": 6,
+        "depth": 6000,
+        "gateCounts": {
+            "rz": 7866,
+            "sx": 3296,
+            "cz": 1148,
+            "x": 148
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 0,
+        "groverIterations": 8,
+        "numQubits": 6,
+        "depth": 6856,
+        "gateCounts": {
+            "rz": 8988,
+            "sx": 3766,
+            "cz": 1312,
+            "x": 169
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 1,
+        "groverIterations": 0,
+        "numQubits": 6,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 12,
+            "sx": 6,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 1,
+        "groverIterations": 1,
+        "numQubits": 6,
+        "depth": 863,
+        "gateCounts": {
+            "rz": 1134,
+            "sx": 476,
+            "cz": 164,
+            "x": 20
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 1,
+        "groverIterations": 2,
+        "numQubits": 6,
+        "depth": 1717,
+        "gateCounts": {
+            "rz": 2256,
+            "sx": 946,
+            "cz": 328,
+            "x": 39
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 1,
+        "groverIterations": 3,
+        "numQubits": 6,
+        "depth": 2571,
+        "gateCounts": {
+            "rz": 3378,
+            "sx": 1416,
+            "cz": 492,
+            "x": 58
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 1,
+        "groverIterations": 4,
+        "numQubits": 6,
+        "depth": 3425,
+        "gateCounts": {
+            "rz": 4500,
+            "sx": 1886,
+            "cz": 656,
+            "x": 77
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 1,
+        "groverIterations": 5,
+        "numQubits": 6,
+        "depth": 4279,
+        "gateCounts": {
+            "rz": 5622,
+            "sx": 2356,
+            "cz": 820,
+            "x": 96
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 1,
+        "groverIterations": 6,
+        "numQubits": 6,
+        "depth": 5133,
+        "gateCounts": {
+            "rz": 6744,
+            "sx": 2826,
+            "cz": 984,
+            "x": 115
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 1,
+        "groverIterations": 7,
+        "numQubits": 6,
+        "depth": 5987,
+        "gateCounts": {
+            "rz": 7866,
+            "sx": 3296,
+            "cz": 1148,
+            "x": 134
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 1,
+        "groverIterations": 8,
+        "numQubits": 6,
+        "depth": 6841,
+        "gateCounts": {
+            "rz": 8988,
+            "sx": 3766,
+            "cz": 1312,
+            "x": 153
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 2,
+        "groverIterations": 0,
+        "numQubits": 6,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 12,
+            "sx": 6,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 2,
+        "groverIterations": 1,
+        "numQubits": 6,
+        "depth": 864,
+        "gateCounts": {
+            "rz": 1134,
+            "sx": 476,
+            "cz": 164,
+            "x": 20
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 2,
+        "groverIterations": 2,
+        "numQubits": 6,
+        "depth": 1720,
+        "gateCounts": {
+            "rz": 2256,
+            "sx": 946,
+            "cz": 328,
+            "x": 39
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 2,
+        "groverIterations": 3,
+        "numQubits": 6,
+        "depth": 2576,
+        "gateCounts": {
+            "rz": 3378,
+            "sx": 1416,
+            "cz": 492,
+            "x": 58
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 2,
+        "groverIterations": 4,
+        "numQubits": 6,
+        "depth": 3432,
+        "gateCounts": {
+            "rz": 4500,
+            "sx": 1886,
+            "cz": 656,
+            "x": 77
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 2,
+        "groverIterations": 5,
+        "numQubits": 6,
+        "depth": 4288,
+        "gateCounts": {
+            "rz": 5622,
+            "sx": 2356,
+            "cz": 820,
+            "x": 96
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 2,
+        "groverIterations": 6,
+        "numQubits": 6,
+        "depth": 5144,
+        "gateCounts": {
+            "rz": 6744,
+            "sx": 2826,
+            "cz": 984,
+            "x": 115
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 2,
+        "groverIterations": 7,
+        "numQubits": 6,
+        "depth": 6000,
+        "gateCounts": {
+            "rz": 7866,
+            "sx": 3296,
+            "cz": 1148,
+            "x": 134
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 2,
+        "groverIterations": 8,
+        "numQubits": 6,
+        "depth": 6856,
+        "gateCounts": {
+            "rz": 8988,
+            "sx": 3766,
+            "cz": 1312,
+            "x": 153
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 3,
+        "groverIterations": 0,
+        "numQubits": 6,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 12,
+            "sx": 6,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 3,
+        "groverIterations": 1,
+        "numQubits": 6,
+        "depth": 863,
+        "gateCounts": {
+            "rz": 1134,
+            "sx": 476,
+            "cz": 164,
+            "x": 18
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 3,
+        "groverIterations": 2,
+        "numQubits": 6,
+        "depth": 1717,
+        "gateCounts": {
+            "rz": 2256,
+            "sx": 946,
+            "cz": 328,
+            "x": 35
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 3,
+        "groverIterations": 3,
+        "numQubits": 6,
+        "depth": 2571,
+        "gateCounts": {
+            "rz": 3378,
+            "sx": 1416,
+            "cz": 492,
+            "x": 52
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 3,
+        "groverIterations": 4,
+        "numQubits": 6,
+        "depth": 3425,
+        "gateCounts": {
+            "rz": 4500,
+            "sx": 1886,
+            "cz": 656,
+            "x": 69
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 3,
+        "groverIterations": 5,
+        "numQubits": 6,
+        "depth": 4279,
+        "gateCounts": {
+            "rz": 5622,
+            "sx": 2356,
+            "cz": 820,
+            "x": 86
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 3,
+        "groverIterations": 6,
+        "numQubits": 6,
+        "depth": 5133,
+        "gateCounts": {
+            "rz": 6744,
+            "sx": 2826,
+            "cz": 984,
+            "x": 103
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 3,
+        "groverIterations": 7,
+        "numQubits": 6,
+        "depth": 5987,
+        "gateCounts": {
+            "rz": 7866,
+            "sx": 3296,
+            "cz": 1148,
+            "x": 120
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 3,
+        "groverIterations": 8,
+        "numQubits": 6,
+        "depth": 6841,
+        "gateCounts": {
+            "rz": 8988,
+            "sx": 3766,
+            "cz": 1312,
+            "x": 137
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 4,
+        "groverIterations": 0,
+        "numQubits": 6,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 12,
+            "sx": 6,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 4,
+        "groverIterations": 1,
+        "numQubits": 6,
+        "depth": 864,
+        "gateCounts": {
+            "rz": 1134,
+            "sx": 476,
+            "cz": 164,
+            "x": 20
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 4,
+        "groverIterations": 2,
+        "numQubits": 6,
+        "depth": 1720,
+        "gateCounts": {
+            "rz": 2256,
+            "sx": 946,
+            "cz": 328,
+            "x": 39
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 4,
+        "groverIterations": 3,
+        "numQubits": 6,
+        "depth": 2576,
+        "gateCounts": {
+            "rz": 3378,
+            "sx": 1416,
+            "cz": 492,
+            "x": 58
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 4,
+        "groverIterations": 4,
+        "numQubits": 6,
+        "depth": 3432,
+        "gateCounts": {
+            "rz": 4500,
+            "sx": 1886,
+            "cz": 656,
+            "x": 77
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 4,
+        "groverIterations": 5,
+        "numQubits": 6,
+        "depth": 4288,
+        "gateCounts": {
+            "rz": 5622,
+            "sx": 2356,
+            "cz": 820,
+            "x": 96
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 4,
+        "groverIterations": 6,
+        "numQubits": 6,
+        "depth": 5144,
+        "gateCounts": {
+            "rz": 6744,
+            "sx": 2826,
+            "cz": 984,
+            "x": 115
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 4,
+        "groverIterations": 7,
+        "numQubits": 6,
+        "depth": 6000,
+        "gateCounts": {
+            "rz": 7866,
+            "sx": 3296,
+            "cz": 1148,
+            "x": 134
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 4,
+        "groverIterations": 8,
+        "numQubits": 6,
+        "depth": 6856,
+        "gateCounts": {
+            "rz": 8988,
+            "sx": 3766,
+            "cz": 1312,
+            "x": 153
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 5,
+        "groverIterations": 0,
+        "numQubits": 6,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 12,
+            "sx": 6,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 5,
+        "groverIterations": 1,
+        "numQubits": 6,
+        "depth": 863,
+        "gateCounts": {
+            "rz": 1134,
+            "sx": 476,
+            "cz": 164,
+            "x": 18
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 5,
+        "groverIterations": 2,
+        "numQubits": 6,
+        "depth": 1717,
+        "gateCounts": {
+            "rz": 2256,
+            "sx": 946,
+            "cz": 328,
+            "x": 35
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 5,
+        "groverIterations": 3,
+        "numQubits": 6,
+        "depth": 2571,
+        "gateCounts": {
+            "rz": 3378,
+            "sx": 1416,
+            "cz": 492,
+            "x": 52
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 5,
+        "groverIterations": 4,
+        "numQubits": 6,
+        "depth": 3425,
+        "gateCounts": {
+            "rz": 4500,
+            "sx": 1886,
+            "cz": 656,
+            "x": 69
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 5,
+        "groverIterations": 5,
+        "numQubits": 6,
+        "depth": 4279,
+        "gateCounts": {
+            "rz": 5622,
+            "sx": 2356,
+            "cz": 820,
+            "x": 86
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 5,
+        "groverIterations": 6,
+        "numQubits": 6,
+        "depth": 5133,
+        "gateCounts": {
+            "rz": 6744,
+            "sx": 2826,
+            "cz": 984,
+            "x": 103
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 5,
+        "groverIterations": 7,
+        "numQubits": 6,
+        "depth": 5987,
+        "gateCounts": {
+            "rz": 7866,
+            "sx": 3296,
+            "cz": 1148,
+            "x": 120
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 5,
+        "groverIterations": 8,
+        "numQubits": 6,
+        "depth": 6841,
+        "gateCounts": {
+            "rz": 8988,
+            "sx": 3766,
+            "cz": 1312,
+            "x": 137
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 6,
+        "groverIterations": 0,
+        "numQubits": 6,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 12,
+            "sx": 6,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 6,
+        "groverIterations": 1,
+        "numQubits": 6,
+        "depth": 864,
+        "gateCounts": {
+            "rz": 1134,
+            "sx": 476,
+            "cz": 164,
+            "x": 18
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 6,
+        "groverIterations": 2,
+        "numQubits": 6,
+        "depth": 1720,
+        "gateCounts": {
+            "rz": 2256,
+            "sx": 946,
+            "cz": 328,
+            "x": 35
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 6,
+        "groverIterations": 3,
+        "numQubits": 6,
+        "depth": 2576,
+        "gateCounts": {
+            "rz": 3378,
+            "sx": 1416,
+            "cz": 492,
+            "x": 52
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 6,
+        "groverIterations": 4,
+        "numQubits": 6,
+        "depth": 3432,
+        "gateCounts": {
+            "rz": 4500,
+            "sx": 1886,
+            "cz": 656,
+            "x": 69
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 6,
+        "groverIterations": 5,
+        "numQubits": 6,
+        "depth": 4288,
+        "gateCounts": {
+            "rz": 5622,
+            "sx": 2356,
+            "cz": 820,
+            "x": 86
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 6,
+        "groverIterations": 6,
+        "numQubits": 6,
+        "depth": 5144,
+        "gateCounts": {
+            "rz": 6744,
+            "sx": 2826,
+            "cz": 984,
+            "x": 103
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 6,
+        "groverIterations": 7,
+        "numQubits": 6,
+        "depth": 6000,
+        "gateCounts": {
+            "rz": 7866,
+            "sx": 3296,
+            "cz": 1148,
+            "x": 120
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 6,
+        "groverIterations": 8,
+        "numQubits": 6,
+        "depth": 6856,
+        "gateCounts": {
+            "rz": 8988,
+            "sx": 3766,
+            "cz": 1312,
+            "x": 137
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 7,
+        "groverIterations": 0,
+        "numQubits": 6,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 12,
+            "sx": 6,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 7,
+        "groverIterations": 1,
+        "numQubits": 6,
+        "depth": 863,
+        "gateCounts": {
+            "rz": 1134,
+            "sx": 476,
+            "cz": 164,
+            "x": 16
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 7,
+        "groverIterations": 2,
+        "numQubits": 6,
+        "depth": 1717,
+        "gateCounts": {
+            "rz": 2256,
+            "sx": 946,
+            "cz": 328,
+            "x": 31
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 7,
+        "groverIterations": 3,
+        "numQubits": 6,
+        "depth": 2571,
+        "gateCounts": {
+            "rz": 3378,
+            "sx": 1416,
+            "cz": 492,
+            "x": 46
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 7,
+        "groverIterations": 4,
+        "numQubits": 6,
+        "depth": 3425,
+        "gateCounts": {
+            "rz": 4500,
+            "sx": 1886,
+            "cz": 656,
+            "x": 61
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 7,
+        "groverIterations": 5,
+        "numQubits": 6,
+        "depth": 4279,
+        "gateCounts": {
+            "rz": 5622,
+            "sx": 2356,
+            "cz": 820,
+            "x": 76
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 7,
+        "groverIterations": 6,
+        "numQubits": 6,
+        "depth": 5133,
+        "gateCounts": {
+            "rz": 6744,
+            "sx": 2826,
+            "cz": 984,
+            "x": 91
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 7,
+        "groverIterations": 7,
+        "numQubits": 6,
+        "depth": 5987,
+        "gateCounts": {
+            "rz": 7866,
+            "sx": 3296,
+            "cz": 1148,
+            "x": 106
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 7,
+        "groverIterations": 8,
+        "numQubits": 6,
+        "depth": 6841,
+        "gateCounts": {
+            "rz": 8988,
+            "sx": 3766,
+            "cz": 1312,
+            "x": 121
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 8,
+        "groverIterations": 0,
+        "numQubits": 6,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 12,
+            "sx": 6,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 8,
+        "groverIterations": 1,
+        "numQubits": 6,
+        "depth": 864,
+        "gateCounts": {
+            "rz": 1134,
+            "sx": 476,
+            "cz": 164,
+            "x": 20
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 8,
+        "groverIterations": 2,
+        "numQubits": 6,
+        "depth": 1720,
+        "gateCounts": {
+            "rz": 2256,
+            "sx": 946,
+            "cz": 328,
+            "x": 39
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 8,
+        "groverIterations": 3,
+        "numQubits": 6,
+        "depth": 2576,
+        "gateCounts": {
+            "rz": 3378,
+            "sx": 1416,
+            "cz": 492,
+            "x": 58
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 8,
+        "groverIterations": 4,
+        "numQubits": 6,
+        "depth": 3432,
+        "gateCounts": {
+            "rz": 4500,
+            "sx": 1886,
+            "cz": 656,
+            "x": 77
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 8,
+        "groverIterations": 5,
+        "numQubits": 6,
+        "depth": 4288,
+        "gateCounts": {
+            "rz": 5622,
+            "sx": 2356,
+            "cz": 820,
+            "x": 96
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 8,
+        "groverIterations": 6,
+        "numQubits": 6,
+        "depth": 5144,
+        "gateCounts": {
+            "rz": 6744,
+            "sx": 2826,
+            "cz": 984,
+            "x": 115
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 8,
+        "groverIterations": 7,
+        "numQubits": 6,
+        "depth": 6000,
+        "gateCounts": {
+            "rz": 7866,
+            "sx": 3296,
+            "cz": 1148,
+            "x": 134
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 8,
+        "groverIterations": 8,
+        "numQubits": 6,
+        "depth": 6856,
+        "gateCounts": {
+            "rz": 8988,
+            "sx": 3766,
+            "cz": 1312,
+            "x": 153
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 9,
+        "groverIterations": 0,
+        "numQubits": 6,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 12,
+            "sx": 6,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 9,
+        "groverIterations": 1,
+        "numQubits": 6,
+        "depth": 863,
+        "gateCounts": {
+            "rz": 1134,
+            "sx": 476,
+            "cz": 164,
+            "x": 18
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 9,
+        "groverIterations": 2,
+        "numQubits": 6,
+        "depth": 1717,
+        "gateCounts": {
+            "rz": 2256,
+            "sx": 946,
+            "cz": 328,
+            "x": 35
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 9,
+        "groverIterations": 3,
+        "numQubits": 6,
+        "depth": 2571,
+        "gateCounts": {
+            "rz": 3378,
+            "sx": 1416,
+            "cz": 492,
+            "x": 52
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 9,
+        "groverIterations": 4,
+        "numQubits": 6,
+        "depth": 3425,
+        "gateCounts": {
+            "rz": 4500,
+            "sx": 1886,
+            "cz": 656,
+            "x": 69
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 9,
+        "groverIterations": 5,
+        "numQubits": 6,
+        "depth": 4279,
+        "gateCounts": {
+            "rz": 5622,
+            "sx": 2356,
+            "cz": 820,
+            "x": 86
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 9,
+        "groverIterations": 6,
+        "numQubits": 6,
+        "depth": 5133,
+        "gateCounts": {
+            "rz": 6744,
+            "sx": 2826,
+            "cz": 984,
+            "x": 103
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 9,
+        "groverIterations": 7,
+        "numQubits": 6,
+        "depth": 5987,
+        "gateCounts": {
+            "rz": 7866,
+            "sx": 3296,
+            "cz": 1148,
+            "x": 120
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 9,
+        "groverIterations": 8,
+        "numQubits": 6,
+        "depth": 6841,
+        "gateCounts": {
+            "rz": 8988,
+            "sx": 3766,
+            "cz": 1312,
+            "x": 137
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 10,
+        "groverIterations": 0,
+        "numQubits": 6,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 12,
+            "sx": 6,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 10,
+        "groverIterations": 1,
+        "numQubits": 6,
+        "depth": 864,
+        "gateCounts": {
+            "rz": 1134,
+            "sx": 476,
+            "cz": 164,
+            "x": 18
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 10,
+        "groverIterations": 2,
+        "numQubits": 6,
+        "depth": 1720,
+        "gateCounts": {
+            "rz": 2256,
+            "sx": 946,
+            "cz": 328,
+            "x": 35
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 10,
+        "groverIterations": 3,
+        "numQubits": 6,
+        "depth": 2576,
+        "gateCounts": {
+            "rz": 3378,
+            "sx": 1416,
+            "cz": 492,
+            "x": 52
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 10,
+        "groverIterations": 4,
+        "numQubits": 6,
+        "depth": 3432,
+        "gateCounts": {
+            "rz": 4500,
+            "sx": 1886,
+            "cz": 656,
+            "x": 69
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 10,
+        "groverIterations": 5,
+        "numQubits": 6,
+        "depth": 4288,
+        "gateCounts": {
+            "rz": 5622,
+            "sx": 2356,
+            "cz": 820,
+            "x": 86
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 10,
+        "groverIterations": 6,
+        "numQubits": 6,
+        "depth": 5144,
+        "gateCounts": {
+            "rz": 6744,
+            "sx": 2826,
+            "cz": 984,
+            "x": 103
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 10,
+        "groverIterations": 7,
+        "numQubits": 6,
+        "depth": 6000,
+        "gateCounts": {
+            "rz": 7866,
+            "sx": 3296,
+            "cz": 1148,
+            "x": 120
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 10,
+        "groverIterations": 8,
+        "numQubits": 6,
+        "depth": 6856,
+        "gateCounts": {
+            "rz": 8988,
+            "sx": 3766,
+            "cz": 1312,
+            "x": 137
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 11,
+        "groverIterations": 0,
+        "numQubits": 6,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 12,
+            "sx": 6,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 11,
+        "groverIterations": 1,
+        "numQubits": 6,
+        "depth": 863,
+        "gateCounts": {
+            "rz": 1134,
+            "sx": 476,
+            "cz": 164,
+            "x": 16
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 11,
+        "groverIterations": 2,
+        "numQubits": 6,
+        "depth": 1717,
+        "gateCounts": {
+            "rz": 2256,
+            "sx": 946,
+            "cz": 328,
+            "x": 31
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 11,
+        "groverIterations": 3,
+        "numQubits": 6,
+        "depth": 2571,
+        "gateCounts": {
+            "rz": 3378,
+            "sx": 1416,
+            "cz": 492,
+            "x": 46
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 11,
+        "groverIterations": 4,
+        "numQubits": 6,
+        "depth": 3425,
+        "gateCounts": {
+            "rz": 4500,
+            "sx": 1886,
+            "cz": 656,
+            "x": 61
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 11,
+        "groverIterations": 5,
+        "numQubits": 6,
+        "depth": 4279,
+        "gateCounts": {
+            "rz": 5622,
+            "sx": 2356,
+            "cz": 820,
+            "x": 76
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 11,
+        "groverIterations": 6,
+        "numQubits": 6,
+        "depth": 5133,
+        "gateCounts": {
+            "rz": 6744,
+            "sx": 2826,
+            "cz": 984,
+            "x": 91
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 11,
+        "groverIterations": 7,
+        "numQubits": 6,
+        "depth": 5987,
+        "gateCounts": {
+            "rz": 7866,
+            "sx": 3296,
+            "cz": 1148,
+            "x": 106
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 11,
+        "groverIterations": 8,
+        "numQubits": 6,
+        "depth": 6841,
+        "gateCounts": {
+            "rz": 8988,
+            "sx": 3766,
+            "cz": 1312,
+            "x": 121
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 12,
+        "groverIterations": 0,
+        "numQubits": 6,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 12,
+            "sx": 6,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 12,
+        "groverIterations": 1,
+        "numQubits": 6,
+        "depth": 864,
+        "gateCounts": {
+            "rz": 1134,
+            "sx": 476,
+            "cz": 164,
+            "x": 18
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 12,
+        "groverIterations": 2,
+        "numQubits": 6,
+        "depth": 1720,
+        "gateCounts": {
+            "rz": 2256,
+            "sx": 946,
+            "cz": 328,
+            "x": 35
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 12,
+        "groverIterations": 3,
+        "numQubits": 6,
+        "depth": 2576,
+        "gateCounts": {
+            "rz": 3378,
+            "sx": 1416,
+            "cz": 492,
+            "x": 52
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 12,
+        "groverIterations": 4,
+        "numQubits": 6,
+        "depth": 3432,
+        "gateCounts": {
+            "rz": 4500,
+            "sx": 1886,
+            "cz": 656,
+            "x": 69
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 12,
+        "groverIterations": 5,
+        "numQubits": 6,
+        "depth": 4288,
+        "gateCounts": {
+            "rz": 5622,
+            "sx": 2356,
+            "cz": 820,
+            "x": 86
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 12,
+        "groverIterations": 6,
+        "numQubits": 6,
+        "depth": 5144,
+        "gateCounts": {
+            "rz": 6744,
+            "sx": 2826,
+            "cz": 984,
+            "x": 103
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 12,
+        "groverIterations": 7,
+        "numQubits": 6,
+        "depth": 6000,
+        "gateCounts": {
+            "rz": 7866,
+            "sx": 3296,
+            "cz": 1148,
+            "x": 120
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 12,
+        "groverIterations": 8,
+        "numQubits": 6,
+        "depth": 6856,
+        "gateCounts": {
+            "rz": 8988,
+            "sx": 3766,
+            "cz": 1312,
+            "x": 137
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 13,
+        "groverIterations": 0,
+        "numQubits": 6,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 12,
+            "sx": 6,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 13,
+        "groverIterations": 1,
+        "numQubits": 6,
+        "depth": 863,
+        "gateCounts": {
+            "rz": 1134,
+            "sx": 476,
+            "cz": 164,
+            "x": 16
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 13,
+        "groverIterations": 2,
+        "numQubits": 6,
+        "depth": 1717,
+        "gateCounts": {
+            "rz": 2256,
+            "sx": 946,
+            "cz": 328,
+            "x": 31
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 13,
+        "groverIterations": 3,
+        "numQubits": 6,
+        "depth": 2571,
+        "gateCounts": {
+            "rz": 3378,
+            "sx": 1416,
+            "cz": 492,
+            "x": 46
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 13,
+        "groverIterations": 4,
+        "numQubits": 6,
+        "depth": 3425,
+        "gateCounts": {
+            "rz": 4500,
+            "sx": 1886,
+            "cz": 656,
+            "x": 61
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 13,
+        "groverIterations": 5,
+        "numQubits": 6,
+        "depth": 4279,
+        "gateCounts": {
+            "rz": 5622,
+            "sx": 2356,
+            "cz": 820,
+            "x": 76
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 13,
+        "groverIterations": 6,
+        "numQubits": 6,
+        "depth": 5133,
+        "gateCounts": {
+            "rz": 6744,
+            "sx": 2826,
+            "cz": 984,
+            "x": 91
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 13,
+        "groverIterations": 7,
+        "numQubits": 6,
+        "depth": 5987,
+        "gateCounts": {
+            "rz": 7866,
+            "sx": 3296,
+            "cz": 1148,
+            "x": 106
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 13,
+        "groverIterations": 8,
+        "numQubits": 6,
+        "depth": 6841,
+        "gateCounts": {
+            "rz": 8988,
+            "sx": 3766,
+            "cz": 1312,
+            "x": 121
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 14,
+        "groverIterations": 0,
+        "numQubits": 6,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 12,
+            "sx": 6,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 14,
+        "groverIterations": 1,
+        "numQubits": 6,
+        "depth": 864,
+        "gateCounts": {
+            "rz": 1134,
+            "sx": 476,
+            "cz": 164,
+            "x": 16
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 14,
+        "groverIterations": 2,
+        "numQubits": 6,
+        "depth": 1720,
+        "gateCounts": {
+            "rz": 2256,
+            "sx": 946,
+            "cz": 328,
+            "x": 31
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 14,
+        "groverIterations": 3,
+        "numQubits": 6,
+        "depth": 2576,
+        "gateCounts": {
+            "rz": 3378,
+            "sx": 1416,
+            "cz": 492,
+            "x": 46
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 14,
+        "groverIterations": 4,
+        "numQubits": 6,
+        "depth": 3432,
+        "gateCounts": {
+            "rz": 4500,
+            "sx": 1886,
+            "cz": 656,
+            "x": 61
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 14,
+        "groverIterations": 5,
+        "numQubits": 6,
+        "depth": 4288,
+        "gateCounts": {
+            "rz": 5622,
+            "sx": 2356,
+            "cz": 820,
+            "x": 76
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 14,
+        "groverIterations": 6,
+        "numQubits": 6,
+        "depth": 5144,
+        "gateCounts": {
+            "rz": 6744,
+            "sx": 2826,
+            "cz": 984,
+            "x": 91
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 14,
+        "groverIterations": 7,
+        "numQubits": 6,
+        "depth": 6000,
+        "gateCounts": {
+            "rz": 7866,
+            "sx": 3296,
+            "cz": 1148,
+            "x": 106
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 14,
+        "groverIterations": 8,
+        "numQubits": 6,
+        "depth": 6856,
+        "gateCounts": {
+            "rz": 8988,
+            "sx": 3766,
+            "cz": 1312,
+            "x": 121
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 15,
+        "groverIterations": 0,
+        "numQubits": 6,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 12,
+            "sx": 6,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 15,
+        "groverIterations": 1,
+        "numQubits": 6,
+        "depth": 863,
+        "gateCounts": {
+            "rz": 1134,
+            "sx": 476,
+            "cz": 164,
+            "x": 14
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 15,
+        "groverIterations": 2,
+        "numQubits": 6,
+        "depth": 1717,
+        "gateCounts": {
+            "rz": 2256,
+            "sx": 946,
+            "cz": 328,
+            "x": 27
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 15,
+        "groverIterations": 3,
+        "numQubits": 6,
+        "depth": 2571,
+        "gateCounts": {
+            "rz": 3378,
+            "sx": 1416,
+            "cz": 492,
+            "x": 40
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 15,
+        "groverIterations": 4,
+        "numQubits": 6,
+        "depth": 3425,
+        "gateCounts": {
+            "rz": 4500,
+            "sx": 1886,
+            "cz": 656,
+            "x": 53
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 15,
+        "groverIterations": 5,
+        "numQubits": 6,
+        "depth": 4279,
+        "gateCounts": {
+            "rz": 5622,
+            "sx": 2356,
+            "cz": 820,
+            "x": 66
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 15,
+        "groverIterations": 6,
+        "numQubits": 6,
+        "depth": 5133,
+        "gateCounts": {
+            "rz": 6744,
+            "sx": 2826,
+            "cz": 984,
+            "x": 79
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 15,
+        "groverIterations": 7,
+        "numQubits": 6,
+        "depth": 5987,
+        "gateCounts": {
+            "rz": 7866,
+            "sx": 3296,
+            "cz": 1148,
+            "x": 92
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 15,
+        "groverIterations": 8,
+        "numQubits": 6,
+        "depth": 6841,
+        "gateCounts": {
+            "rz": 8988,
+            "sx": 3766,
+            "cz": 1312,
+            "x": 105
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 16,
+        "groverIterations": 0,
+        "numQubits": 6,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 12,
+            "sx": 6,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 16,
+        "groverIterations": 1,
+        "numQubits": 6,
+        "depth": 864,
+        "gateCounts": {
+            "rz": 1134,
+            "sx": 476,
+            "cz": 164,
+            "x": 20
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 16,
+        "groverIterations": 2,
+        "numQubits": 6,
+        "depth": 1720,
+        "gateCounts": {
+            "rz": 2256,
+            "sx": 946,
+            "cz": 328,
+            "x": 39
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 16,
+        "groverIterations": 3,
+        "numQubits": 6,
+        "depth": 2576,
+        "gateCounts": {
+            "rz": 3378,
+            "sx": 1416,
+            "cz": 492,
+            "x": 58
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 16,
+        "groverIterations": 4,
+        "numQubits": 6,
+        "depth": 3432,
+        "gateCounts": {
+            "rz": 4500,
+            "sx": 1886,
+            "cz": 656,
+            "x": 77
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 16,
+        "groverIterations": 5,
+        "numQubits": 6,
+        "depth": 4288,
+        "gateCounts": {
+            "rz": 5622,
+            "sx": 2356,
+            "cz": 820,
+            "x": 96
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 16,
+        "groverIterations": 6,
+        "numQubits": 6,
+        "depth": 5144,
+        "gateCounts": {
+            "rz": 6744,
+            "sx": 2826,
+            "cz": 984,
+            "x": 115
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 16,
+        "groverIterations": 7,
+        "numQubits": 6,
+        "depth": 6000,
+        "gateCounts": {
+            "rz": 7866,
+            "sx": 3296,
+            "cz": 1148,
+            "x": 134
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 16,
+        "groverIterations": 8,
+        "numQubits": 6,
+        "depth": 6856,
+        "gateCounts": {
+            "rz": 8988,
+            "sx": 3766,
+            "cz": 1312,
+            "x": 153
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 17,
+        "groverIterations": 0,
+        "numQubits": 6,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 12,
+            "sx": 6,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 17,
+        "groverIterations": 1,
+        "numQubits": 6,
+        "depth": 863,
+        "gateCounts": {
+            "rz": 1134,
+            "sx": 476,
+            "cz": 164,
+            "x": 18
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 17,
+        "groverIterations": 2,
+        "numQubits": 6,
+        "depth": 1717,
+        "gateCounts": {
+            "rz": 2256,
+            "sx": 946,
+            "cz": 328,
+            "x": 35
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 17,
+        "groverIterations": 3,
+        "numQubits": 6,
+        "depth": 2571,
+        "gateCounts": {
+            "rz": 3378,
+            "sx": 1416,
+            "cz": 492,
+            "x": 52
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 17,
+        "groverIterations": 4,
+        "numQubits": 6,
+        "depth": 3425,
+        "gateCounts": {
+            "rz": 4500,
+            "sx": 1886,
+            "cz": 656,
+            "x": 69
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 17,
+        "groverIterations": 5,
+        "numQubits": 6,
+        "depth": 4279,
+        "gateCounts": {
+            "rz": 5622,
+            "sx": 2356,
+            "cz": 820,
+            "x": 86
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 17,
+        "groverIterations": 6,
+        "numQubits": 6,
+        "depth": 5133,
+        "gateCounts": {
+            "rz": 6744,
+            "sx": 2826,
+            "cz": 984,
+            "x": 103
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 17,
+        "groverIterations": 7,
+        "numQubits": 6,
+        "depth": 5987,
+        "gateCounts": {
+            "rz": 7866,
+            "sx": 3296,
+            "cz": 1148,
+            "x": 120
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 17,
+        "groverIterations": 8,
+        "numQubits": 6,
+        "depth": 6841,
+        "gateCounts": {
+            "rz": 8988,
+            "sx": 3766,
+            "cz": 1312,
+            "x": 137
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 18,
+        "groverIterations": 0,
+        "numQubits": 6,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 12,
+            "sx": 6,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 18,
+        "groverIterations": 1,
+        "numQubits": 6,
+        "depth": 864,
+        "gateCounts": {
+            "rz": 1134,
+            "sx": 476,
+            "cz": 164,
+            "x": 18
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 18,
+        "groverIterations": 2,
+        "numQubits": 6,
+        "depth": 1720,
+        "gateCounts": {
+            "rz": 2256,
+            "sx": 946,
+            "cz": 328,
+            "x": 35
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 18,
+        "groverIterations": 3,
+        "numQubits": 6,
+        "depth": 2576,
+        "gateCounts": {
+            "rz": 3378,
+            "sx": 1416,
+            "cz": 492,
+            "x": 52
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 18,
+        "groverIterations": 4,
+        "numQubits": 6,
+        "depth": 3432,
+        "gateCounts": {
+            "rz": 4500,
+            "sx": 1886,
+            "cz": 656,
+            "x": 69
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 18,
+        "groverIterations": 5,
+        "numQubits": 6,
+        "depth": 4288,
+        "gateCounts": {
+            "rz": 5622,
+            "sx": 2356,
+            "cz": 820,
+            "x": 86
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 18,
+        "groverIterations": 6,
+        "numQubits": 6,
+        "depth": 5144,
+        "gateCounts": {
+            "rz": 6744,
+            "sx": 2826,
+            "cz": 984,
+            "x": 103
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 18,
+        "groverIterations": 7,
+        "numQubits": 6,
+        "depth": 6000,
+        "gateCounts": {
+            "rz": 7866,
+            "sx": 3296,
+            "cz": 1148,
+            "x": 120
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 18,
+        "groverIterations": 8,
+        "numQubits": 6,
+        "depth": 6856,
+        "gateCounts": {
+            "rz": 8988,
+            "sx": 3766,
+            "cz": 1312,
+            "x": 137
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 19,
+        "groverIterations": 0,
+        "numQubits": 6,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 12,
+            "sx": 6,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 19,
+        "groverIterations": 1,
+        "numQubits": 6,
+        "depth": 863,
+        "gateCounts": {
+            "rz": 1134,
+            "sx": 476,
+            "cz": 164,
+            "x": 16
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 19,
+        "groverIterations": 2,
+        "numQubits": 6,
+        "depth": 1717,
+        "gateCounts": {
+            "rz": 2256,
+            "sx": 946,
+            "cz": 328,
+            "x": 31
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 19,
+        "groverIterations": 3,
+        "numQubits": 6,
+        "depth": 2571,
+        "gateCounts": {
+            "rz": 3378,
+            "sx": 1416,
+            "cz": 492,
+            "x": 46
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 19,
+        "groverIterations": 4,
+        "numQubits": 6,
+        "depth": 3425,
+        "gateCounts": {
+            "rz": 4500,
+            "sx": 1886,
+            "cz": 656,
+            "x": 61
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 19,
+        "groverIterations": 5,
+        "numQubits": 6,
+        "depth": 4279,
+        "gateCounts": {
+            "rz": 5622,
+            "sx": 2356,
+            "cz": 820,
+            "x": 76
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 19,
+        "groverIterations": 6,
+        "numQubits": 6,
+        "depth": 5133,
+        "gateCounts": {
+            "rz": 6744,
+            "sx": 2826,
+            "cz": 984,
+            "x": 91
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 19,
+        "groverIterations": 7,
+        "numQubits": 6,
+        "depth": 5987,
+        "gateCounts": {
+            "rz": 7866,
+            "sx": 3296,
+            "cz": 1148,
+            "x": 106
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 19,
+        "groverIterations": 8,
+        "numQubits": 6,
+        "depth": 6841,
+        "gateCounts": {
+            "rz": 8988,
+            "sx": 3766,
+            "cz": 1312,
+            "x": 121
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 20,
+        "groverIterations": 0,
+        "numQubits": 6,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 12,
+            "sx": 6,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 20,
+        "groverIterations": 1,
+        "numQubits": 6,
+        "depth": 864,
+        "gateCounts": {
+            "rz": 1134,
+            "sx": 476,
+            "cz": 164,
+            "x": 18
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 20,
+        "groverIterations": 2,
+        "numQubits": 6,
+        "depth": 1720,
+        "gateCounts": {
+            "rz": 2256,
+            "sx": 946,
+            "cz": 328,
+            "x": 35
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 20,
+        "groverIterations": 3,
+        "numQubits": 6,
+        "depth": 2576,
+        "gateCounts": {
+            "rz": 3378,
+            "sx": 1416,
+            "cz": 492,
+            "x": 52
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 20,
+        "groverIterations": 4,
+        "numQubits": 6,
+        "depth": 3432,
+        "gateCounts": {
+            "rz": 4500,
+            "sx": 1886,
+            "cz": 656,
+            "x": 69
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 20,
+        "groverIterations": 5,
+        "numQubits": 6,
+        "depth": 4288,
+        "gateCounts": {
+            "rz": 5622,
+            "sx": 2356,
+            "cz": 820,
+            "x": 86
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 20,
+        "groverIterations": 6,
+        "numQubits": 6,
+        "depth": 5144,
+        "gateCounts": {
+            "rz": 6744,
+            "sx": 2826,
+            "cz": 984,
+            "x": 103
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 20,
+        "groverIterations": 7,
+        "numQubits": 6,
+        "depth": 6000,
+        "gateCounts": {
+            "rz": 7866,
+            "sx": 3296,
+            "cz": 1148,
+            "x": 120
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 20,
+        "groverIterations": 8,
+        "numQubits": 6,
+        "depth": 6856,
+        "gateCounts": {
+            "rz": 8988,
+            "sx": 3766,
+            "cz": 1312,
+            "x": 137
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 21,
+        "groverIterations": 0,
+        "numQubits": 6,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 12,
+            "sx": 6,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 21,
+        "groverIterations": 1,
+        "numQubits": 6,
+        "depth": 863,
+        "gateCounts": {
+            "rz": 1134,
+            "sx": 476,
+            "cz": 164,
+            "x": 16
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 21,
+        "groverIterations": 2,
+        "numQubits": 6,
+        "depth": 1717,
+        "gateCounts": {
+            "rz": 2256,
+            "sx": 946,
+            "cz": 328,
+            "x": 31
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 21,
+        "groverIterations": 3,
+        "numQubits": 6,
+        "depth": 2571,
+        "gateCounts": {
+            "rz": 3378,
+            "sx": 1416,
+            "cz": 492,
+            "x": 46
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 21,
+        "groverIterations": 4,
+        "numQubits": 6,
+        "depth": 3425,
+        "gateCounts": {
+            "rz": 4500,
+            "sx": 1886,
+            "cz": 656,
+            "x": 61
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 21,
+        "groverIterations": 5,
+        "numQubits": 6,
+        "depth": 4279,
+        "gateCounts": {
+            "rz": 5622,
+            "sx": 2356,
+            "cz": 820,
+            "x": 76
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 21,
+        "groverIterations": 6,
+        "numQubits": 6,
+        "depth": 5133,
+        "gateCounts": {
+            "rz": 6744,
+            "sx": 2826,
+            "cz": 984,
+            "x": 91
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 21,
+        "groverIterations": 7,
+        "numQubits": 6,
+        "depth": 5987,
+        "gateCounts": {
+            "rz": 7866,
+            "sx": 3296,
+            "cz": 1148,
+            "x": 106
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 21,
+        "groverIterations": 8,
+        "numQubits": 6,
+        "depth": 6841,
+        "gateCounts": {
+            "rz": 8988,
+            "sx": 3766,
+            "cz": 1312,
+            "x": 121
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 22,
+        "groverIterations": 0,
+        "numQubits": 6,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 12,
+            "sx": 6,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 22,
+        "groverIterations": 1,
+        "numQubits": 6,
+        "depth": 864,
+        "gateCounts": {
+            "rz": 1134,
+            "sx": 476,
+            "cz": 164,
+            "x": 16
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 22,
+        "groverIterations": 2,
+        "numQubits": 6,
+        "depth": 1720,
+        "gateCounts": {
+            "rz": 2256,
+            "sx": 946,
+            "cz": 328,
+            "x": 31
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 22,
+        "groverIterations": 3,
+        "numQubits": 6,
+        "depth": 2576,
+        "gateCounts": {
+            "rz": 3378,
+            "sx": 1416,
+            "cz": 492,
+            "x": 46
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 22,
+        "groverIterations": 4,
+        "numQubits": 6,
+        "depth": 3432,
+        "gateCounts": {
+            "rz": 4500,
+            "sx": 1886,
+            "cz": 656,
+            "x": 61
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 22,
+        "groverIterations": 5,
+        "numQubits": 6,
+        "depth": 4288,
+        "gateCounts": {
+            "rz": 5622,
+            "sx": 2356,
+            "cz": 820,
+            "x": 76
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 22,
+        "groverIterations": 6,
+        "numQubits": 6,
+        "depth": 5144,
+        "gateCounts": {
+            "rz": 6744,
+            "sx": 2826,
+            "cz": 984,
+            "x": 91
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 22,
+        "groverIterations": 7,
+        "numQubits": 6,
+        "depth": 6000,
+        "gateCounts": {
+            "rz": 7866,
+            "sx": 3296,
+            "cz": 1148,
+            "x": 106
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 22,
+        "groverIterations": 8,
+        "numQubits": 6,
+        "depth": 6856,
+        "gateCounts": {
+            "rz": 8988,
+            "sx": 3766,
+            "cz": 1312,
+            "x": 121
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 23,
+        "groverIterations": 0,
+        "numQubits": 6,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 12,
+            "sx": 6,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 23,
+        "groverIterations": 1,
+        "numQubits": 6,
+        "depth": 863,
+        "gateCounts": {
+            "rz": 1134,
+            "sx": 476,
+            "cz": 164,
+            "x": 14
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 23,
+        "groverIterations": 2,
+        "numQubits": 6,
+        "depth": 1717,
+        "gateCounts": {
+            "rz": 2256,
+            "sx": 946,
+            "cz": 328,
+            "x": 27
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 23,
+        "groverIterations": 3,
+        "numQubits": 6,
+        "depth": 2571,
+        "gateCounts": {
+            "rz": 3378,
+            "sx": 1416,
+            "cz": 492,
+            "x": 40
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 23,
+        "groverIterations": 4,
+        "numQubits": 6,
+        "depth": 3425,
+        "gateCounts": {
+            "rz": 4500,
+            "sx": 1886,
+            "cz": 656,
+            "x": 53
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 23,
+        "groverIterations": 5,
+        "numQubits": 6,
+        "depth": 4279,
+        "gateCounts": {
+            "rz": 5622,
+            "sx": 2356,
+            "cz": 820,
+            "x": 66
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 23,
+        "groverIterations": 6,
+        "numQubits": 6,
+        "depth": 5133,
+        "gateCounts": {
+            "rz": 6744,
+            "sx": 2826,
+            "cz": 984,
+            "x": 79
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 23,
+        "groverIterations": 7,
+        "numQubits": 6,
+        "depth": 5987,
+        "gateCounts": {
+            "rz": 7866,
+            "sx": 3296,
+            "cz": 1148,
+            "x": 92
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 23,
+        "groverIterations": 8,
+        "numQubits": 6,
+        "depth": 6841,
+        "gateCounts": {
+            "rz": 8988,
+            "sx": 3766,
+            "cz": 1312,
+            "x": 105
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 24,
+        "groverIterations": 0,
+        "numQubits": 6,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 12,
+            "sx": 6,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 24,
+        "groverIterations": 1,
+        "numQubits": 6,
+        "depth": 864,
+        "gateCounts": {
+            "rz": 1134,
+            "sx": 476,
+            "cz": 164,
+            "x": 18
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 24,
+        "groverIterations": 2,
+        "numQubits": 6,
+        "depth": 1720,
+        "gateCounts": {
+            "rz": 2256,
+            "sx": 946,
+            "cz": 328,
+            "x": 35
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 24,
+        "groverIterations": 3,
+        "numQubits": 6,
+        "depth": 2576,
+        "gateCounts": {
+            "rz": 3378,
+            "sx": 1416,
+            "cz": 492,
+            "x": 52
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 24,
+        "groverIterations": 4,
+        "numQubits": 6,
+        "depth": 3432,
+        "gateCounts": {
+            "rz": 4500,
+            "sx": 1886,
+            "cz": 656,
+            "x": 69
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 24,
+        "groverIterations": 5,
+        "numQubits": 6,
+        "depth": 4288,
+        "gateCounts": {
+            "rz": 5622,
+            "sx": 2356,
+            "cz": 820,
+            "x": 86
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 24,
+        "groverIterations": 6,
+        "numQubits": 6,
+        "depth": 5144,
+        "gateCounts": {
+            "rz": 6744,
+            "sx": 2826,
+            "cz": 984,
+            "x": 103
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 24,
+        "groverIterations": 7,
+        "numQubits": 6,
+        "depth": 6000,
+        "gateCounts": {
+            "rz": 7866,
+            "sx": 3296,
+            "cz": 1148,
+            "x": 120
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 24,
+        "groverIterations": 8,
+        "numQubits": 6,
+        "depth": 6856,
+        "gateCounts": {
+            "rz": 8988,
+            "sx": 3766,
+            "cz": 1312,
+            "x": 137
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 25,
+        "groverIterations": 0,
+        "numQubits": 6,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 12,
+            "sx": 6,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 25,
+        "groverIterations": 1,
+        "numQubits": 6,
+        "depth": 863,
+        "gateCounts": {
+            "rz": 1134,
+            "sx": 476,
+            "cz": 164,
+            "x": 16
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 25,
+        "groverIterations": 2,
+        "numQubits": 6,
+        "depth": 1717,
+        "gateCounts": {
+            "rz": 2256,
+            "sx": 946,
+            "cz": 328,
+            "x": 31
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 25,
+        "groverIterations": 3,
+        "numQubits": 6,
+        "depth": 2571,
+        "gateCounts": {
+            "rz": 3378,
+            "sx": 1416,
+            "cz": 492,
+            "x": 46
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 25,
+        "groverIterations": 4,
+        "numQubits": 6,
+        "depth": 3425,
+        "gateCounts": {
+            "rz": 4500,
+            "sx": 1886,
+            "cz": 656,
+            "x": 61
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 25,
+        "groverIterations": 5,
+        "numQubits": 6,
+        "depth": 4279,
+        "gateCounts": {
+            "rz": 5622,
+            "sx": 2356,
+            "cz": 820,
+            "x": 76
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 25,
+        "groverIterations": 6,
+        "numQubits": 6,
+        "depth": 5133,
+        "gateCounts": {
+            "rz": 6744,
+            "sx": 2826,
+            "cz": 984,
+            "x": 91
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 25,
+        "groverIterations": 7,
+        "numQubits": 6,
+        "depth": 5987,
+        "gateCounts": {
+            "rz": 7866,
+            "sx": 3296,
+            "cz": 1148,
+            "x": 106
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 25,
+        "groverIterations": 8,
+        "numQubits": 6,
+        "depth": 6841,
+        "gateCounts": {
+            "rz": 8988,
+            "sx": 3766,
+            "cz": 1312,
+            "x": 121
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 26,
+        "groverIterations": 0,
+        "numQubits": 6,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 12,
+            "sx": 6,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 26,
+        "groverIterations": 1,
+        "numQubits": 6,
+        "depth": 864,
+        "gateCounts": {
+            "rz": 1134,
+            "sx": 476,
+            "cz": 164,
+            "x": 16
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 26,
+        "groverIterations": 2,
+        "numQubits": 6,
+        "depth": 1720,
+        "gateCounts": {
+            "rz": 2256,
+            "sx": 946,
+            "cz": 328,
+            "x": 31
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 26,
+        "groverIterations": 3,
+        "numQubits": 6,
+        "depth": 2576,
+        "gateCounts": {
+            "rz": 3378,
+            "sx": 1416,
+            "cz": 492,
+            "x": 46
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 26,
+        "groverIterations": 4,
+        "numQubits": 6,
+        "depth": 3432,
+        "gateCounts": {
+            "rz": 4500,
+            "sx": 1886,
+            "cz": 656,
+            "x": 61
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 26,
+        "groverIterations": 5,
+        "numQubits": 6,
+        "depth": 4288,
+        "gateCounts": {
+            "rz": 5622,
+            "sx": 2356,
+            "cz": 820,
+            "x": 76
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 26,
+        "groverIterations": 6,
+        "numQubits": 6,
+        "depth": 5144,
+        "gateCounts": {
+            "rz": 6744,
+            "sx": 2826,
+            "cz": 984,
+            "x": 91
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 26,
+        "groverIterations": 7,
+        "numQubits": 6,
+        "depth": 6000,
+        "gateCounts": {
+            "rz": 7866,
+            "sx": 3296,
+            "cz": 1148,
+            "x": 106
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 26,
+        "groverIterations": 8,
+        "numQubits": 6,
+        "depth": 6856,
+        "gateCounts": {
+            "rz": 8988,
+            "sx": 3766,
+            "cz": 1312,
+            "x": 121
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 27,
+        "groverIterations": 0,
+        "numQubits": 6,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 12,
+            "sx": 6,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 27,
+        "groverIterations": 1,
+        "numQubits": 6,
+        "depth": 863,
+        "gateCounts": {
+            "rz": 1134,
+            "sx": 476,
+            "cz": 164,
+            "x": 14
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 27,
+        "groverIterations": 2,
+        "numQubits": 6,
+        "depth": 1717,
+        "gateCounts": {
+            "rz": 2256,
+            "sx": 946,
+            "cz": 328,
+            "x": 27
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 27,
+        "groverIterations": 3,
+        "numQubits": 6,
+        "depth": 2571,
+        "gateCounts": {
+            "rz": 3378,
+            "sx": 1416,
+            "cz": 492,
+            "x": 40
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 27,
+        "groverIterations": 4,
+        "numQubits": 6,
+        "depth": 3425,
+        "gateCounts": {
+            "rz": 4500,
+            "sx": 1886,
+            "cz": 656,
+            "x": 53
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 27,
+        "groverIterations": 5,
+        "numQubits": 6,
+        "depth": 4279,
+        "gateCounts": {
+            "rz": 5622,
+            "sx": 2356,
+            "cz": 820,
+            "x": 66
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 27,
+        "groverIterations": 6,
+        "numQubits": 6,
+        "depth": 5133,
+        "gateCounts": {
+            "rz": 6744,
+            "sx": 2826,
+            "cz": 984,
+            "x": 79
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 27,
+        "groverIterations": 7,
+        "numQubits": 6,
+        "depth": 5987,
+        "gateCounts": {
+            "rz": 7866,
+            "sx": 3296,
+            "cz": 1148,
+            "x": 92
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 27,
+        "groverIterations": 8,
+        "numQubits": 6,
+        "depth": 6841,
+        "gateCounts": {
+            "rz": 8988,
+            "sx": 3766,
+            "cz": 1312,
+            "x": 105
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 28,
+        "groverIterations": 0,
+        "numQubits": 6,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 12,
+            "sx": 6,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 28,
+        "groverIterations": 1,
+        "numQubits": 6,
+        "depth": 864,
+        "gateCounts": {
+            "rz": 1134,
+            "sx": 476,
+            "cz": 164,
+            "x": 16
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 28,
+        "groverIterations": 2,
+        "numQubits": 6,
+        "depth": 1720,
+        "gateCounts": {
+            "rz": 2256,
+            "sx": 946,
+            "cz": 328,
+            "x": 31
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 28,
+        "groverIterations": 3,
+        "numQubits": 6,
+        "depth": 2576,
+        "gateCounts": {
+            "rz": 3378,
+            "sx": 1416,
+            "cz": 492,
+            "x": 46
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 28,
+        "groverIterations": 4,
+        "numQubits": 6,
+        "depth": 3432,
+        "gateCounts": {
+            "rz": 4500,
+            "sx": 1886,
+            "cz": 656,
+            "x": 61
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 28,
+        "groverIterations": 5,
+        "numQubits": 6,
+        "depth": 4288,
+        "gateCounts": {
+            "rz": 5622,
+            "sx": 2356,
+            "cz": 820,
+            "x": 76
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 28,
+        "groverIterations": 6,
+        "numQubits": 6,
+        "depth": 5144,
+        "gateCounts": {
+            "rz": 6744,
+            "sx": 2826,
+            "cz": 984,
+            "x": 91
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 28,
+        "groverIterations": 7,
+        "numQubits": 6,
+        "depth": 6000,
+        "gateCounts": {
+            "rz": 7866,
+            "sx": 3296,
+            "cz": 1148,
+            "x": 106
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 28,
+        "groverIterations": 8,
+        "numQubits": 6,
+        "depth": 6856,
+        "gateCounts": {
+            "rz": 8988,
+            "sx": 3766,
+            "cz": 1312,
+            "x": 121
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 29,
+        "groverIterations": 0,
+        "numQubits": 6,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 12,
+            "sx": 6,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 29,
+        "groverIterations": 1,
+        "numQubits": 6,
+        "depth": 863,
+        "gateCounts": {
+            "rz": 1134,
+            "sx": 476,
+            "cz": 164,
+            "x": 14
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 29,
+        "groverIterations": 2,
+        "numQubits": 6,
+        "depth": 1717,
+        "gateCounts": {
+            "rz": 2256,
+            "sx": 946,
+            "cz": 328,
+            "x": 27
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 29,
+        "groverIterations": 3,
+        "numQubits": 6,
+        "depth": 2571,
+        "gateCounts": {
+            "rz": 3378,
+            "sx": 1416,
+            "cz": 492,
+            "x": 40
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 29,
+        "groverIterations": 4,
+        "numQubits": 6,
+        "depth": 3425,
+        "gateCounts": {
+            "rz": 4500,
+            "sx": 1886,
+            "cz": 656,
+            "x": 53
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 29,
+        "groverIterations": 5,
+        "numQubits": 6,
+        "depth": 4279,
+        "gateCounts": {
+            "rz": 5622,
+            "sx": 2356,
+            "cz": 820,
+            "x": 66
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 29,
+        "groverIterations": 6,
+        "numQubits": 6,
+        "depth": 5133,
+        "gateCounts": {
+            "rz": 6744,
+            "sx": 2826,
+            "cz": 984,
+            "x": 79
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 29,
+        "groverIterations": 7,
+        "numQubits": 6,
+        "depth": 5987,
+        "gateCounts": {
+            "rz": 7866,
+            "sx": 3296,
+            "cz": 1148,
+            "x": 92
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 29,
+        "groverIterations": 8,
+        "numQubits": 6,
+        "depth": 6841,
+        "gateCounts": {
+            "rz": 8988,
+            "sx": 3766,
+            "cz": 1312,
+            "x": 105
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 30,
+        "groverIterations": 0,
+        "numQubits": 6,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 12,
+            "sx": 6,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 30,
+        "groverIterations": 1,
+        "numQubits": 6,
+        "depth": 864,
+        "gateCounts": {
+            "rz": 1134,
+            "sx": 476,
+            "cz": 164,
+            "x": 14
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 30,
+        "groverIterations": 2,
+        "numQubits": 6,
+        "depth": 1720,
+        "gateCounts": {
+            "rz": 2256,
+            "sx": 946,
+            "cz": 328,
+            "x": 27
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 30,
+        "groverIterations": 3,
+        "numQubits": 6,
+        "depth": 2576,
+        "gateCounts": {
+            "rz": 3378,
+            "sx": 1416,
+            "cz": 492,
+            "x": 40
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 30,
+        "groverIterations": 4,
+        "numQubits": 6,
+        "depth": 3432,
+        "gateCounts": {
+            "rz": 4500,
+            "sx": 1886,
+            "cz": 656,
+            "x": 53
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 30,
+        "groverIterations": 5,
+        "numQubits": 6,
+        "depth": 4288,
+        "gateCounts": {
+            "rz": 5622,
+            "sx": 2356,
+            "cz": 820,
+            "x": 66
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 30,
+        "groverIterations": 6,
+        "numQubits": 6,
+        "depth": 5144,
+        "gateCounts": {
+            "rz": 6744,
+            "sx": 2826,
+            "cz": 984,
+            "x": 79
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 30,
+        "groverIterations": 7,
+        "numQubits": 6,
+        "depth": 6000,
+        "gateCounts": {
+            "rz": 7866,
+            "sx": 3296,
+            "cz": 1148,
+            "x": 92
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 30,
+        "groverIterations": 8,
+        "numQubits": 6,
+        "depth": 6856,
+        "gateCounts": {
+            "rz": 8988,
+            "sx": 3766,
+            "cz": 1312,
+            "x": 105
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 31,
+        "groverIterations": 0,
+        "numQubits": 6,
+        "depth": 4,
+        "gateCounts": {
+            "rz": 12,
+            "sx": 6,
+            "x": 1
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 31,
+        "groverIterations": 1,
+        "numQubits": 6,
+        "depth": 863,
+        "gateCounts": {
+            "rz": 1134,
+            "sx": 476,
+            "cz": 164,
+            "x": 12
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 31,
+        "groverIterations": 2,
+        "numQubits": 6,
+        "depth": 1717,
+        "gateCounts": {
+            "rz": 2256,
+            "sx": 946,
+            "cz": 328,
+            "x": 23
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 31,
+        "groverIterations": 3,
+        "numQubits": 6,
+        "depth": 2571,
+        "gateCounts": {
+            "rz": 3378,
+            "sx": 1416,
+            "cz": 492,
+            "x": 34
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 31,
+        "groverIterations": 4,
+        "numQubits": 6,
+        "depth": 3425,
+        "gateCounts": {
+            "rz": 4500,
+            "sx": 1886,
+            "cz": 656,
+            "x": 45
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 31,
+        "groverIterations": 5,
+        "numQubits": 6,
+        "depth": 4279,
+        "gateCounts": {
+            "rz": 5622,
+            "sx": 2356,
+            "cz": 820,
+            "x": 56
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 31,
+        "groverIterations": 6,
+        "numQubits": 6,
+        "depth": 5133,
+        "gateCounts": {
+            "rz": 6744,
+            "sx": 2826,
+            "cz": 984,
+            "x": 67
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 31,
+        "groverIterations": 7,
+        "numQubits": 6,
+        "depth": 5987,
+        "gateCounts": {
+            "rz": 7866,
+            "sx": 3296,
+            "cz": 1148,
+            "x": 78
+        }
+    },
+    {
+        "searchSpaceSize": 32,
+        "markedItem": 31,
+        "groverIterations": 8,
+        "numQubits": 6,
+        "depth": 6841,
+        "gateCounts": {
+            "rz": 8988,
+            "sx": 3766,
+            "cz": 1312,
+            "x": 89
+        }
+    }
+]
