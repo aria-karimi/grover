@@ -26,8 +26,8 @@ Investigate the agreement between theoretical and empirical success probabilitie
 - `analysis.py`: Statistical analysis and visualization.
 - `config.toml`: Experimental parameters.
 - `Findings/`: Experimental data, figures, and findings.
-- `Documents/`: Project specification and preliminary presentation.
-- `Presentation/`: Final presentation.
+- `Documents/`: Project specification and supporting documents.
+- `Presentation/`: Midterm and final presentations.
 - `Report/`: LaTeX report and bibliography.
 - `RESEARCH.md`: Research progress and methodological decisions.
 
