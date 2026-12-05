@@ -3,7 +3,7 @@ searchSpaceSizes = [4, 8, 16, 32]
 
 [measurement]
 shots = [100, 1000, 10000]
-confidenceLevel = 0.95
+confidenceLevel = 0.99
 
 [noise]
 depolarizingProbabilities = [0.0, 0.001, 0.01, 0.05]

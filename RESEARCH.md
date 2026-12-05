@@ -2,6 +2,32 @@
 
 This document records research progress, significant findings, methodological decisions, and limitations. Detailed experimental results are maintained in the corresponding directories under `Findings/`.
 
+## 2026-12-04 - Analysis Methodology
+
+### Statistical Analysis
+
+- A 99% confidence level is adopted for the formal investigation to provide more conservative statistical conclusions.
+- Wilson score intervals are used for individual success probabilities and aggregated ideal measurements (Wilson, 1927; Brown et al., 2001).
+- Stratified variance estimates and normal approximations are used for aggregated noisy success probabilities to account for heterogeneous oracle instances.
+- Newcombe's method is used to assess success probability differences between adjacent iterations under ideal conditions (Newcombe, 1998).
+
+### Resource Accounting and Break-Even Analysis
+
+- Classical search is performed sequentially without replacement.
+- Quantum search attempts are repeated independently until verified success, with one additional reliable classical oracle query per attempt (Brassard et al., 2002).
+- Expected resource costs are calculated independently for each marked item before uniform aggregation.
+- Expected oracle queries constitute the primary comparison metric.
+- Gate counts and accumulated circuit depth are evaluated as secondary implementation-level resource metrics.
+- Break-even analysis includes sensitivity to the relative cost of quantum and classical oracle queries.
+- Query advantage is distinguished from physical execution-time advantage.
+
+### Physical Hardware Validation
+
+- An additional investigation using IBM Quantum hardware is planned
+  for N = 4 and N = 8, subject to the available QPU usage budget.
+- Hardware measurements will be compared against ideal theoretical
+  predictions and simulated noise results.
+
 ## 2026-12-04 - Exhaustive Marked-Item Evaluation
 
 - Every possible marked item is evaluated independently for each experimental condition, with exactly one marked item per circuit.
