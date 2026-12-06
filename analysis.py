@@ -422,8 +422,143 @@ def saveE3Figure(directory, results):
     figure.savefig(directory / "successProbabilityUnderNoise.pdf")
     plt.close(figure)
 
+def summarizeResources(records, k, gateNames):
+    """Calculate expected costs for one search size, iteration count, and noise level."""
+    zeroSuccessMarkedItems = [
+        resource["markedItem"]
+        for successes, _, resource in records
+        if successes == 0
+    ]
+    if zeroSuccessMarkedItems:
+        # The reciprocal estimate is undefined for these marked items.
+        return {
+            "expectedAttempts": None,
+            "expectedQuantumQueries": None,
+            "expectedAccumulatedDepth": None,
+            "expectedGateCounts": None,
+            "zeroSuccessMarkedItems": zeroSuccessMarkedItems
+        }
+    # The marked item stays fixed during retries, so take the reciprocal before averaging.
+    attemptsAndResources = [
+        (shots / successes, resource)
+        for successes, shots, resource in records
+    ]
+    expectedAttempts = mean(attempts for attempts, _ in attemptsAndResources)
+    return {
+        "expectedAttempts": expectedAttempts,
+        "expectedQuantumQueries": (k + 1) * expectedAttempts,
+        "expectedAccumulatedDepth": mean(
+            attempts * resource["depth"]
+            for attempts, resource in attemptsAndResources
+        ),
+        "expectedGateCounts": {
+            gate: mean(
+                attempts * resource["gateCounts"].get(gate, 0)
+                for attempts, resource in attemptsAndResources
+            )
+            for gate in gateNames
+        }
+    }
+
+def analyzeE4():
+    """Save classical and quantum search costs using the saved counts and circuits."""
+    directory = ROOT / "Findings" / "E4_Resources"
+    resources = {
+        (record["searchSpaceSize"], record["markedItem"], record["groverIterations"]): record
+        for record in loadResults("E4_Resources")
+    }
+    gateNames = sorted({
+        gate
+        for resource in resources.values()
+        for gate in resource["gateCounts"]
+    })
+    groupedRecords = {}
+    for record in loadResults("E3_Noise"):
+        N = record["searchSpaceSize"]
+        markedItem = record["markedItem"]
+        k = record["groverIterations"]
+        p = record["depolarizingProbability"]
+        successes = record["counts"].get(str(markedItem), 0)
+        resource = resources[(N, markedItem, k)]
+        key = (N, k, p)
+        if key not in groupedRecords:
+            groupedRecords[key] = []
+        groupedRecords[key].append((successes, record["shots"], resource))
+    results = []
+    for N in config["search"]["searchSpaceSizes"]:
+        kOpt = optimalIterations(N)
+        noiseResults = []
+        for p in config["noise"]["depolarizingProbabilities"]:
+            measurements = [
+                {
+                    "groverIterations": k,
+                    **summarizeResources(groupedRecords[(N, k, p)], k, gateNames)
+                }
+                for k in range(2 * kOpt + 1)
+            ]
+            noiseResults.append({
+                "depolarizingProbability": p,
+                "measurements": measurements
+            })
+        results.append({
+            "searchSpaceSize": N,
+            "numQubits": resources[(N, 0, 0)]["numQubits"],
+            "expectedClassicalQueries": (N + 1) / 2,
+            "noiseResults": noiseResults
+        })
+    with open(directory / "analysis.json", "w") as f:
+        json.dump({"results": results}, f, indent = 4)
+        f.write("\n")
+    saveE4Figure(directory / "Figures", results)
+
+def saveE4Figure(directory, results):
+    """Compare expected oracle queries at each tested noise level."""
+    directory.mkdir(exist_ok = True)
+    sizes = [str(result["searchSpaceSize"]) for result in results]
+    classicalQueries = [result["expectedClassicalQueries"] for result in results]
+    noiseLevels = [series["depolarizingProbability"] for series in results[0]["noiseResults"]]
+    numRows = (len(noiseLevels) + 1) // 2
+    figure, axes = plt.subplots(
+        numRows, 2, sharey = True,
+        figsize = (7.2, 2.6 * numRows),
+        layout = "constrained"
+    )
+    for p, axis in zip(noiseLevels, axes.flat):
+        quantumQueries = []
+        for result in results:
+            series = next(
+                series for series in result["noiseResults"]
+                if series["depolarizingProbability"] == p
+            )
+            costs = [
+                row["expectedQuantumQueries"]
+                for row in series["measurements"]
+                if row["expectedQuantumQueries"] is not None
+            ]
+            quantumQueries.append(min(costs, default = None))
+        axis.plot(
+            sizes, classicalQueries, "s-", markersize = 4,
+            color = "#ac4826", label = "Classical sequential"
+        )
+        axis.plot(
+            sizes, quantumQueries, "o-", markersize = 4,
+            color = "#24476a", label = "Grover with verification"
+        )
+        axis.set_title(f"p = {p:g}", loc = "left")
+        axis.grid(axis = "y", alpha = 0.25)
+        axis.set_axisbelow(True)
+    if len(noiseLevels) % 2:
+        axes.flat[-1].set_visible(False)
+    axes.flat[0].set_ylim(bottom = 0)
+    handles, labels = axes.flat[0].get_legend_handles_labels()
+    figure.legend(handles, labels, loc = "outside upper center", ncols = 2, frameon = False)
+    figure.supxlabel("Search-space size (N)")
+    figure.supylabel("Expected oracle queries")
+    figure.savefig(directory / "queryCostsByNoise.pdf")
+    plt.close(figure)
+
 if __name__ == "__main__":
-    analyses = {"E1": analyzeE1, "E2": analyzeE2, "E3": analyzeE3}
+    analyses = {"E1": analyzeE1, "E2": analyzeE2, "E3": analyzeE3, "E4": analyzeE4}
     parser = ArgumentParser(description = "Analyze saved Grover experiment results.")
     parser.add_argument(
         "experiment",

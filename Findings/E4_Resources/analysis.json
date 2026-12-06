@@ -1,0 +1,1264 @@
+{
+    "results": [
+        {
+            "searchSpaceSize": 4,
+            "numQubits": 3,
+            "expectedClassicalQueries": 2.5,
+            "noiseResults": [
+                {
+                    "depolarizingProbability": 0.0,
+                    "measurements": [
+                        {
+                            "groverIterations": 0,
+                            "expectedAttempts": 4.037874273957059,
+                            "expectedQuantumQueries": 4.037874273957059,
+                            "expectedAccumulatedDepth": 16.151497095828237,
+                            "expectedGateCounts": {
+                                "cz": 0.0,
+                                "rz": 24.227245643742354,
+                                "sx": 12.113622821871177,
+                                "x": 4.037874273957059
+                            }
+                        },
+                        {
+                            "groverIterations": 1,
+                            "expectedAttempts": 1.0,
+                            "expectedQuantumQueries": 2.0,
+                            "expectedAccumulatedDepth": 92.5,
+                            "expectedGateCounts": {
+                                "cz": 12.0,
+                                "rz": 84.0,
+                                "sx": 35.0,
+                                "x": 8.0
+                            }
+                        },
+                        {
+                            "groverIterations": 2,
+                            "expectedAttempts": 3.9523522014492514,
+                            "expectedQuantumQueries": 11.857056604347754,
+                            "expectedAccumulatedDepth": 693.6503281208201,
+                            "expectedGateCounts": {
+                                "cz": 94.85645283478203,
+                                "rz": 640.2810566347787,
+                                "sx": 264.8075974970999,
+                                "x": 59.26046318659522
+                            }
+                        }
+                    ]
+                },
+                {
+                    "depolarizingProbability": 0.001,
+                    "measurements": [
+                        {
+                            "groverIterations": 0,
+                            "expectedAttempts": 3.988000794225601,
+                            "expectedQuantumQueries": 3.988000794225601,
+                            "expectedAccumulatedDepth": 15.952003176902403,
+                            "expectedGateCounts": {
+                                "cz": 0.0,
+                                "rz": 23.928004765353606,
+                                "sx": 11.964002382676803,
+                                "x": 3.988000794225601
+                            }
+                        },
+                        {
+                            "groverIterations": 1,
+                            "expectedAttempts": 1.0309562214914525,
+                            "expectedQuantumQueries": 2.061912442982905,
+                            "expectedAccumulatedDepth": 95.36407490939868,
+                            "expectedGateCounts": {
+                                "cz": 12.371474657897432,
+                                "rz": 86.60032260528202,
+                                "sx": 36.083467752200846,
+                                "x": 8.248340671397479
+                            }
+                        },
+                        {
+                            "groverIterations": 2,
+                            "expectedAttempts": 3.9977058649980948,
+                            "expectedQuantumQueries": 11.993117594994285,
+                            "expectedAccumulatedDepth": 701.5994034913456,
+                            "expectedGateCounts": {
+                                "cz": 95.94494075995428,
+                                "rz": 647.6283501296913,
+                                "sx": 267.84629295487235,
+                                "x": 59.98192610632379
+                            }
+                        }
+                    ]
+                },
+                {
+                    "depolarizingProbability": 0.01,
+                    "measurements": [
+                        {
+                            "groverIterations": 0,
+                            "expectedAttempts": 4.026874487980945,
+                            "expectedQuantumQueries": 4.026874487980945,
+                            "expectedAccumulatedDepth": 16.10749795192378,
+                            "expectedGateCounts": {
+                                "cz": 0.0,
+                                "rz": 24.16124692788567,
+                                "sx": 12.080623463942835,
+                                "x": 4.026874487980945
+                            }
+                        },
+                        {
+                            "groverIterations": 1,
+                            "expectedAttempts": 1.3505362282594748,
+                            "expectedQuantumQueries": 2.7010724565189497,
+                            "expectedAccumulatedDepth": 124.92824846297749,
+                            "expectedGateCounts": {
+                                "cz": 16.2064347391137,
+                                "rz": 113.4450431737959,
+                                "sx": 47.268767989081624,
+                                "x": 10.820429565802527
+                            }
+                        },
+                        {
+                            "groverIterations": 2,
+                            "expectedAttempts": 3.5028238687349624,
+                            "expectedQuantumQueries": 10.508471606204887,
+                            "expectedAccumulatedDepth": 614.7381996381465,
+                            "expectedGateCounts": {
+                                "cz": 84.0677728496391,
+                                "rz": 567.4574667350639,
+                                "sx": 234.6891992052425,
+                                "x": 52.5351040910167
+                            }
+                        }
+                    ]
+                },
+                {
+                    "depolarizingProbability": 0.05,
+                    "measurements": [
+                        {
+                            "groverIterations": 0,
+                            "expectedAttempts": 3.9779895049481855,
+                            "expectedQuantumQueries": 3.9779895049481855,
+                            "expectedAccumulatedDepth": 15.911958019792742,
+                            "expectedGateCounts": {
+                                "cz": 0.0,
+                                "rz": 23.867937029689113,
+                                "sx": 11.933968514844556,
+                                "x": 3.9779895049481855
+                            }
+                        },
+                        {
+                            "groverIterations": 1,
+                            "expectedAttempts": 2.972982060331745,
+                            "expectedQuantumQueries": 5.94596412066349,
+                            "expectedAccumulatedDepth": 274.98605894260385,
+                            "expectedGateCounts": {
+                                "cz": 35.67578472398094,
+                                "rz": 249.73049306786658,
+                                "sx": 104.05437211161107,
+                                "x": 23.78778495992379
+                            }
+                        },
+                        {
+                            "groverIterations": 2,
+                            "expectedAttempts": 3.858473151938769,
+                            "expectedQuantumQueries": 11.575419455816307,
+                            "expectedAccumulatedDepth": 677.1447630346474,
+                            "expectedGateCounts": {
+                                "cz": 92.60335564653046,
+                                "rz": 625.0726506140807,
+                                "sx": 258.51770117989753,
+                                "x": 57.829538953253504
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "searchSpaceSize": 8,
+            "numQubits": 4,
+            "expectedClassicalQueries": 4.5,
+            "noiseResults": [
+                {
+                    "depolarizingProbability": 0.0,
+                    "measurements": [
+                        {
+                            "groverIterations": 0,
+                            "expectedAttempts": 7.806422837579574,
+                            "expectedQuantumQueries": 7.806422837579574,
+                            "expectedAccumulatedDepth": 31.225691350318296,
+                            "expectedGateCounts": {
+                                "cz": 0.0,
+                                "rz": 62.45138270063659,
+                                "sx": 31.225691350318296,
+                                "x": 7.806422837579574
+                            }
+                        },
+                        {
+                            "groverIterations": 1,
+                            "expectedAttempts": 1.280180639191561,
+                            "expectedQuantumQueries": 2.560361278383122,
+                            "expectedAccumulatedDepth": 272.6781467196616,
+                            "expectedGateCounts": {
+                                "cz": 35.84505789736371,
+                                "rz": 217.63070866256538,
+                                "sx": 89.61264474340928,
+                                "x": 14.081413962288892
+                            }
+                        },
+                        {
+                            "groverIterations": 2,
+                            "expectedAttempts": 1.05879298247537,
+                            "expectedQuantumQueries": 3.1763789474261097,
+                            "expectedAccumulatedDepth": 442.5772053252329,
+                            "expectedGateCounts": {
+                                "cz": 59.292407018620715,
+                                "rz": 351.5192701818228,
+                                "sx": 143.99584561665029,
+                                "x": 22.23892041469622
+                            }
+                        },
+                        {
+                            "groverIterations": 3,
+                            "expectedAttempts": 3.016597552948433,
+                            "expectedQuantumQueries": 12.066390211793731,
+                            "expectedAccumulatedDepth": 1879.3650782906045,
+                            "expectedGateCounts": {
+                                "cz": 253.39419444766835,
+                                "rz": 1490.1991911565258,
+                                "sx": 609.3527056955834,
+                                "x": 93.52770237969455
+                            }
+                        },
+                        {
+                            "groverIterations": 4,
+                            "expectedAttempts": 86.50147848676595,
+                            "expectedQuantumQueries": 432.50739243382975,
+                            "expectedAccumulatedDepth": 71636.51840098374,
+                            "expectedGateCounts": {
+                                "cz": 9688.165590517785,
+                                "rz": 56744.96988731845,
+                                "sx": 23182.396234453274,
+                                "x": 3533.311201865475
+                            }
+                        }
+                    ]
+                },
+                {
+                    "depolarizingProbability": 0.001,
+                    "measurements": [
+                        {
+                            "groverIterations": 0,
+                            "expectedAttempts": 8.06108721700485,
+                            "expectedQuantumQueries": 8.06108721700485,
+                            "expectedAccumulatedDepth": 32.2443488680194,
+                            "expectedGateCounts": {
+                                "cz": 0.0,
+                                "rz": 64.4886977360388,
+                                "sx": 32.2443488680194,
+                                "x": 8.06108721700485
+                            }
+                        },
+                        {
+                            "groverIterations": 1,
+                            "expectedAttempts": 1.3697137266121295,
+                            "expectedQuantumQueries": 2.739427453224259,
+                            "expectedAccumulatedDepth": 291.753310397059,
+                            "expectedGateCounts": {
+                                "cz": 38.35198434513963,
+                                "rz": 232.85133352406203,
+                                "sx": 95.87996086284907,
+                                "x": 15.07532867920892
+                            }
+                        },
+                        {
+                            "groverIterations": 2,
+                            "expectedAttempts": 1.1942466202838224,
+                            "expectedQuantumQueries": 3.5827398608514676,
+                            "expectedAccumulatedDepth": 499.1984383790842,
+                            "expectedGateCounts": {
+                                "cz": 66.87781073589406,
+                                "rz": 396.48987793422907,
+                                "sx": 162.41754035859984,
+                                "x": 25.094088003102375
+                            }
+                        },
+                        {
+                            "groverIterations": 3,
+                            "expectedAttempts": 3.1805499618966677,
+                            "expectedQuantumQueries": 12.72219984758667,
+                            "expectedAccumulatedDepth": 1981.4943330840995,
+                            "expectedGateCounts": {
+                                "cz": 267.1661967993201,
+                                "rz": 1571.1916811769538,
+                                "sx": 642.471092303127,
+                                "x": 98.60292665298829
+                            }
+                        },
+                        {
+                            "groverIterations": 4,
+                            "expectedAttempts": 14.465151404680322,
+                            "expectedQuantumQueries": 72.32575702340161,
+                            "expectedAccumulatedDepth": 11976.777512623044,
+                            "expectedGateCounts": {
+                                "cz": 1620.096957324196,
+                                "rz": 9489.139321470291,
+                                "sx": 3876.660576454326,
+                                "x": 592.1183517204682
+                            }
+                        }
+                    ]
+                },
+                {
+                    "depolarizingProbability": 0.01,
+                    "measurements": [
+                        {
+                            "groverIterations": 0,
+                            "expectedAttempts": 8.07072604612875,
+                            "expectedQuantumQueries": 8.07072604612875,
+                            "expectedAccumulatedDepth": 32.282904184515,
+                            "expectedGateCounts": {
+                                "cz": 0.0,
+                                "rz": 64.56580836903,
+                                "sx": 32.282904184515,
+                                "x": 8.07072604612875
+                            }
+                        },
+                        {
+                            "groverIterations": 1,
+                            "expectedAttempts": 2.36839324945685,
+                            "expectedQuantumQueries": 4.7367864989137,
+                            "expectedAccumulatedDepth": 504.4653919382638,
+                            "expectedGateCounts": {
+                                "cz": 66.3150109847918,
+                                "rz": 402.6268524076645,
+                                "sx": 165.7875274619795,
+                                "x": 26.066755256059793
+                            }
+                        },
+                        {
+                            "groverIterations": 2,
+                            "expectedAttempts": 3.0190143235819478,
+                            "expectedQuantumQueries": 9.057042970745844,
+                            "expectedAccumulatedDepth": 1262.0153254637783,
+                            "expectedGateCounts": {
+                                "cz": 169.0648021205891,
+                                "rz": 1002.3127554292067,
+                                "sx": 410.5859480071449,
+                                "x": 63.514988759267766
+                            }
+                        },
+                        {
+                            "groverIterations": 3,
+                            "expectedAttempts": 5.331762211392056,
+                            "expectedQuantumQueries": 21.327048845568225,
+                            "expectedAccumulatedDepth": 3321.7961161684484,
+                            "expectedGateCounts": {
+                                "cz": 447.8680257569327,
+                                "rz": 2633.8905324276757,
+                                "sx": 1077.0159667011953,
+                                "x": 165.59771083418104
+                            }
+                        },
+                        {
+                            "groverIterations": 4,
+                            "expectedAttempts": 6.833463125980981,
+                            "expectedQuantumQueries": 34.167315629904905,
+                            "expectedAccumulatedDepth": 5657.8697055857,
+                            "expectedGateCounts": {
+                                "cz": 765.34787010987,
+                                "rz": 4482.751810643524,
+                                "sx": 1831.368117762903,
+                                "x": 279.62217813764846
+                            }
+                        }
+                    ]
+                },
+                {
+                    "depolarizingProbability": 0.05,
+                    "measurements": [
+                        {
+                            "groverIterations": 0,
+                            "expectedAttempts": 8.047489393950045,
+                            "expectedQuantumQueries": 8.047489393950045,
+                            "expectedAccumulatedDepth": 32.18995757580018,
+                            "expectedGateCounts": {
+                                "cz": 0.0,
+                                "rz": 64.37991515160036,
+                                "sx": 32.18995757580018,
+                                "x": 8.047489393950045
+                            }
+                        },
+                        {
+                            "groverIterations": 1,
+                            "expectedAttempts": 7.307496850157219,
+                            "expectedQuantumQueries": 14.614993700314438,
+                            "expectedAccumulatedDepth": 1556.5344258743723,
+                            "expectedGateCounts": {
+                                "cz": 204.60991180440215,
+                                "rz": 1242.2744645267271,
+                                "sx": 511.5247795110053,
+                                "x": 80.56090102564467
+                            }
+                        },
+                        {
+                            "groverIterations": 2,
+                            "expectedAttempts": 8.015817110800139,
+                            "expectedQuantumQueries": 24.047451332400417,
+                            "expectedAccumulatedDepth": 3350.5467694343265,
+                            "expectedGateCounts": {
+                                "cz": 448.88575820480776,
+                                "rz": 2661.251280785646,
+                                "sx": 1090.1511270688188,
+                                "x": 168.45035214747432
+                            }
+                        },
+                        {
+                            "groverIterations": 3,
+                            "expectedAttempts": 7.948946703856591,
+                            "expectedQuantumQueries": 31.795786815426364,
+                            "expectedAccumulatedDepth": 4952.37801490979,
+                            "expectedGateCounts": {
+                                "cz": 667.7115231239536,
+                                "rz": 3926.779671705156,
+                                "sx": 1605.6872341790313,
+                                "x": 246.644328073569
+                            }
+                        },
+                        {
+                            "groverIterations": 4,
+                            "expectedAttempts": 8.082201082401616,
+                            "expectedQuantumQueries": 40.41100541200808,
+                            "expectedAccumulatedDepth": 6692.056093238786,
+                            "expectedGateCounts": {
+                                "cz": 905.206521228981,
+                                "rz": 5301.9239100554605,
+                                "sx": 2166.029890083633,
+                                "x": 331.58564671783523
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "searchSpaceSize": 16,
+            "numQubits": 5,
+            "expectedClassicalQueries": 8.5,
+            "noiseResults": [
+                {
+                    "depolarizingProbability": 0.0,
+                    "measurements": [
+                        {
+                            "groverIterations": 0,
+                            "expectedAttempts": 15.960659561286203,
+                            "expectedQuantumQueries": 15.960659561286203,
+                            "expectedAccumulatedDepth": 63.84263824514481,
+                            "expectedGateCounts": {
+                                "cz": 0.0,
+                                "rz": 159.606595612862,
+                                "sx": 79.803297806431,
+                                "x": 15.960659561286203
+                            }
+                        },
+                        {
+                            "groverIterations": 1,
+                            "expectedAttempts": 2.118790248993861,
+                            "expectedQuantumQueries": 4.237580497987722,
+                            "expectedAccumulatedDepth": 1197.1164906815313,
+                            "expectedGateCounts": {
+                                "cz": 152.55289792755798,
+                                "rz": 1067.8702854929059,
+                                "sx": 442.82716203971694,
+                                "x": 29.666575020807844
+                            }
+                        },
+                        {
+                            "groverIterations": 2,
+                            "expectedAttempts": 1.0997500377812262,
+                            "expectedQuantumQueries": 3.2992501133436782,
+                            "expectedAccumulatedDepth": 1238.3185425416607,
+                            "expectedGateCounts": {
+                                "cz": 158.36400544049658,
+                                "rz": 1097.5505377056638,
+                                "sx": 454.19676560364644,
+                                "x": 29.691615383701585
+                            }
+                        },
+                        {
+                            "groverIterations": 3,
+                            "expectedAttempts": 1.0396199886457451,
+                            "expectedQuantumQueries": 4.1584799545829805,
+                            "expectedAccumulatedDepth": 1753.8389208453718,
+                            "expectedGateCounts": {
+                                "cz": 224.5579175474809,
+                                "rz": 1551.1130230594515,
+                                "sx": 641.4455329944246,
+                                "x": 41.58379307642669
+                            }
+                        },
+                        {
+                            "groverIterations": 4,
+                            "expectedAttempts": 1.7236091830028355,
+                            "expectedQuantumQueries": 8.618045915014177,
+                            "expectedAccumulatedDepth": 3874.6734433903744,
+                            "expectedGateCounts": {
+                                "cz": 496.39944470481663,
+                                "rz": 3423.0878374436315,
+                                "sx": 1415.0831392453279,
+                                "x": 91.3996921508394
+                            }
+                        },
+                        {
+                            "groverIterations": 5,
+                            "expectedAttempts": 8.00295644976747,
+                            "expectedQuantumQueries": 48.01773869860482,
+                            "expectedAccumulatedDepth": 22480.304667396824,
+                            "expectedGateCounts": {
+                                "cz": 2881.0643219162894,
+                                "rz": 19847.331995423327,
+                                "sx": 8203.030361011657,
+                                "x": 527.1374846143349
+                            }
+                        },
+                        {
+                            "groverIterations": 6,
+                            "expectedAttempts": 49.07480821808378,
+                            "expectedQuantumQueries": 343.5236575265865,
+                            "expectedAccumulatedDepth": 165382.10369494234,
+                            "expectedGateCounts": {
+                                "cz": 21200.31715021219,
+                                "rz": 145948.47964058115,
+                                "sx": 60312.93930002496,
+                                "x": 3884.9419699410755
+                            }
+                        }
+                    ]
+                },
+                {
+                    "depolarizingProbability": 0.001,
+                    "measurements": [
+                        {
+                            "groverIterations": 0,
+                            "expectedAttempts": 16.167904981813848,
+                            "expectedQuantumQueries": 16.167904981813848,
+                            "expectedAccumulatedDepth": 64.67161992725539,
+                            "expectedGateCounts": {
+                                "cz": 0.0,
+                                "rz": 161.67904981813848,
+                                "sx": 80.83952490906924,
+                                "x": 16.167904981813848
+                            }
+                        },
+                        {
+                            "groverIterations": 1,
+                            "expectedAttempts": 2.483432182657034,
+                            "expectedQuantumQueries": 4.966864365314068,
+                            "expectedAccumulatedDepth": 1403.1391832012241,
+                            "expectedGateCounts": {
+                                "cz": 178.80711715130644,
+                                "rz": 1251.6498200591452,
+                                "sx": 519.0373261753201,
+                                "x": 34.77480937978982
+                            }
+                        },
+                        {
+                            "groverIterations": 2,
+                            "expectedAttempts": 1.5236170170767,
+                            "expectedQuantumQueries": 4.5708510512301,
+                            "expectedAccumulatedDepth": 1715.5927612283642,
+                            "expectedGateCounts": {
+                                "cz": 219.40085045904482,
+                                "rz": 1520.5697830425468,
+                                "sx": 629.2538280526771,
+                                "x": 41.15778676122029
+                            }
+                        },
+                        {
+                            "groverIterations": 3,
+                            "expectedAttempts": 1.626064811636034,
+                            "expectedQuantumQueries": 6.504259246544136,
+                            "expectedAccumulatedDepth": 2743.171337229989,
+                            "expectedGateCounts": {
+                                "cz": 351.22999931338336,
+                                "rz": 2426.0886989609626,
+                                "sx": 1003.2819887794329,
+                                "x": 65.0605413127
+                            }
+                        },
+                        {
+                            "groverIterations": 4,
+                            "expectedAttempts": 2.6457759331365813,
+                            "expectedQuantumQueries": 13.228879665682907,
+                            "expectedAccumulatedDepth": 5947.704297691035,
+                            "expectedGateCounts": {
+                                "cz": 761.9834687433355,
+                                "rz": 5254.511003209251,
+                                "sx": 2172.1820411051335,
+                                "x": 140.39157218586345
+                            }
+                        },
+                        {
+                            "groverIterations": 5,
+                            "expectedAttempts": 5.9360999285097025,
+                            "expectedQuantumQueries": 35.61659957105822,
+                            "expectedAccumulatedDepth": 16674.504699183755,
+                            "expectedGateCounts": {
+                                "cz": 2136.9959742634933,
+                                "rz": 14721.527822704064,
+                                "sx": 6084.502426722445,
+                                "x": 391.41286051450226
+                            }
+                        },
+                        {
+                            "groverIterations": 6,
+                            "expectedAttempts": 8.095090409898223,
+                            "expectedQuantumQueries": 56.66563286928756,
+                            "expectedAccumulatedDepth": 27280.45468135701,
+                            "expectedGateCounts": {
+                                "cz": 3497.079057076032,
+                                "rz": 24074.798879037313,
+                                "sx": 9948.866113764914,
+                                "x": 640.9061625773187
+                            }
+                        }
+                    ]
+                },
+                {
+                    "depolarizingProbability": 0.01,
+                    "measurements": [
+                        {
+                            "groverIterations": 0,
+                            "expectedAttempts": 16.116728104852406,
+                            "expectedQuantumQueries": 16.116728104852406,
+                            "expectedAccumulatedDepth": 64.46691241940962,
+                            "expectedGateCounts": {
+                                "cz": 0.0,
+                                "rz": 161.16728104852405,
+                                "sx": 80.58364052426202,
+                                "x": 16.116728104852406
+                            }
+                        },
+                        {
+                            "groverIterations": 1,
+                            "expectedAttempts": 7.8300147874098105,
+                            "expectedQuantumQueries": 15.660029574819621,
+                            "expectedAccumulatedDepth": 4423.958354886543,
+                            "expectedGateCounts": {
+                                "cz": 563.7610646935063,
+                                "rz": 3946.3274528545444,
+                                "sx": 1636.4730905686504,
+                                "x": 109.95988068003223
+                            }
+                        },
+                        {
+                            "groverIterations": 2,
+                            "expectedAttempts": 10.459084888310576,
+                            "expectedQuantumQueries": 31.377254664931726,
+                            "expectedAccumulatedDepth": 11776.929584237709,
+                            "expectedGateCounts": {
+                                "cz": 1506.108223916723,
+                                "rz": 10438.166718533956,
+                                "sx": 4319.602058872268,
+                                "x": 282.5418133709374
+                            }
+                        },
+                        {
+                            "groverIterations": 3,
+                            "expectedAttempts": 13.337906950558649,
+                            "expectedQuantumQueries": 53.351627802234596,
+                            "expectedAccumulatedDepth": 22501.04902559244,
+                            "expectedGateCounts": {
+                                "cz": 2880.9879013206682,
+                                "rz": 19900.157170233506,
+                                "sx": 8229.488588494687,
+                                "x": 533.8389846516919
+                            }
+                        },
+                        {
+                            "groverIterations": 4,
+                            "expectedAttempts": 14.869947772869118,
+                            "expectedQuantumQueries": 74.3497388643456,
+                            "expectedAccumulatedDepth": 33427.64259340978,
+                            "expectedGateCounts": {
+                                "cz": 4282.544958586306,
+                                "rz": 29531.71627691807,
+                                "sx": 12208.227121525546,
+                                "x": 787.5750550280835
+                            }
+                        },
+                        {
+                            "groverIterations": 5,
+                            "expectedAttempts": 15.519800220285612,
+                            "expectedQuantumQueries": 93.11880132171368,
+                            "expectedAccumulatedDepth": 43595.118818782285,
+                            "expectedGateCounts": {
+                                "cz": 5587.12807930282,
+                                "rz": 38489.104546308314,
+                                "sx": 15907.795225792752,
+                                "x": 1027.5602860033202
+                            }
+                        },
+                        {
+                            "groverIterations": 6,
+                            "expectedAttempts": 15.899413503185391,
+                            "expectedQuantumQueries": 111.29589452229774,
+                            "expectedAccumulatedDepth": 53581.02350573477,
+                            "expectedGateCounts": {
+                                "cz": 6868.546633376089,
+                                "rz": 47284.85575847336,
+                                "sx": 19540.379195414847,
+                                "x": 1254.551895142379
+                            }
+                        }
+                    ]
+                },
+                {
+                    "depolarizingProbability": 0.05,
+                    "measurements": [
+                        {
+                            "groverIterations": 0,
+                            "expectedAttempts": 16.128143958951977,
+                            "expectedQuantumQueries": 16.128143958951977,
+                            "expectedAccumulatedDepth": 64.51257583580791,
+                            "expectedGateCounts": {
+                                "cz": 0.0,
+                                "rz": 161.28143958951975,
+                                "sx": 80.64071979475987,
+                                "x": 16.128143958951977
+                            }
+                        },
+                        {
+                            "groverIterations": 1,
+                            "expectedAttempts": 15.933137765635475,
+                            "expectedQuantumQueries": 31.86627553127095,
+                            "expectedAccumulatedDepth": 9002.222837584042,
+                            "expectedGateCounts": {
+                                "cz": 1147.1859191257543,
+                                "rz": 8030.30143388028,
+                                "sx": 3330.025793017814,
+                                "x": 223.18307370378153
+                            }
+                        },
+                        {
+                            "groverIterations": 2,
+                            "expectedAttempts": 16.088173634901338,
+                            "expectedQuantumQueries": 48.264520904704014,
+                            "expectedAccumulatedDepth": 18115.283512898906,
+                            "expectedGateCounts": {
+                                "cz": 2316.6970034257924,
+                                "rz": 16055.997287631535,
+                                "sx": 6644.415711214252,
+                                "x": 434.23329004816225
+                            }
+                        },
+                        {
+                            "groverIterations": 3,
+                            "expectedAttempts": 15.714105931465584,
+                            "expectedQuantumQueries": 62.856423725862335,
+                            "expectedAccumulatedDepth": 26509.69670638244,
+                            "expectedGateCounts": {
+                                "cz": 3394.246881196566,
+                                "rz": 23445.44604974665,
+                                "sx": 9695.603359714265,
+                                "x": 628.0342448798477
+                            }
+                        },
+                        {
+                            "groverIterations": 4,
+                            "expectedAttempts": 15.879932901721403,
+                            "expectedQuantumQueries": 79.39966450860702,
+                            "expectedAccumulatedDepth": 35698.089163069715,
+                            "expectedGateCounts": {
+                                "cz": 4573.420675695765,
+                                "rz": 31537.546742818708,
+                                "sx": 13037.424912313272,
+                                "x": 839.4878802334916
+                            }
+                        },
+                        {
+                            "groverIterations": 5,
+                            "expectedAttempts": 15.872811482901454,
+                            "expectedQuantumQueries": 95.23686889740873,
+                            "expectedAccumulatedDepth": 44586.72745547019,
+                            "expectedGateCounts": {
+                                "cz": 5714.212133844524,
+                                "rz": 39364.572477595604,
+                                "sx": 16269.63176997399,
+                                "x": 1046.8429869803092
+                            }
+                        },
+                        {
+                            "groverIterations": 6,
+                            "expectedAttempts": 16.056293471806608,
+                            "expectedQuantumQueries": 112.39405430264625,
+                            "expectedAccumulatedDepth": 54109.70899998827,
+                            "expectedGateCounts": {
+                                "cz": 6936.318779820454,
+                                "rz": 47751.41678515285,
+                                "sx": 19733.18467685032,
+                                "x": 1266.3502945363246
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "searchSpaceSize": 32,
+            "numQubits": 6,
+            "expectedClassicalQueries": 16.5,
+            "noiseResults": [
+                {
+                    "depolarizingProbability": 0.0,
+                    "measurements": [
+                        {
+                            "groverIterations": 0,
+                            "expectedAttempts": 31.951850532397344,
+                            "expectedQuantumQueries": 31.951850532397344,
+                            "expectedAccumulatedDepth": 127.80740212958938,
+                            "expectedGateCounts": {
+                                "cz": 0.0,
+                                "rz": 383.42220638876813,
+                                "sx": 191.71110319438407,
+                                "x": 31.951850532397344
+                            }
+                        },
+                        {
+                            "groverIterations": 1,
+                            "expectedAttempts": 3.871321582673845,
+                            "expectedQuantumQueries": 7.74264316534769,
+                            "expectedAccumulatedDepth": 3342.880897353806,
+                            "expectedGateCounts": {
+                                "cz": 634.8967395585106,
+                                "rz": 4390.078674752141,
+                                "sx": 1842.7490733527504,
+                                "x": 65.81574641539868
+                            }
+                        },
+                        {
+                            "groverIterations": 2,
+                            "expectedAttempts": 1.659055354930036,
+                            "expectedQuantumQueries": 4.977166064790108,
+                            "expectedAccumulatedDepth": 2851.0831414213003,
+                            "expectedGateCounts": {
+                                "cz": 544.1701564170518,
+                                "rz": 3742.828880722161,
+                                "sx": 1569.4663657638139,
+                                "x": 54.74557251350423
+                            }
+                        },
+                        {
+                            "groverIterations": 3,
+                            "expectedAttempts": 1.116256061978967,
+                            "expectedQuantumQueries": 4.465024247915868,
+                            "expectedAccumulatedDepth": 2872.684574170778,
+                            "expectedGateCounts": {
+                                "cz": 549.1979824936518,
+                                "rz": 3770.712977364951,
+                                "sx": 1580.6185837622174,
+                                "x": 54.70062486851229
+                            }
+                        },
+                        {
+                            "groverIterations": 4,
+                            "expectedAttempts": 1.000810078460032,
+                            "expectedQuantumQueries": 5.00405039230016,
+                            "expectedAccumulatedDepth": 3431.2771896430927,
+                            "expectedGateCounts": {
+                                "cz": 656.531411469781,
+                                "rz": 4503.645353070145,
+                                "sx": 1887.5278079756206,
+                                "x": 65.05244231587147
+                            }
+                        },
+                        {
+                            "groverIterations": 5,
+                            "expectedAttempts": 1.1633229284119824,
+                            "expectedQuantumQueries": 6.979937570471894,
+                            "expectedAccumulatedDepth": 4983.091118507309,
+                            "expectedGateCounts": {
+                                "cz": 953.9248012978255,
+                                "rz": 6540.201503532165,
+                                "sx": 2740.78881933863,
+                                "x": 94.22894589219412
+                            }
+                        },
+                        {
+                            "groverIterations": 6,
+                            "expectedAttempts": 1.8310277249575921,
+                            "expectedQuantumQueries": 12.817194074703146,
+                            "expectedAccumulatedDepth": 9408.731382740845,
+                            "expectedGateCounts": {
+                                "cz": 1801.7312813582707,
+                                "rz": 12348.450977114002,
+                                "sx": 5174.484350730156,
+                                "x": 177.61654705306967
+                            }
+                        },
+                        {
+                            "groverIterations": 7,
+                            "expectedAttempts": 4.776732467192174,
+                            "expectedQuantumQueries": 38.21385973753739,
+                            "expectedAccumulatedDepth": 28629.2278340597,
+                            "expectedGateCounts": {
+                                "cz": 5483.6888723366155,
+                                "rz": 37573.77758693364,
+                                "sx": 15744.110211865405,
+                                "x": 539.3989303985087
+                            }
+                        },
+                        {
+                            "groverIterations": 8,
+                            "expectedAttempts": 69.78400826722195,
+                            "expectedQuantumQueries": 628.0560744049975,
+                            "expectedAccumulatedDepth": 477921.93222193327,
+                            "expectedGateCounts": {
+                                "cz": 91556.6188465952,
+                                "rz": 627218.6663057909,
+                                "sx": 262806.57513435784,
+                                "x": 8985.499081577851
+                            }
+                        }
+                    ]
+                },
+                {
+                    "depolarizingProbability": 0.001,
+                    "measurements": [
+                        {
+                            "groverIterations": 0,
+                            "expectedAttempts": 32.25093568536483,
+                            "expectedQuantumQueries": 32.25093568536483,
+                            "expectedAccumulatedDepth": 129.00374274145932,
+                            "expectedGateCounts": {
+                                "cz": 0.0,
+                                "rz": 387.01122822437793,
+                                "sx": 193.50561411218897,
+                                "x": 32.25093568536483
+                            }
+                        },
+                        {
+                            "groverIterations": 1,
+                            "expectedAttempts": 5.752601031806746,
+                            "expectedQuantumQueries": 11.505202063613492,
+                            "expectedAccumulatedDepth": 4967.34157551269,
+                            "expectedGateCounts": {
+                                "cz": 943.4265692163063,
+                                "rz": 6523.449570068849,
+                                "sx": 2738.238091140011,
+                                "x": 97.7455185751941
+                            }
+                        },
+                        {
+                            "groverIterations": 2,
+                            "expectedAttempts": 3.766550245953268,
+                            "expectedQuantumQueries": 11.299650737859803,
+                            "expectedAccumulatedDepth": 6472.795007417084,
+                            "expectedGateCounts": {
+                                "cz": 1235.4284806726719,
+                                "rz": 8497.337354870573,
+                                "sx": 3563.1565326717914,
+                                "x": 124.25037166868216
+                            }
+                        },
+                        {
+                            "groverIterations": 3,
+                            "expectedAttempts": 3.7376129569553638,
+                            "expectedQuantumQueries": 14.950451827821455,
+                            "expectedAccumulatedDepth": 9618.743011598412,
+                            "expectedGateCounts": {
+                                "cz": 1838.905574822039,
+                                "rz": 12625.65656859522,
+                                "sx": 5292.459947048795,
+                                "x": 183.25851258129458
+                            }
+                        },
+                        {
+                            "groverIterations": 4,
+                            "expectedAttempts": 4.610841528362834,
+                            "expectedQuantumQueries": 23.05420764181417,
+                            "expectedAccumulatedDepth": 15808.210335078687,
+                            "expectedGateCounts": {
+                                "cz": 3024.712042606019,
+                                "rz": 20748.786877632756,
+                                "sx": 8696.047122492306,
+                                "x": 299.81101079560773
+                            }
+                        },
+                        {
+                            "groverIterations": 5,
+                            "expectedAttempts": 6.698697460874402,
+                            "expectedQuantumQueries": 40.19218476524641,
+                            "expectedAccumulatedDepth": 28693.81185258679,
+                            "expectedGateCounts": {
+                                "cz": 5492.93191791701,
+                                "rz": 37660.07712503589,
+                                "sx": 15782.131217820091,
+                                "x": 542.4974653632501
+                            }
+                        },
+                        {
+                            "groverIterations": 6,
+                            "expectedAttempts": 10.27691266323718,
+                            "expectedQuantumQueries": 71.93838864266026,
+                            "expectedAccumulatedDepth": 52807.31340727851,
+                            "expectedGateCounts": {
+                                "cz": 10112.482060625385,
+                                "rz": 69307.49900087154,
+                                "sx": 29042.55518630827,
+                                "x": 997.1564351336734
+                            }
+                        },
+                        {
+                            "groverIterations": 7,
+                            "expectedAttempts": 15.013473583579675,
+                            "expectedQuantumQueries": 120.1077886686374,
+                            "expectedAccumulatedDepth": 89984.3825816323,
+                            "expectedGateCounts": {
+                                "cz": 17235.467673949468,
+                                "rz": 118095.98320843773,
+                                "sx": 49484.40893147861,
+                                "x": 1700.0242647553025
+                            }
+                        },
+                        {
+                            "groverIterations": 8,
+                            "expectedAttempts": 18.756855305025017,
+                            "expectedQuantumQueries": 168.81169774522516,
+                            "expectedAccumulatedDepth": 128456.69635442692,
+                            "expectedGateCounts": {
+                                "cz": 24608.994160192822,
+                                "rz": 168586.61548156486,
+                                "sx": 70638.31707872421,
+                                "x": 2418.53890770663
+                            }
+                        }
+                    ]
+                },
+                {
+                    "depolarizingProbability": 0.01,
+                    "measurements": [
+                        {
+                            "groverIterations": 0,
+                            "expectedAttempts": 31.967977347191148,
+                            "expectedQuantumQueries": 31.967977347191148,
+                            "expectedAccumulatedDepth": 127.87190938876459,
+                            "expectedGateCounts": {
+                                "cz": 0.0,
+                                "rz": 383.61572816629376,
+                                "sx": 191.80786408314688,
+                                "x": 31.967977347191148
+                            }
+                        },
+                        {
+                            "groverIterations": 1,
+                            "expectedAttempts": 28.735700962150126,
+                            "expectedQuantumQueries": 57.47140192430025,
+                            "expectedAccumulatedDepth": 24813.27490151581,
+                            "expectedGateCounts": {
+                                "cz": 4712.654957792621,
+                                "rz": 32586.28489107824,
+                                "sx": 13678.19365798346,
+                                "x": 488.0449795540007
+                            }
+                        },
+                        {
+                            "groverIterations": 2,
+                            "expectedAttempts": 30.721922842659193,
+                            "expectedQuantumQueries": 92.16576852797758,
+                            "expectedAccumulatedDepth": 52795.72627838483,
+                            "expectedGateCounts": {
+                                "cz": 10076.790692392216,
+                                "rz": 69308.65793303914,
+                                "sx": 29062.939009155598,
+                                "x": 1012.0554847583988
+                            }
+                        },
+                        {
+                            "groverIterations": 3,
+                            "expectedAttempts": 31.859422297371864,
+                            "expectedQuantumQueries": 127.43768918948746,
+                            "expectedAccumulatedDepth": 81990.42773037573,
+                            "expectedGateCounts": {
+                                "cz": 15674.835770306958,
+                                "rz": 107621.12852052216,
+                                "sx": 45112.94197307856,
+                                "x": 1562.1228072955714
+                            }
+                        },
+                        {
+                            "groverIterations": 4,
+                            "expectedAttempts": 32.254347116911504,
+                            "expectedQuantumQueries": 161.27173558455752,
+                            "expectedAccumulatedDepth": 110583.9805156338,
+                            "expectedGateCounts": {
+                                "cz": 21158.851708693946,
+                                "rz": 145144.56202610178,
+                                "sx": 60831.698662495095,
+                                "x": 2096.164097895445
+                            }
+                        },
+                        {
+                            "groverIterations": 5,
+                            "expectedAttempts": 32.18430114608994,
+                            "expectedQuantumQueries": 193.10580687653965,
+                            "expectedAccumulatedDepth": 137859.98943621776,
+                            "expectedGateCounts": {
+                                "cz": 26391.12693979375,
+                                "rz": 180940.14104331765,
+                                "sx": 75826.2135001879,
+                                "x": 2604.016829212947
+                            }
+                        },
+                        {
+                            "groverIterations": 6,
+                            "expectedAttempts": 31.954207878429848,
+                            "expectedQuantumQueries": 223.67945514900893,
+                            "expectedAccumulatedDepth": 164194.19487878197,
+                            "expectedGateCounts": {
+                                "cz": 31442.94055237497,
+                                "rz": 215499.1779321309,
+                                "sx": 90302.59146444275,
+                                "x": 3101.0838404541487
+                            }
+                        },
+                        {
+                            "groverIterations": 7,
+                            "expectedAttempts": 31.9354864871882,
+                            "expectedQuantumQueries": 255.4838918975056,
+                            "expectedAccumulatedDepth": 191400.78755760982,
+                            "expectedGateCounts": {
+                                "cz": 36661.93848729206,
+                                "rz": 251204.53670822238,
+                                "sx": 105259.3634617723,
+                                "x": 3614.1725106760605
+                            }
+                        },
+                        {
+                            "groverIterations": 8,
+                            "expectedAttempts": 32.480395624214104,
+                            "expectedQuantumQueries": 292.32356061792694,
+                            "expectedAccumulatedDepth": 222441.90580311106,
+                            "expectedGateCounts": {
+                                "cz": 42614.2790589689,
+                                "rz": 291933.79587043636,
+                                "sx": 122321.16992079031,
+                                "x": 4181.28396144849
+                            }
+                        }
+                    ]
+                },
+                {
+                    "depolarizingProbability": 0.05,
+                    "measurements": [
+                        {
+                            "groverIterations": 0,
+                            "expectedAttempts": 32.24168182767842,
+                            "expectedQuantumQueries": 32.24168182767842,
+                            "expectedAccumulatedDepth": 128.96672731071368,
+                            "expectedGateCounts": {
+                                "cz": 0.0,
+                                "rz": 386.900181932141,
+                                "sx": 193.4500909660705,
+                                "x": 32.24168182767842
+                            }
+                        },
+                        {
+                            "groverIterations": 1,
+                            "expectedAttempts": 32.310439097415504,
+                            "expectedQuantumQueries": 64.62087819483101,
+                            "expectedAccumulatedDepth": 27899.886351610876,
+                            "expectedGateCounts": {
+                                "cz": 5298.912011976142,
+                                "rz": 36640.037936469176,
+                                "sx": 15379.769010369779,
+                                "x": 548.4119680720447
+                            }
+                        },
+                        {
+                            "groverIterations": 2,
+                            "expectedAttempts": 32.30200756063484,
+                            "expectedQuantumQueries": 96.90602268190452,
+                            "expectedAccumulatedDepth": 55511.87546204134,
+                            "expectedGateCounts": {
+                                "cz": 10595.058479888226,
+                                "rz": 72873.3290567922,
+                                "sx": 30557.699152360557,
+                                "x": 1065.5743834280352
+                            }
+                        },
+                        {
+                            "groverIterations": 3,
+                            "expectedAttempts": 32.54114507512666,
+                            "expectedQuantumQueries": 130.16458030050663,
+                            "expectedAccumulatedDepth": 83744.72411196331,
+                            "expectedGateCounts": {
+                                "cz": 16010.243376962313,
+                                "rz": 109923.98806377784,
+                                "sx": 46078.261426379344,
+                                "x": 1593.2309074867394
+                            }
+                        },
+                        {
+                            "groverIterations": 4,
+                            "expectedAttempts": 32.14464414140273,
+                            "expectedQuantumQueries": 160.72322070701364,
+                            "expectedAccumulatedDepth": 110206.63503943602,
+                            "expectedGateCounts": {
+                                "cz": 21086.88655676019,
+                                "rz": 144650.89863631228,
+                                "sx": 60624.79885068555,
+                                "x": 2090.877926388561
+                            }
+                        },
+                        {
+                            "groverIterations": 5,
+                            "expectedAttempts": 31.721266490255637,
+                            "expectedQuantumQueries": 190.32759894153384,
+                            "expectedAccumulatedDepth": 135878.5929140304,
+                            "expectedGateCounts": {
+                                "cz": 26011.438522009623,
+                                "rz": 178336.9602082172,
+                                "sx": 74735.30385104228,
+                                "x": 2564.8868255730777
+                            }
+                        },
+                        {
+                            "groverIterations": 6,
+                            "expectedAttempts": 32.181713274641204,
+                            "expectedQuantumQueries": 225.27199292248844,
+                            "expectedAccumulatedDepth": 165364.64872332063,
+                            "expectedGateCounts": {
+                                "cz": 31666.805862246943,
+                                "rz": 217033.47432418028,
+                                "sx": 90945.52171413603,
+                                "x": 3126.3637298310364
+                            }
+                        },
+                        {
+                            "groverIterations": 7,
+                            "expectedAttempts": 32.18689538918588,
+                            "expectedQuantumQueries": 257.495163113487,
+                            "expectedAccumulatedDepth": 192914.2765915077,
+                            "expectedGateCounts": {
+                                "cz": 36950.55590678538,
+                                "rz": 253182.1191313361,
+                                "sx": 106088.00720275665,
+                                "x": 3637.0828135126308
+                            }
+                        },
+                        {
+                            "groverIterations": 8,
+                            "expectedAttempts": 31.857521235105473,
+                            "expectedQuantumQueries": 286.71769111594926,
+                            "expectedAccumulatedDepth": 218176.00024503225,
+                            "expectedGateCounts": {
+                                "cz": 41797.06786045838,
+                                "rz": 286335.400861128,
+                                "sx": 119975.4249714072,
+                                "x": 4106.914644141392
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

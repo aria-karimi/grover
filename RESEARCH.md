@@ -74,7 +74,7 @@ This document records research progress, significant findings, methodological de
 - [x] E1: Ideal search and theoretical validation.
 - [x] E2: Finite-shot sampling.
 - [x] E3: Noisy search.
-- [ ] E4: Classical and quantum resource accounting.
+- [x] E4: Classical and quantum resource accounting.
 - [ ] E5: Break-even analysis.
 - [ ] Final presentation.
 - [ ] Final report.
