@@ -1,0 +1,270 @@
+{
+    "confidenceLevel": 0.99,
+    "numberOfProbabilityIntervals": 1808,
+    "results": [
+        {
+            "searchSpaceSize": 4,
+            "expectedClassicalQueries": 2.5,
+            "noiseResults": [
+                {
+                    "depolarizingProbability": 0.0,
+                    "queryMinimizingIterations": 1,
+                    "expectedQuantumQueries": 2.0,
+                    "advantageFactor": 1.25,
+                    "advantageCiLow": 1.2484012365520136,
+                    "advantageCiHigh": 1.25,
+                    "advantageConclusion": "quantum",
+                    "oracleCostBreakEven": {
+                        "groverIterations": 1,
+                        "relativeCost": 1.5,
+                        "ciLow": 1.4968024731040273,
+                        "ciHigh": 1.5
+                    }
+                },
+                {
+                    "depolarizingProbability": 0.001,
+                    "queryMinimizingIterations": 1,
+                    "expectedQuantumQueries": 2.061912442982905,
+                    "advantageFactor": 1.2124666149176186,
+                    "advantageCiLow": 1.201865652955616,
+                    "advantageCiHigh": 1.2213980637665738,
+                    "advantageConclusion": "quantum",
+                    "oracleCostBreakEven": {
+                        "groverIterations": 1,
+                        "relativeCost": 1.4249332298352373,
+                        "ciLow": 1.403731305911232,
+                        "ciHigh": 1.4427961275331476
+                    }
+                },
+                {
+                    "depolarizingProbability": 0.01,
+                    "queryMinimizingIterations": 1,
+                    "expectedQuantumQueries": 2.7010724565189497,
+                    "advantageFactor": 0.9255582885110438,
+                    "advantageCiLow": 0.9001841217062584,
+                    "advantageCiHigh": 0.9500823713127899,
+                    "advantageConclusion": "classical",
+                    "oracleCostBreakEven": {
+                        "groverIterations": 1,
+                        "relativeCost": 0.8511165770220877,
+                        "ciLow": 0.8003682434125168,
+                        "ciHigh": 0.9001647426255799
+                    }
+                },
+                {
+                    "depolarizingProbability": 0.05,
+                    "queryMinimizingIterations": 0,
+                    "expectedQuantumQueries": 3.9779895049481855,
+                    "advantageFactor": 0.6284581688539581,
+                    "advantageCiLow": 0.5799572699085329,
+                    "advantageCiHigh": 0.6787165927619065,
+                    "advantageConclusion": "classical",
+                    "oracleCostBreakEven": {
+                        "groverIterations": 1,
+                        "relativeCost": -0.1590934794537463,
+                        "ciLow": -0.20054932332858177,
+                        "ciHigh": -0.10474434234148167
+                    }
+                }
+            ]
+        },
+        {
+            "searchSpaceSize": 8,
+            "expectedClassicalQueries": 4.5,
+            "noiseResults": [
+                {
+                    "depolarizingProbability": 0.0,
+                    "queryMinimizingIterations": 1,
+                    "expectedQuantumQueries": 2.560361278383122,
+                    "advantageFactor": 1.7575644648249669,
+                    "advantageCiLow": 1.7143061785415163,
+                    "advantageCiHigh": 1.799033662516035,
+                    "advantageConclusion": "quantum",
+                    "oracleCostBreakEven": {
+                        "groverIterations": 1,
+                        "relativeCost": 2.5151289296499337,
+                        "ciLow": 2.4286123570830327,
+                        "ciHigh": 2.59806732503207
+                    }
+                },
+                {
+                    "depolarizingProbability": 0.001,
+                    "queryMinimizingIterations": 1,
+                    "expectedQuantumQueries": 2.739427453224259,
+                    "advantageFactor": 1.6426790184582465,
+                    "advantageCiLow": 1.5964739881156254,
+                    "advantageCiHigh": 1.6874200879722632,
+                    "advantageConclusion": "quantum",
+                    "oracleCostBreakEven": {
+                        "groverIterations": 1,
+                        "relativeCost": 2.285358036916493,
+                        "ciLow": 2.1929479762312507,
+                        "ciHigh": 2.3748401759445263
+                    }
+                },
+                {
+                    "depolarizingProbability": 0.01,
+                    "queryMinimizingIterations": 1,
+                    "expectedQuantumQueries": 4.7367864989137,
+                    "advantageFactor": 0.950011152293226,
+                    "advantageCiLow": 0.8996719196256389,
+                    "advantageCiHigh": 1.0008447106327074,
+                    "advantageConclusion": "inconclusive",
+                    "oracleCostBreakEven": {
+                        "groverIterations": 1,
+                        "relativeCost": 0.9000223045864519,
+                        "ciLow": 0.7993438392512777,
+                        "ciHigh": 1.0016894212654148
+                    }
+                },
+                {
+                    "depolarizingProbability": 0.05,
+                    "queryMinimizingIterations": 0,
+                    "expectedQuantumQueries": 8.047489393950045,
+                    "advantageFactor": 0.5591806064861692,
+                    "advantageCiLow": 0.49388646069209313,
+                    "advantageCiHigh": 0.6292621316067579,
+                    "advantageConclusion": "classical",
+                    "oracleCostBreakEven": {
+                        "groverIterations": 4,
+                        "relativeCost": -0.11080524494130656,
+                        "ciLow": -0.1270927061569501,
+                        "ciHigh": -0.09331940040642239
+                    }
+                }
+            ]
+        },
+        {
+            "searchSpaceSize": 16,
+            "expectedClassicalQueries": 8.5,
+            "noiseResults": [
+                {
+                    "depolarizingProbability": 0.0,
+                    "queryMinimizingIterations": 2,
+                    "expectedQuantumQueries": 3.2992501133436782,
+                    "advantageFactor": 2.576343019773526,
+                    "advantageCiLow": 2.5375904985129045,
+                    "advantageCiHigh": 2.6118106338477705,
+                    "advantageConclusion": "quantum",
+                    "oracleCostBreakEven": {
+                        "groverIterations": 2,
+                        "relativeCost": 3.3645145296602887,
+                        "ciLow": 3.306385747769357,
+                        "ciHigh": 3.417715950771656
+                    }
+                },
+                {
+                    "depolarizingProbability": 0.001,
+                    "queryMinimizingIterations": 2,
+                    "expectedQuantumQueries": 4.5708510512301,
+                    "advantageFactor": 1.8596099292521233,
+                    "advantageCiLow": 1.797730769004166,
+                    "advantageCiHigh": 1.9202364557031515,
+                    "advantageConclusion": "quantum",
+                    "oracleCostBreakEven": {
+                        "groverIterations": 1,
+                        "relativeCost": 2.422682551736048,
+                        "ciLow": 2.234099894363215,
+                        "ciHigh": 2.6136030726644894
+                    }
+                },
+                {
+                    "depolarizingProbability": 0.01,
+                    "queryMinimizingIterations": 1,
+                    "expectedQuantumQueries": 15.660029574819621,
+                    "advantageFactor": 0.5427831383963339,
+                    "advantageCiLow": 0.4803474614584034,
+                    "advantageCiHigh": 0.626342587977697,
+                    "advantageConclusion": "classical",
+                    "oracleCostBreakEven": {
+                        "groverIterations": 1,
+                        "relativeCost": 0.0855662767926677,
+                        "ciLow": -0.039305077083193196,
+                        "ciHigh": 0.21939652540225008
+                    }
+                },
+                {
+                    "depolarizingProbability": 0.05,
+                    "queryMinimizingIterations": 0,
+                    "expectedQuantumQueries": 16.128143958951977,
+                    "advantageFactor": 0.5270290258837904,
+                    "advantageCiLow": 0.4386804140708118,
+                    "advantageCiHigh": 0.6259357311819094,
+                    "advantageConclusion": "classical",
+                    "oracleCostBreakEven": {
+                        "groverIterations": 6,
+                        "relativeCost": -0.07843542767279771,
+                        "ciLow": -0.09319515034861965,
+                        "ciHigh": -0.06191699947688515
+                    }
+                }
+            ]
+        },
+        {
+            "searchSpaceSize": 32,
+            "expectedClassicalQueries": 16.5,
+            "noiseResults": [
+                {
+                    "depolarizingProbability": 0.0,
+                    "queryMinimizingIterations": 3,
+                    "expectedQuantumQueries": 4.465024247915868,
+                    "advantageFactor": 3.695388666187351,
+                    "advantageCiLow": 3.635632050512536,
+                    "advantageCiHigh": 3.7505211384798094,
+                    "advantageConclusion": "quantum",
+                    "oracleCostBreakEven": {
+                        "groverIterations": 3,
+                        "relativeCost": 4.593851554916468,
+                        "ciLow": 4.514176067350048,
+                        "ciHigh": 4.667361517973079
+                    }
+                },
+                {
+                    "depolarizingProbability": 0.001,
+                    "queryMinimizingIterations": 2,
+                    "expectedQuantumQueries": 11.299650737859803,
+                    "advantageFactor": 1.4602221239207225,
+                    "advantageCiLow": 1.3514562355171287,
+                    "advantageCiHigh": 1.5803922531500383,
+                    "advantageConclusion": "quantum",
+                    "oracleCostBreakEven": {
+                        "groverIterations": 1,
+                        "relativeCost": 1.8682677468452509,
+                        "ciLow": 1.5909779532724948,
+                        "ciHigh": 2.1607845063000766
+                    }
+                },
+                {
+                    "depolarizingProbability": 0.01,
+                    "queryMinimizingIterations": 0,
+                    "expectedQuantumQueries": 31.967977347191148,
+                    "advantageFactor": 0.516141506883599,
+                    "advantageCiLow": 0.39547528121133113,
+                    "advantageCiHigh": 0.6587995472898869,
+                    "advantageConclusion": "classical",
+                    "oracleCostBreakEven": {
+                        "groverIterations": 8,
+                        "relativeCost": -0.06150015769935979,
+                        "ciLow": -0.07645513624929985,
+                        "ciHigh": -0.043793185986236424
+                    }
+                },
+                {
+                    "depolarizingProbability": 0.05,
+                    "queryMinimizingIterations": 0,
+                    "expectedQuantumQueries": 32.24168182767842,
+                    "advantageFactor": 0.5117599040951795,
+                    "advantageCiLow": 0.3916649721221512,
+                    "advantageCiHigh": 0.65385762072387,
+                    "advantageConclusion": "classical",
+                    "oracleCostBreakEven": {
+                        "groverIterations": 8,
+                        "relativeCost": -0.060258616488742284,
+                        "ciLow": -0.07536189256069797,
+                        "ciHigh": -0.0424078036540584
+                    }
+                }
+            ]
+        }
+    ]
+}

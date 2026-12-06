@@ -1,8 +1,8 @@
 from argparse import ArgumentParser
-from math import hypot, sqrt
+from math import hypot, inf, nan, sqrt
 from pathlib import Path
 from statistics import NormalDist, mean
-from scipy.stats import binomtest
+from scipy.stats import beta, binomtest
 import matplotlib.pyplot as plt
 from matplotlib.ticker import PercentFormatter
 import json
@@ -557,8 +557,166 @@ def saveE4Figure(directory, results):
     figure.savefig(directory / "queryCostsByNoise.pdf")
     plt.close(figure)
 
+def expectedAttemptBounds(records, confidenceLevel):
+    """Propagate simultaneous binomial bounds to mean attempts per setting."""
+    tailProbability = (1 - confidenceLevel) / (2 * len(records))
+    groupedBounds = {}
+    for record in records:
+        successes = record["counts"].get(str(record["markedItem"]), 0)
+        shots = record["shots"]
+        failures = shots - successes
+        # Clopper-Pearson bounds with Bonferroni adjustment across all E3 records.
+        low = beta.ppf(tailProbability, successes, failures + 1) if successes else 0.0
+        high = beta.isf(tailProbability, successes + 1, failures) if failures else 1.0
+        key = (record["searchSpaceSize"], record["groverIterations"], record["depolarizingProbability"])
+        if key not in groupedBounds:
+            groupedBounds[key] = []
+        # while the lower bound could be zero, the upper bound is always positive
+        # because even with zero successes, a small success probability is plausible.
+        groupedBounds[key].append((1 / float(high), 1 / float(low) if low else inf))
+    return {
+        key: (mean(low for low, _ in bounds), mean(high for _, high in bounds))
+        for key, bounds in groupedBounds.items()
+    }
+
+def summarizeBreakEven(measurements, attemptBounds, classicalQueries):
+    """Compare the best tested iteration with the classical baseline."""
+    best = min(
+        (row for row in measurements if row["expectedQuantumQueries"] is not None),
+        key = lambda row: row["expectedQuantumQueries"],
+        default = None
+    )
+    bestCost = best["expectedQuantumQueries"] if best is not None else None
+    # Taking the minimum on both sides bounds the optimum even after selecting k.
+    costLow = min((k + 1) * low for k, (low, _) in attemptBounds.items())
+    costHigh = min((k + 1) * high for k, (_, high) in attemptBounds.items())
+    advantageLow = classicalQueries / costHigh
+    advantageHigh = classicalQueries / costLow
+    if advantageLow > 1:
+        conclusion = "quantum"
+    elif advantageHigh < 1:
+        conclusion = "classical"
+    else:
+        conclusion = "inconclusive"
+
+    # Solve (alpha * k + 1) * attempts = classicalQueries for each k > 0.
+    # A negative threshold means verification alone exceeds the classical cost.
+    thresholds = []
+    for row in measurements:
+        k = row["groverIterations"]
+        attempts = row["expectedAttempts"]
+        if k > 0 and attempts is not None:
+            thresholds.append(((classicalQueries / attempts - 1) / k, k))
+    relativeCost, relativeCostIterations = max(
+        thresholds, key = lambda threshold: threshold[0], default = (None, None)
+    )
+    return {
+        "queryMinimizingIterations": best["groverIterations"] if best is not None else None,
+        "expectedQuantumQueries": bestCost,
+        "advantageFactor": classicalQueries / bestCost if bestCost is not None else None,
+        "advantageCiLow": advantageLow,
+        "advantageCiHigh": advantageHigh,
+        "advantageConclusion": conclusion,
+        "oracleCostBreakEven": {
+            "groverIterations": relativeCostIterations,
+            "relativeCost": relativeCost,
+            "ciLow": max(
+                (classicalQueries / high - 1) / k
+                for k, (_, high) in attemptBounds.items() if k > 0
+            ),
+            "ciHigh": max(
+                (classicalQueries / low - 1) / k
+                for k, (low, _) in attemptBounds.items() if k > 0
+            )
+        }
+    }
+
+def analyzeE5():
+    """Save the query advantage and relative oracle cost at break-even."""
+    directory = ROOT / "Findings" / "E5_BreakEven"
+    with open(ROOT / "Findings" / "E4_Resources" / "analysis.json", "r") as f:
+        resourceResults = json.load(f)["results"]
+    confidenceLevel = config["measurement"]["confidenceLevel"]
+    records = loadResults("E3_Noise")
+    bounds = expectedAttemptBounds(records, confidenceLevel)
+    results = []
+    for result in resourceResults:
+        N = result["searchSpaceSize"]
+        classicalQueries = result["expectedClassicalQueries"]
+        noiseResults = []
+        for series in result["noiseResults"]:
+            p = series["depolarizingProbability"]
+            measurements = series["measurements"]
+            attemptBounds = {
+                row["groverIterations"]: bounds[(N, row["groverIterations"], p)]
+                for row in measurements
+            }
+            noiseResults.append({
+                "depolarizingProbability": p,
+                **summarizeBreakEven(measurements, attemptBounds, classicalQueries)
+            })
+        results.append({
+            "searchSpaceSize": N,
+            "expectedClassicalQueries": classicalQueries,
+            "noiseResults": noiseResults
+        })
+    with open(directory / "analysis.json", "w") as f:
+        json.dump({
+            "confidenceLevel": confidenceLevel,
+            "numberOfProbabilityIntervals": len(records),
+            "results": results
+        }, f, indent = 4)
+        f.write("\n")
+    saveE5Figure(directory / "Figures", results, confidenceLevel)
+
+def saveE5Figure(directory, results, confidenceLevel):
+    """Plot query advantage and simultaneous intervals at equal oracle prices."""
+    directory.mkdir(exist_ok = True)
+    noiseLevels = [row["depolarizingProbability"] for row in results[0]["noiseResults"]]
+    positions = range(len(noiseLevels))
+    numRows = (len(results) + 1) // 2
+    figure, axes = plt.subplots(
+        numRows, 2, sharex = True, sharey = True,
+        figsize = (7.8, 2.45 * numRows),
+        layout = "constrained"
+    )
+    for result, axis in zip(results, axes.flat):
+        N = result["searchSpaceSize"]
+        series = result["noiseResults"]
+        measured = [row["advantageFactor"] if row["advantageFactor"] is not None else nan for row in series]
+        lowerErrors = [value - row["advantageCiLow"] for value, row in zip(measured, series)]
+        upperErrors = [row["advantageCiHigh"] - value for value, row in zip(measured, series)]
+        axis.axvline(1, color = "#333333", linestyle = "--", linewidth = 1, label = "Break-even")
+        axis.errorbar(
+            measured, positions, xerr = [lowerErrors, upperErrors],
+            fmt = "o", color = "#24476a", markersize = 3.5, capsize = 3,
+            label = f"Estimate and {confidenceLevel:.0%} simultaneous interval"
+        )
+        axis.set_title(f"N = {N}", loc = "left")
+        axis.set_yticks(positions, [f"{p:g}" for p in noiseLevels])
+        axis.tick_params(axis = "x", labelbottom = True)
+        axis.tick_params(axis = "y", labelleft = True)
+        axis.grid(axis = "x", alpha = 0.25)
+        axis.set_axisbelow(True)
+    if len(results) % 2:
+        axes.flat[-1].set_visible(False)
+    axes.flat[0].set_xlim(left = 0)
+    axes.flat[0].set_ylim(len(noiseLevels) - 0.5, -0.5)
+    handles, labels = axes.flat[0].get_legend_handles_labels()
+    figure.legend(handles, labels, loc = "outside upper center", ncols = 2, frameon = False)
+    figure.supxlabel(r"Query advantage factor ($\alpha = 1$)")
+    figure.supylabel("Tested depolarizing probability (p)")
+    figure.savefig(directory / "queryAdvantageByNoise.pdf")
+    plt.close(figure)
+
 if __name__ == "__main__":
-    analyses = {"E1": analyzeE1, "E2": analyzeE2, "E3": analyzeE3, "E4": analyzeE4}
+    analyses = {
+        "E1": analyzeE1,
+        "E2": analyzeE2,
+        "E3": analyzeE3,
+        "E4": analyzeE4,
+        "E5": analyzeE5
+    }
     parser = ArgumentParser(description = "Analyze saved Grover experiment results.")
     parser.add_argument(
         "experiment",
