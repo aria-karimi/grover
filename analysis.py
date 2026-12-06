@@ -1,3 +1,5 @@
+from argparse import ArgumentParser
+from math import hypot
 from pathlib import Path
 from statistics import mean
 from scipy.stats import binomtest
@@ -21,6 +23,14 @@ def loadResults(directory):
     with open(ROOT / "Findings" / directory / "results.json", "r") as f:
         return json.load(f)
 
+def wilsonInterval(successes, shots, confidenceLevel):
+    """Return the Wilson score interval for a success probability."""
+    ci = binomtest(successes, shots).proportion_ci(
+        confidence_level = confidenceLevel,
+        method = "wilson"
+    )
+    return float(ci.low), float(ci.high)
+
 def analyzeE1():
     """Analyze ideal search and save the comparison with theory."""
     directory = ROOT / "Findings" / "E1_Ideal"
@@ -38,15 +48,12 @@ def analyzeE1():
     for (N, k), counts in pooledCounts.items():
         measuredProbability = counts["successes"] / counts["shots"]
         theoreticalProbability = idealSuccessProbability(N, k)
-        ci = binomtest(counts["successes"], counts["shots"]).proportion_ci(
-            confidence_level = confidenceLevel,
-            method = "wilson"
-        )
+        ciLow, ciHigh = wilsonInterval(counts["successes"], counts["shots"], confidenceLevel)
         counts.update({
             "measuredProbability": measuredProbability,
             "theoreticalProbability": theoreticalProbability,
-            "ciLow": float(ci.low),
-            "ciHigh": float(ci.high),
+            "ciLow": ciLow,
+            "ciHigh": ciHigh,
             "residual": measuredProbability - theoreticalProbability
         })
     results = []    # List of dictionaries, one per search space size.
@@ -142,5 +149,173 @@ def saveE1Figures(directory, results, confidenceLevel):
     plt.close(probabilityFigure)
     plt.close(residualFigure)
 
+def newcombeDifference(peak, neighbor):
+    """Compare independent binomial proportions using Newcombe's method 10."""
+    pPeak = peak["measuredProbability"]
+    pNeighbor = neighbor["measuredProbability"]
+    difference = pPeak - pNeighbor
+    # Each bound combines the two Wilson distances that move the difference in that direction.
+    return {
+        "measuredDifference": difference,
+        "ciLow": difference - hypot(
+            pPeak - peak["ciLow"],
+            neighbor["ciHigh"] - pNeighbor
+        ),
+        "ciHigh": difference + hypot(
+            peak["ciHigh"] - pPeak,
+            pNeighbor - neighbor["ciLow"]
+        )
+    }
+
+def summarizeSampling(successesByIteration, shots, kOpt, confidenceLevel):
+    """Calculate intervals for success probabilities and adjacent differences."""
+    measurements = {}
+    for k, successes in successesByIteration.items():
+        ciLow, ciHigh = wilsonInterval(successes, shots, confidenceLevel)
+        measurements[k] = {
+            "successes": successes,
+            "measuredProbability": successes / shots,
+            "ciLow": ciLow,
+            "ciHigh": ciHigh
+        }
+    comparisons = {
+        k: newcombeDifference(measurements[kOpt], measurements[k])
+        for k in measurements
+        if k != kOpt
+    }
+    return {"measurements": measurements, "comparisons": comparisons}
+
+def analyzeE2():
+    """Analyze finite-shot uncertainty for individual and pooled measurements."""
+    directory = ROOT / "Findings" / "E2_Sampling"
+    confidenceLevel = config["measurement"]["confidenceLevel"]
+    successCounts = {}
+    for record in loadResults("E2_Sampling"):
+        N = record["searchSpaceSize"]
+        markedItem = record["markedItem"]
+        k = record["groverIterations"]
+        shots = record["shots"]
+        successCounts[(
+            N, markedItem, k, shots
+        )] = record["counts"].get(str(markedItem), 0)
+    results = []
+    for N in config["search"]["searchSpaceSizes"]:
+        kOpt = optimalIterations(N)
+        neighbors = (kOpt - 1, kOpt + 1)
+        iterations = (neighbors[0], kOpt, neighbors[1])
+        shotResults = []
+        for shots in config["measurement"]["shots"]:
+            markedItems = []
+            pooledSuccesses = dict.fromkeys(iterations, 0)
+            for markedItem in range(N):
+                successes = {k: successCounts[(
+                    N, markedItem, k, shots
+                )] for k in iterations}
+                markedItems.append({
+                    "markedItem": markedItem,
+                    **summarizeSampling(successes, shots, kOpt, confidenceLevel)
+                })
+                for k in iterations:
+                    pooledSuccesses[k] += successes[k]
+            # Count how many marked items favor the optimum or neighbor.
+            resolvedMarkedItems = {}
+            for k in neighbors:
+                comparisons = [item["comparisons"][k] for item in markedItems]
+                resolvedMarkedItems[k] = {
+                    "favoringOptimum": sum(
+                        comparison["ciLow"] > 0
+                        for comparison in comparisons
+                    ),
+                    "favoringNeighbor": sum(
+                        comparison["ciHigh"] < 0
+                        for comparison in comparisons
+                    )
+                }
+            shotResults.append({
+                "shotsPerMarkedItem": shots,
+                "markedItems": markedItems,
+                "pooled": summarizeSampling(
+                    pooledSuccesses, N * shots,
+                    kOpt, confidenceLevel
+                ),
+                "resolvedMarkedItems": resolvedMarkedItems
+            })
+        results.append({
+            "searchSpaceSize": N,
+            "theoreticalOptimalIterations": kOpt,
+            "theoreticalDifferences": {
+                k: idealSuccessProbability(N, kOpt) - idealSuccessProbability(N, k)
+                for k in neighbors
+            },
+            "shotResults": shotResults
+        })
+
+    with open(directory / "analysis.json", "w") as f:
+        json.dump(
+            {"confidenceLevel": confidenceLevel, "results": results},
+            f, indent = 4
+        )
+        f.write("\n")
+    saveE2Figure(directory / "Figures", results, confidenceLevel)
+
+def saveE2Figure(directory, results, confidenceLevel):
+    """Show how shot count and pooling affect the closest theoretical comparison."""
+    directory.mkdir(exist_ok = True)
+    # Select the example by its theoretical gap before looking at the measured differences.
+    _, N, k = min([
+        (difference, result["searchSpaceSize"], neighbor)
+        for result in results
+        for neighbor, difference in result["theoreticalDifferences"].items()
+    ], key = lambda record: abs(record[0])
+    )
+    # Select the first result with the chosen search space size, which must be unique.
+    result = [result for result in results if result["searchSpaceSize"] == N][0]
+    kOpt = result["theoreticalOptimalIterations"]
+    shotResults = result["shotResults"]
+    figure, axes = plt.subplots(
+        1, len(shotResults), sharex = True, sharey = True, squeeze = False,
+        figsize = (2.45 * len(shotResults) + 0.45, max(3.2, 2 + 0.18 * N)),
+        layout = "constrained"
+    )
+    positions = range(N + 1)
+    labels = ["Pooled"] + [str(markedItem) for markedItem in range(N)]
+    colors = ["#24476a"] + ["#ac4826"] * N
+    for axis, shotResult in zip(axes.flat, shotResults):
+        shots = shotResult["shotsPerMarkedItem"]
+        comparisons = [shotResult["pooled"]["comparisons"][k]]
+        comparisons += [item["comparisons"][k] for item in shotResult["markedItems"]]
+        measured = [
+            100 * comparison["measuredDifference"]
+            for comparison in comparisons
+        ]
+        lower = [100 * comparison["ciLow"] for comparison in comparisons]
+        upper = [100 * comparison["ciHigh"] for comparison in comparisons]
+        axis.axvline(0, color = "#59636d", linestyle = "--", linewidth = 0.9)
+        axis.hlines(positions, lower, upper, colors = colors)
+        axis.scatter(measured, positions, color = colors, s = 13, zorder = 3)
+        axis.set_title(f"{shots:,} shots per item")
+        axis.grid(axis = "x", alpha = 0.25)
+        axis.set_axisbelow(True)
+    axes.flat[0].set_yticks(positions, labels)
+    axes.flat[0].set_ylim(N + 0.7, -0.7)
+    figure.suptitle(f"N = {N}, k = {kOpt} vs k = {k}\nPointwise {confidenceLevel:.0%} Newcombe intervals")
+    figure.supxlabel("Success probability difference (percentage points)")
+    figure.supylabel("Marked item")
+    figure.savefig(directory / "adjacentIterationDifferences.pdf")
+    plt.close(figure)
+
 if __name__ == "__main__":
-    analyzeE1()
+    analyses = {"E1": analyzeE1, "E2": analyzeE2}
+    parser = ArgumentParser(description = "Analyze saved Grover experiment results.")
+    parser.add_argument(
+        "experiment",
+        choices = analyses.keys(),
+        nargs = "*",
+        type = str.upper,
+        default = [],
+    )
+    if not parser.parse_args().experiment:
+        print("Please specify one or more experiments to analyze.")
+    else:
+        for experiment in parser.parse_args().experiment:
+            analyses[experiment]()

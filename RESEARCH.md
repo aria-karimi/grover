@@ -71,8 +71,8 @@ This document records research progress, significant findings, methodological de
 - [x] Establish the theoretical baseline for all search-space sizes.
 - [x] Refine and validate the circuit implementation.
 - [x] Define the experimental configuration.
-- [ ] E1: Ideal search and theoretical validation.
-- [ ] E2: Finite-shot sampling.
+- [x] E1: Ideal search and theoretical validation.
+- [x] E2: Finite-shot sampling.
 - [ ] E3: Noisy search.
 - [ ] E4: Classical and quantum resource accounting.
 - [ ] E5: Break-even analysis.

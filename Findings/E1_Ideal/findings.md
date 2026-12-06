@@ -29,4 +29,4 @@ All 24 theoretical probabilities fell within their corresponding pointwise 99% W
 
 ## Reproducibility
 
-Run `python analysis.py` from the repository root to regenerate the derived results and both figures using the saved counts. [Raw measurement counts](results.json) · [Derived results](analysis.json)
+Run `python analysis.py E1` from the repository root to regenerate the derived results and both figures using the saved counts. [Raw measurement counts](results.json) · [Derived results](analysis.json)
