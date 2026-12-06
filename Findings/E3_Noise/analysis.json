@@ -1,0 +1,893 @@
+{
+    "confidenceLevel": 0.99,
+    "results": [
+        {
+            "searchSpaceSize": 4,
+            "theoreticalOptimalIterations": 1,
+            "noiseResults": [
+                {
+                    "depolarizingProbability": 0.0,
+                    "measuredOptimalIterations": 1,
+                    "measurements": [
+                        {
+                            "groverIterations": 0,
+                            "successes": 9909,
+                            "shots": 40000,
+                            "measuredProbability": 0.247725,
+                            "ciLow": 0.2422073274486942,
+                            "ciHigh": 0.25332634959859307
+                        },
+                        {
+                            "groverIterations": 1,
+                            "successes": 40000,
+                            "shots": 40000,
+                            "measuredProbability": 1.0,
+                            "ciLow": 0.9998341550940696,
+                            "ciHigh": 1.0
+                        },
+                        {
+                            "groverIterations": 2,
+                            "successes": 10121,
+                            "shots": 40000,
+                            "measuredProbability": 0.253025,
+                            "ciLow": 0.24746712749047045,
+                            "ciHigh": 0.25866479160081396
+                        }
+                    ]
+                },
+                {
+                    "depolarizingProbability": 0.001,
+                    "measuredOptimalIterations": 1,
+                    "measurements": [
+                        {
+                            "groverIterations": 0,
+                            "successes": 10032,
+                            "shots": 40000,
+                            "measuredProbability": 0.2508,
+                            "ciLow": 0.24521712721206712,
+                            "ciHigh": 0.2563828727879329
+                        },
+                        {
+                            "groverIterations": 1,
+                            "successes": 38799,
+                            "shots": 40000,
+                            "measuredProbability": 0.969975,
+                            "ciLow": 0.9677770478975163,
+                            "ciHigh": 0.9721729521024838
+                        },
+                        {
+                            "groverIterations": 2,
+                            "successes": 10007,
+                            "shots": 40000,
+                            "measuredProbability": 0.25017500000000004,
+                            "ciLow": 0.24459670365633332,
+                            "ciHigh": 0.2557532963436668
+                        }
+                    ]
+                },
+                {
+                    "depolarizingProbability": 0.01,
+                    "measuredOptimalIterations": 1,
+                    "measurements": [
+                        {
+                            "groverIterations": 0,
+                            "successes": 9935,
+                            "shots": 40000,
+                            "measuredProbability": 0.248375,
+                            "ciLow": 0.2428101821672771,
+                            "ciHigh": 0.25393981783272296
+                        },
+                        {
+                            "groverIterations": 1,
+                            "successes": 29620,
+                            "shots": 40000,
+                            "measuredProbability": 0.7404999999999999,
+                            "ciLow": 0.7348545918872702,
+                            "ciHigh": 0.7461454081127297
+                        },
+                        {
+                            "groverIterations": 2,
+                            "successes": 11420,
+                            "shots": 40000,
+                            "measuredProbability": 0.2855,
+                            "ciLow": 0.27968287900530164,
+                            "ciHigh": 0.2913171209946983
+                        }
+                    ]
+                },
+                {
+                    "depolarizingProbability": 0.05,
+                    "measuredOptimalIterations": 1,
+                    "measurements": [
+                        {
+                            "groverIterations": 0,
+                            "successes": 10056,
+                            "shots": 40000,
+                            "measuredProbability": 0.2514,
+                            "ciLow": 0.24581257793389347,
+                            "ciHigh": 0.2569874220661066
+                        },
+                        {
+                            "groverIterations": 1,
+                            "successes": 13458,
+                            "shots": 40000,
+                            "measuredProbability": 0.33645,
+                            "ciLow": 0.33036475973728574,
+                            "ciHigh": 0.3425352402627143
+                        },
+                        {
+                            "groverIterations": 2,
+                            "successes": 10367,
+                            "shots": 40000,
+                            "measuredProbability": 0.259175,
+                            "ciLow": 0.25353132934534867,
+                            "ciHigh": 0.2648186706546513
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "searchSpaceSize": 8,
+            "theoreticalOptimalIterations": 2,
+            "noiseResults": [
+                {
+                    "depolarizingProbability": 0.0,
+                    "measuredOptimalIterations": 2,
+                    "measurements": [
+                        {
+                            "groverIterations": 0,
+                            "successes": 10250,
+                            "shots": 80000,
+                            "measuredProbability": 0.128125,
+                            "ciLow": 0.12511200914924706,
+                            "ciHigh": 0.131199669539694
+                        },
+                        {
+                            "groverIterations": 1,
+                            "successes": 62492,
+                            "shots": 80000,
+                            "measuredProbability": 0.78115,
+                            "ciLow": 0.7773613556915989,
+                            "ciHigh": 0.7848920131463283
+                        },
+                        {
+                            "groverIterations": 2,
+                            "successes": 75558,
+                            "shots": 80000,
+                            "measuredProbability": 0.944475,
+                            "ciLow": 0.9423523939704884,
+                            "ciHigh": 0.9465238860019026
+                        },
+                        {
+                            "groverIterations": 3,
+                            "successes": 26525,
+                            "shots": 80000,
+                            "measuredProbability": 0.3315625,
+                            "ciLow": 0.3272893104169631,
+                            "ciHigh": 0.335863626400969
+                        },
+                        {
+                            "groverIterations": 4,
+                            "successes": 934,
+                            "shots": 80000,
+                            "measuredProbability": 0.011675,
+                            "ciLow": 0.010736447868853721,
+                            "ciHigh": 0.012694545060967184
+                        }
+                    ]
+                },
+                {
+                    "depolarizingProbability": 0.001,
+                    "measuredOptimalIterations": 2,
+                    "measurements": [
+                        {
+                            "groverIterations": 0,
+                            "successes": 9929,
+                            "shots": 80000,
+                            "measuredProbability": 0.1241125,
+                            "ciLow": 0.12110980677795177,
+                            "ciHigh": 0.12711519322204823
+                        },
+                        {
+                            "groverIterations": 1,
+                            "successes": 58409,
+                            "shots": 80000,
+                            "measuredProbability": 0.7301124999999999,
+                            "ciLow": 0.7260699662114753,
+                            "ciHigh": 0.7341550337885245
+                        },
+                        {
+                            "groverIterations": 2,
+                            "successes": 66989,
+                            "shots": 80000,
+                            "measuredProbability": 0.8373625,
+                            "ciLow": 0.8340017084625736,
+                            "ciHigh": 0.8407232915374264
+                        },
+                        {
+                            "groverIterations": 3,
+                            "successes": 25155,
+                            "shots": 80000,
+                            "measuredProbability": 0.31443750000000004,
+                            "ciLow": 0.31020909911137656,
+                            "ciHigh": 0.3186659008886235
+                        },
+                        {
+                            "groverIterations": 4,
+                            "successes": 5534,
+                            "shots": 80000,
+                            "measuredProbability": 0.069175,
+                            "ciLow": 0.06686404019805323,
+                            "ciHigh": 0.07148595980194677
+                        }
+                    ]
+                },
+                {
+                    "depolarizingProbability": 0.01,
+                    "measuredOptimalIterations": 1,
+                    "measurements": [
+                        {
+                            "groverIterations": 0,
+                            "successes": 9921,
+                            "shots": 80000,
+                            "measuredProbability": 0.1240125,
+                            "ciLow": 0.12101092317676054,
+                            "ciHigh": 0.12701407682323945
+                        },
+                        {
+                            "groverIterations": 1,
+                            "successes": 33789,
+                            "shots": 80000,
+                            "measuredProbability": 0.4223625,
+                            "ciLow": 0.41786455881953316,
+                            "ciHigh": 0.4268604411804668
+                        },
+                        {
+                            "groverIterations": 2,
+                            "successes": 26505,
+                            "shots": 80000,
+                            "measuredProbability": 0.3313125,
+                            "ciLow": 0.32702604078079966,
+                            "ciHigh": 0.33559895921920035
+                        },
+                        {
+                            "groverIterations": 3,
+                            "successes": 15010,
+                            "shots": 80000,
+                            "measuredProbability": 0.187625,
+                            "ciLow": 0.18406951612539535,
+                            "ciHigh": 0.19118048387460462
+                        },
+                        {
+                            "groverIterations": 4,
+                            "successes": 11713,
+                            "shots": 80000,
+                            "measuredProbability": 0.1464125,
+                            "ciLow": 0.14319300523833914,
+                            "ciHigh": 0.14963199476166086
+                        }
+                    ]
+                },
+                {
+                    "depolarizingProbability": 0.05,
+                    "measuredOptimalIterations": 1,
+                    "measurements": [
+                        {
+                            "groverIterations": 0,
+                            "successes": 9952,
+                            "shots": 80000,
+                            "measuredProbability": 0.1244,
+                            "ciLow": 0.12139446414231768,
+                            "ciHigh": 0.12740553585768233
+                        },
+                        {
+                            "groverIterations": 1,
+                            "successes": 10952,
+                            "shots": 80000,
+                            "measuredProbability": 0.1369,
+                            "ciLow": 0.13376951123870262,
+                            "ciHigh": 0.14003048876129737
+                        },
+                        {
+                            "groverIterations": 2,
+                            "successes": 9984,
+                            "shots": 80000,
+                            "measuredProbability": 0.12480000000000001,
+                            "ciLow": 0.12179016139696985,
+                            "ciHigh": 0.12780983860303016
+                        },
+                        {
+                            "groverIterations": 3,
+                            "successes": 10068,
+                            "shots": 80000,
+                            "measuredProbability": 0.12585,
+                            "ciLow": 0.122829342465712,
+                            "ciHigh": 0.12887065753428797
+                        },
+                        {
+                            "groverIterations": 4,
+                            "successes": 9903,
+                            "shots": 80000,
+                            "measuredProbability": 0.1237875,
+                            "ciLow": 0.12078818314694582,
+                            "ciHigh": 0.12678681685305418
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "searchSpaceSize": 16,
+            "theoreticalOptimalIterations": 3,
+            "noiseResults": [
+                {
+                    "depolarizingProbability": 0.0,
+                    "measuredOptimalIterations": 3,
+                    "measurements": [
+                        {
+                            "groverIterations": 0,
+                            "successes": 10043,
+                            "shots": 160000,
+                            "measuredProbability": 0.06276875,
+                            "ciLow": 0.061224911210310706,
+                            "ciHigh": 0.06434884958770384
+                        },
+                        {
+                            "groverIterations": 1,
+                            "successes": 75520,
+                            "shots": 160000,
+                            "measuredProbability": 0.472,
+                            "ciLow": 0.46878649346181445,
+                            "ciHigh": 0.4752158286557021
+                        },
+                        {
+                            "groverIterations": 2,
+                            "successes": 145488,
+                            "shots": 160000,
+                            "measuredProbability": 0.9093,
+                            "ciLow": 0.9074336586437253,
+                            "ciHigh": 0.9111323969741489
+                        },
+                        {
+                            "groverIterations": 3,
+                            "successes": 153903,
+                            "shots": 160000,
+                            "measuredProbability": 0.96189375,
+                            "ciLow": 0.9606415995819968,
+                            "ciHigh": 0.9631075942905869
+                        },
+                        {
+                            "groverIterations": 4,
+                            "successes": 92834,
+                            "shots": 160000,
+                            "measuredProbability": 0.5802125,
+                            "ciLow": 0.5770311539704585,
+                            "ciHigh": 0.5833871937848525
+                        },
+                        {
+                            "groverIterations": 5,
+                            "successes": 20012,
+                            "shots": 160000,
+                            "measuredProbability": 0.125075,
+                            "ciLow": 0.12296029803621994,
+                            "ciHigh": 0.12722079553199045
+                        },
+                        {
+                            "groverIterations": 6,
+                            "successes": 3278,
+                            "shots": 160000,
+                            "measuredProbability": 0.0204875,
+                            "ciLow": 0.01959495123925581,
+                            "ciHigh": 0.02141981605987467
+                        }
+                    ]
+                },
+                {
+                    "depolarizingProbability": 0.001,
+                    "measuredOptimalIterations": 2,
+                    "measurements": [
+                        {
+                            "groverIterations": 0,
+                            "successes": 9914,
+                            "shots": 160000,
+                            "measuredProbability": 0.0619625,
+                            "ciLow": 0.060410013160518014,
+                            "ciHigh": 0.06351498683948198
+                        },
+                        {
+                            "groverIterations": 1,
+                            "successes": 64441,
+                            "shots": 160000,
+                            "measuredProbability": 0.40275625,
+                            "ciLow": 0.39959802014178186,
+                            "ciHigh": 0.4059144798582181
+                        },
+                        {
+                            "groverIterations": 2,
+                            "successes": 105025,
+                            "shots": 160000,
+                            "measuredProbability": 0.65640625,
+                            "ciLow": 0.6533482221124175,
+                            "ciHigh": 0.6594642778875824
+                        },
+                        {
+                            "groverIterations": 3,
+                            "successes": 98404,
+                            "shots": 160000,
+                            "measuredProbability": 0.615025,
+                            "ciLow": 0.6118915922100717,
+                            "ciHigh": 0.6181584077899284
+                        },
+                        {
+                            "groverIterations": 4,
+                            "successes": 60483,
+                            "shots": 160000,
+                            "measuredProbability": 0.37801875,
+                            "ciLow": 0.37489623920488846,
+                            "ciHigh": 0.38114126079511157
+                        },
+                        {
+                            "groverIterations": 5,
+                            "successes": 26961,
+                            "shots": 160000,
+                            "measuredProbability": 0.16850625,
+                            "ciLow": 0.16609576535806644,
+                            "ciHigh": 0.17091673464193355
+                        },
+                        {
+                            "groverIterations": 6,
+                            "successes": 19783,
+                            "shots": 160000,
+                            "measuredProbability": 0.12364375,
+                            "ciLow": 0.12152403140751693,
+                            "ciHigh": 0.12576346859248308
+                        }
+                    ]
+                },
+                {
+                    "depolarizingProbability": 0.01,
+                    "measuredOptimalIterations": 1,
+                    "measurements": [
+                        {
+                            "groverIterations": 0,
+                            "successes": 9939,
+                            "shots": 160000,
+                            "measuredProbability": 0.06211875,
+                            "ciLow": 0.06056440480921859,
+                            "ciHigh": 0.0636730951907814
+                        },
+                        {
+                            "groverIterations": 1,
+                            "successes": 20454,
+                            "shots": 160000,
+                            "measuredProbability": 0.1278375,
+                            "ciLow": 0.1256873115030075,
+                            "ciHigh": 0.1299876884969925
+                        },
+                        {
+                            "groverIterations": 2,
+                            "successes": 15314,
+                            "shots": 160000,
+                            "measuredProbability": 0.0957125,
+                            "ciLow": 0.09381801156977715,
+                            "ciHigh": 0.09760698843022286
+                        },
+                        {
+                            "groverIterations": 3,
+                            "successes": 12014,
+                            "shots": 160000,
+                            "measuredProbability": 0.0750875,
+                            "ciLow": 0.07339048092204006,
+                            "ciHigh": 0.07678451907795994
+                        },
+                        {
+                            "groverIterations": 4,
+                            "successes": 10770,
+                            "shots": 160000,
+                            "measuredProbability": 0.0673125,
+                            "ciLow": 0.06569895878031715,
+                            "ciHigh": 0.06892604121968285
+                        },
+                        {
+                            "groverIterations": 5,
+                            "successes": 10324,
+                            "shots": 160000,
+                            "measuredProbability": 0.064525,
+                            "ciLow": 0.06294288553880589,
+                            "ciHigh": 0.0661071144611941
+                        },
+                        {
+                            "groverIterations": 6,
+                            "successes": 10084,
+                            "shots": 160000,
+                            "measuredProbability": 0.063025,
+                            "ciLow": 0.06146016261315024,
+                            "ciHigh": 0.06458983738684976
+                        }
+                    ]
+                },
+                {
+                    "depolarizingProbability": 0.05,
+                    "measuredOptimalIterations": 3,
+                    "measurements": [
+                        {
+                            "groverIterations": 0,
+                            "successes": 9931,
+                            "shots": 160000,
+                            "measuredProbability": 0.06206875,
+                            "ciLow": 0.06051498338835511,
+                            "ciHigh": 0.06362251661164488
+                        },
+                        {
+                            "groverIterations": 1,
+                            "successes": 10051,
+                            "shots": 160000,
+                            "measuredProbability": 0.06281874999999999,
+                            "ciLow": 0.06125624347163959,
+                            "ciHigh": 0.0643812565283604
+                        },
+                        {
+                            "groverIterations": 2,
+                            "successes": 9957,
+                            "shots": 160000,
+                            "measuredProbability": 0.06223125,
+                            "ciLow": 0.06067559363332289,
+                            "ciHigh": 0.06378690636667712
+                        },
+                        {
+                            "groverIterations": 3,
+                            "successes": 10199,
+                            "shots": 160000,
+                            "measuredProbability": 0.06374375,
+                            "ciLow": 0.06217059660447632,
+                            "ciHigh": 0.06531690339552369
+                        },
+                        {
+                            "groverIterations": 4,
+                            "successes": 10100,
+                            "shots": 160000,
+                            "measuredProbability": 0.063125,
+                            "ciLow": 0.06155902591561041,
+                            "ciHigh": 0.06469097408438959
+                        },
+                        {
+                            "groverIterations": 5,
+                            "successes": 10095,
+                            "shots": 160000,
+                            "measuredProbability": 0.06309375,
+                            "ciLow": 0.06152808383973977,
+                            "ciHigh": 0.06465941616026023
+                        },
+                        {
+                            "groverIterations": 6,
+                            "successes": 9979,
+                            "shots": 160000,
+                            "measuredProbability": 0.06236875,
+                            "ciLow": 0.060811501505848665,
+                            "ciHigh": 0.06392599849415133
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "searchSpaceSize": 32,
+            "theoreticalOptimalIterations": 4,
+            "noiseResults": [
+                {
+                    "depolarizingProbability": 0.0,
+                    "measuredOptimalIterations": 4,
+                    "measurements": [
+                        {
+                            "groverIterations": 0,
+                            "successes": 10042,
+                            "shots": 320000,
+                            "measuredProbability": 0.03138125,
+                            "ciLow": 0.03059703716000406,
+                            "ciHigh": 0.03218489516803223
+                        },
+                        {
+                            "groverIterations": 1,
+                            "successes": 82697,
+                            "shots": 320000,
+                            "measuredProbability": 0.258428125,
+                            "ciLow": 0.2564397748837564,
+                            "ciHigh": 0.2604264924361211
+                        },
+                        {
+                            "groverIterations": 2,
+                            "successes": 192893,
+                            "shots": 320000,
+                            "measuredProbability": 0.602790625,
+                            "ciLow": 0.6005604137971752,
+                            "ciHigh": 0.6050165737589
+                        },
+                        {
+                            "groverIterations": 3,
+                            "successes": 286675,
+                            "shots": 320000,
+                            "measuredProbability": 0.895859375,
+                            "ciLow": 0.8944603338408743,
+                            "ciHigh": 0.8972420009618436
+                        },
+                        {
+                            "groverIterations": 4,
+                            "successes": 319741,
+                            "shots": 320000,
+                            "measuredProbability": 0.999190625,
+                            "ciLow": 0.9990503718676803,
+                            "ciHigh": 0.9993101780728838
+                        },
+                        {
+                            "groverIterations": 5,
+                            "successes": 275078,
+                            "shots": 320000,
+                            "measuredProbability": 0.85961875,
+                            "ciLow": 0.8580294998674178,
+                            "ciHigh": 0.8611930877341387
+                        },
+                        {
+                            "groverIterations": 6,
+                            "successes": 174782,
+                            "shots": 320000,
+                            "measuredProbability": 0.54619375,
+                            "ciLow": 0.5439258198688384,
+                            "ciHigh": 0.5484597646036604
+                        },
+                        {
+                            "groverIterations": 7,
+                            "successes": 67021,
+                            "shots": 320000,
+                            "measuredProbability": 0.209440625,
+                            "ciLow": 0.20759381073459368,
+                            "ciHigh": 0.21129948796189793
+                        },
+                        {
+                            "groverIterations": 8,
+                            "successes": 4620,
+                            "shots": 320000,
+                            "measuredProbability": 0.0144375,
+                            "ciLow": 0.013904316812592622,
+                            "ciHigh": 0.014990818126058722
+                        }
+                    ]
+                },
+                {
+                    "depolarizingProbability": 0.001,
+                    "measuredOptimalIterations": 3,
+                    "measurements": [
+                        {
+                            "groverIterations": 0,
+                            "successes": 9946,
+                            "shots": 320000,
+                            "measuredProbability": 0.03108125,
+                            "ciLow": 0.030291045394799106,
+                            "ciHigh": 0.0318714546052009
+                        },
+                        {
+                            "groverIterations": 1,
+                            "successes": 55661,
+                            "shots": 320000,
+                            "measuredProbability": 0.173940625,
+                            "ciLow": 0.17221462157865258,
+                            "ciHigh": 0.1756666284213474
+                        },
+                        {
+                            "groverIterations": 2,
+                            "successes": 84981,
+                            "shots": 320000,
+                            "measuredProbability": 0.265565625,
+                            "ciLow": 0.263554656039069,
+                            "ciHigh": 0.26757659396093103
+                        },
+                        {
+                            "groverIterations": 3,
+                            "successes": 85645,
+                            "shots": 320000,
+                            "measuredProbability": 0.267640625,
+                            "ciLow": 0.2656246948887484,
+                            "ciHigh": 0.26965655511125164
+                        },
+                        {
+                            "groverIterations": 4,
+                            "successes": 69437,
+                            "shots": 320000,
+                            "measuredProbability": 0.216990625,
+                            "ciLow": 0.21511374183697854,
+                            "ciHigh": 0.21886750816302145
+                        },
+                        {
+                            "groverIterations": 5,
+                            "successes": 47818,
+                            "shots": 320000,
+                            "measuredProbability": 0.14943125,
+                            "ciLow": 0.14780793896960745,
+                            "ciHigh": 0.15105456103039253
+                        },
+                        {
+                            "groverIterations": 6,
+                            "successes": 31191,
+                            "shots": 320000,
+                            "measuredProbability": 0.097471875,
+                            "ciLow": 0.09612137656323722,
+                            "ciHigh": 0.09882237343676278
+                        },
+                        {
+                            "groverIterations": 7,
+                            "successes": 21393,
+                            "shots": 320000,
+                            "measuredProbability": 0.066853125,
+                            "ciLow": 0.06571590076986042,
+                            "ciHigh": 0.06799034923013958
+                        },
+                        {
+                            "groverIterations": 8,
+                            "successes": 17083,
+                            "shots": 320000,
+                            "measuredProbability": 0.053384375,
+                            "ciLow": 0.05236074791589961,
+                            "ciHigh": 0.05440800208410038
+                        }
+                    ]
+                },
+                {
+                    "depolarizingProbability": 0.01,
+                    "measuredOptimalIterations": 1,
+                    "measurements": [
+                        {
+                            "groverIterations": 0,
+                            "successes": 10042,
+                            "shots": 320000,
+                            "measuredProbability": 0.03138125,
+                            "ciLow": 0.030587371862640638,
+                            "ciHigh": 0.032175128137359364
+                        },
+                        {
+                            "groverIterations": 1,
+                            "successes": 11167,
+                            "shots": 320000,
+                            "measuredProbability": 0.034896875,
+                            "ciLow": 0.034061229389379805,
+                            "ciHigh": 0.0357325206106202
+                        },
+                        {
+                            "groverIterations": 2,
+                            "successes": 10436,
+                            "shots": 320000,
+                            "measuredProbability": 0.0326125,
+                            "ciLow": 0.031803698090331046,
+                            "ciHigh": 0.03342130190966896
+                        },
+                        {
+                            "groverIterations": 3,
+                            "successes": 10075,
+                            "shots": 320000,
+                            "measuredProbability": 0.031484375,
+                            "ciLow": 0.0306892355119183,
+                            "ciHigh": 0.0322795144880817
+                        },
+                        {
+                            "groverIterations": 4,
+                            "successes": 9963,
+                            "shots": 320000,
+                            "measuredProbability": 0.031134375,
+                            "ciLow": 0.030343540772601485,
+                            "ciHigh": 0.03192520922739851
+                        },
+                        {
+                            "groverIterations": 5,
+                            "successes": 9973,
+                            "shots": 320000,
+                            "measuredProbability": 0.031165625,
+                            "ciLow": 0.03037438932282876,
+                            "ciHigh": 0.03195686067717124
+                        },
+                        {
+                            "groverIterations": 6,
+                            "successes": 10035,
+                            "shots": 320000,
+                            "measuredProbability": 0.031359375,
+                            "ciLow": 0.030565751945366045,
+                            "ciHigh": 0.03215299805463396
+                        },
+                        {
+                            "groverIterations": 7,
+                            "successes": 10052,
+                            "shots": 320000,
+                            "measuredProbability": 0.0314125,
+                            "ciLow": 0.0306182410259132,
+                            "ciHigh": 0.032206758974086806
+                        },
+                        {
+                            "groverIterations": 8,
+                            "successes": 9882,
+                            "shots": 320000,
+                            "measuredProbability": 0.03088125,
+                            "ciLow": 0.030093517978111113,
+                            "ciHigh": 0.031668982021888885
+                        }
+                    ]
+                },
+                {
+                    "depolarizingProbability": 0.05,
+                    "measuredOptimalIterations": 5,
+                    "measurements": [
+                        {
+                            "groverIterations": 0,
+                            "successes": 9952,
+                            "shots": 320000,
+                            "measuredProbability": 0.0311,
+                            "ciLow": 0.03030956761072207,
+                            "ciHigh": 0.031890432389277926
+                        },
+                        {
+                            "groverIterations": 1,
+                            "successes": 9937,
+                            "shots": 320000,
+                            "measuredProbability": 0.031053125,
+                            "ciLow": 0.030263275894891084,
+                            "ciHigh": 0.03184297410510892
+                        },
+                        {
+                            "groverIterations": 2,
+                            "successes": 9945,
+                            "shots": 320000,
+                            "measuredProbability": 0.031078125,
+                            "ciLow": 0.03028797549149306,
+                            "ciHigh": 0.03186827450850694
+                        },
+                        {
+                            "groverIterations": 3,
+                            "successes": 9864,
+                            "shots": 320000,
+                            "measuredProbability": 0.030825,
+                            "ciLow": 0.030037962418984328,
+                            "ciHigh": 0.031612037581015676
+                        },
+                        {
+                            "groverIterations": 4,
+                            "successes": 9982,
+                            "shots": 320000,
+                            "measuredProbability": 0.03119375,
+                            "ciLow": 0.030402165765134607,
+                            "ciHigh": 0.03198533423486539
+                        },
+                        {
+                            "groverIterations": 5,
+                            "successes": 10113,
+                            "shots": 320000,
+                            "measuredProbability": 0.031603125,
+                            "ciLow": 0.030806529841083577,
+                            "ciHigh": 0.03239972015891643
+                        },
+                        {
+                            "groverIterations": 6,
+                            "successes": 9975,
+                            "shots": 320000,
+                            "measuredProbability": 0.031171874999999998,
+                            "ciLow": 0.030380564701151754,
+                            "ciHigh": 0.03196318529884824
+                        },
+                        {
+                            "groverIterations": 7,
+                            "successes": 9971,
+                            "shots": 320000,
+                            "measuredProbability": 0.031159375,
+                            "ciLow": 0.030368215302984905,
+                            "ciHigh": 0.031950534697015094
+                        },
+                        {
+                            "groverIterations": 8,
+                            "successes": 10065,
+                            "shots": 320000,
+                            "measuredProbability": 0.031453125,
+                            "ciLow": 0.03065835393306188,
+                            "ciHigh": 0.03224789606693811
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

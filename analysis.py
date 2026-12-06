@@ -1,7 +1,7 @@
 from argparse import ArgumentParser
-from math import hypot
+from math import hypot, sqrt
 from pathlib import Path
-from statistics import mean
+from statistics import NormalDist, mean
 from scipy.stats import binomtest
 import matplotlib.pyplot as plt
 from matplotlib.ticker import PercentFormatter
@@ -304,8 +304,126 @@ def saveE2Figure(directory, results, confidenceLevel):
     figure.savefig(directory / "adjacentIterationDifferences.pdf")
     plt.close(figure)
 
+def summarizeNoise(counts, p, confidenceLevel):
+    """Estimate the mean success probability across marked items."""
+    successes = sum(itemSuccesses for itemSuccesses, _ in counts)
+    shots = sum(itemShots for _, itemShots in counts)
+    if p == 0:
+        measuredProbability = successes / shots
+        ciLow, ciHigh = wilsonInterval(successes, shots, confidenceLevel)
+    else:
+        itemProbabilities = [itemSuccesses / itemShots for itemSuccesses, itemShots in counts]
+        measuredProbability = mean(itemProbabilities)
+        # Each marked item contributes its own finite-shot variance with equal weight.
+        variance = sum(
+            probability * (1 - probability) / (itemShots - 1)
+            for probability, (_, itemShots) in zip(itemProbabilities, counts)
+        ) / len(counts) ** 2
+        if variance == 0:
+            raise ValueError("The stratified interval requires a positive variance estimate.")
+        # Central limit theorem: the mean of independent random variables is approximately normal.
+        margin = NormalDist().inv_cdf((1 + confidenceLevel) / 2) * sqrt(variance)
+        ciLow = max(0.0, measuredProbability - margin)
+        ciHigh = min(1.0, measuredProbability + margin)
+    return {
+        "successes": successes,
+        "shots": shots,
+        "measuredProbability": measuredProbability,
+        "ciLow": ciLow,
+        "ciHigh": ciHigh
+    }
+
+def analyzeE3():
+    """Save success probabilities and observed peaks under depolarizing noise."""
+    directory = ROOT / "Findings" / "E3_Noise"
+    confidenceLevel = config["measurement"]["confidenceLevel"]
+    groupedCounts = {}
+    for record in loadResults("E3_Noise"):
+        N = record["searchSpaceSize"]
+        k = record["groverIterations"]
+        p = record["depolarizingProbability"]
+        markedItem = str(record["markedItem"])
+        successes = record["counts"].get(markedItem, 0)
+        key = (N, k, p)
+        if key not in groupedCounts:
+            groupedCounts[key] = []
+        groupedCounts[key].append((successes, record["shots"]))
+    results = []
+    for N in config["search"]["searchSpaceSizes"]:
+        kOpt = optimalIterations(N)
+        noiseResults = []
+        for p in config["noise"]["depolarizingProbabilities"]:
+            measurements = [
+                {
+                    "groverIterations": k,
+                    **summarizeNoise(groupedCounts[(N, k, p)], p, confidenceLevel)
+                }
+                for k in range(2 * kOpt + 1)
+            ]
+            measuredPeak = max(measurements, key = lambda record: record["measuredProbability"])
+            noiseResults.append({
+                "depolarizingProbability": p,
+                "measuredOptimalIterations": measuredPeak["groverIterations"],
+                "measurements": measurements
+            })
+        results.append({
+            "searchSpaceSize": N,
+            "theoreticalOptimalIterations": kOpt,
+            "noiseResults": noiseResults
+        })
+    with open(directory / "analysis.json", "w") as f:
+        json.dump(
+            {"confidenceLevel": confidenceLevel, "results": results},
+            f, indent = 4
+        )
+        f.write("\n")
+    saveE3Figure(directory / "Figures", results)
+
+def saveE3Figure(directory, results):
+    """Plot noisy success probabilities against iteration count."""
+    directory.mkdir(exist_ok = True)
+    numRows = (len(results) + 1) // 2
+    figure, axes = plt.subplots(
+        numRows, 2, sharey = True,
+        figsize = (7.2, 2.6 * numRows),
+        layout = "constrained"
+    )
+    markers = ("o", "s", "^", "D")
+    for result, axis in zip(results, axes.flat):
+        N = result["searchSpaceSize"]
+        for index, noiseResult in enumerate(result["noiseResults"]):
+            p = noiseResult["depolarizingProbability"]
+            measurements = noiseResult["measurements"]
+            iterations = [record["groverIterations"] for record in measurements]
+            probabilities = [record["measuredProbability"] for record in measurements]
+            axis.plot(
+                iterations, probabilities,
+                marker = markers[index % len(markers)], markersize = 3,
+                linestyle = "-",
+                label = f"p = {p:g}"
+            )
+        axis.axhline(
+            1 / N, color = "#333333", linestyle = (0, (8, 4)), linewidth = 1,
+            zorder = 2.5,
+            label = "Chance (1/N)"
+        )
+        axis.set_title(f"N = {N}", loc = "left")
+        axis.set_xticks(iterations)
+        axis.set_ylim(-0.025, 1.06)
+        axis.yaxis.set_major_formatter(PercentFormatter(xmax = 1))
+        axis.grid(axis = "y", alpha = 0.25)
+        axis.set_axisbelow(True)
+    if len(results) % 2:
+        axes.flat[-1].set_visible(False)
+    handles, labels = axes.flat[0].get_legend_handles_labels()
+    figure.legend(handles, labels, loc = "outside upper center", ncols = len(labels), frameon = False)
+    figure.supxlabel("Grover iterations")
+    figure.supylabel("Mean success probability")
+    figure.savefig(directory / "successProbabilityUnderNoise.pdf")
+    plt.close(figure)
+
 if __name__ == "__main__":
-    analyses = {"E1": analyzeE1, "E2": analyzeE2}
+    analyses = {"E1": analyzeE1, "E2": analyzeE2, "E3": analyzeE3}
     parser = ArgumentParser(description = "Analyze saved Grover experiment results.")
     parser.add_argument(
         "experiment",

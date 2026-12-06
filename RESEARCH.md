@@ -73,7 +73,7 @@ This document records research progress, significant findings, methodological de
 - [x] Define the experimental configuration.
 - [x] E1: Ideal search and theoretical validation.
 - [x] E2: Finite-shot sampling.
-- [ ] E3: Noisy search.
+- [x] E3: Noisy search.
 - [ ] E4: Classical and quantum resource accounting.
 - [ ] E5: Break-even analysis.
 - [ ] Final presentation.
