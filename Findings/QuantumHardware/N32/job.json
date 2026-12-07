@@ -1,0 +1,1178 @@
+{
+    "jobId": "dcbdu7so36ts73d5i6sg",
+    "jobTag": "grover-e6-n32-d262",
+    "backend": "ibm_kingston",
+    "searchSpaceSize": 32,
+    "shots": 1000,
+    "optimizationLevel": 0,
+    "seedTranspiler": 42,
+    "options": {
+        "max_execution_time": 160,
+        "environment": {
+            "job_tags": [
+                "grover-e6-n32-d262"
+            ]
+        }
+    },
+    "conditions": [
+        {
+            "markedItem": 0,
+            "groverIterations": 0
+        },
+        {
+            "markedItem": 1,
+            "groverIterations": 0
+        },
+        {
+            "markedItem": 2,
+            "groverIterations": 0
+        },
+        {
+            "markedItem": 3,
+            "groverIterations": 0
+        },
+        {
+            "markedItem": 4,
+            "groverIterations": 0
+        },
+        {
+            "markedItem": 5,
+            "groverIterations": 0
+        },
+        {
+            "markedItem": 6,
+            "groverIterations": 0
+        },
+        {
+            "markedItem": 7,
+            "groverIterations": 0
+        },
+        {
+            "markedItem": 8,
+            "groverIterations": 0
+        },
+        {
+            "markedItem": 9,
+            "groverIterations": 0
+        },
+        {
+            "markedItem": 10,
+            "groverIterations": 0
+        },
+        {
+            "markedItem": 11,
+            "groverIterations": 0
+        },
+        {
+            "markedItem": 12,
+            "groverIterations": 0
+        },
+        {
+            "markedItem": 13,
+            "groverIterations": 0
+        },
+        {
+            "markedItem": 14,
+            "groverIterations": 0
+        },
+        {
+            "markedItem": 15,
+            "groverIterations": 0
+        },
+        {
+            "markedItem": 16,
+            "groverIterations": 0
+        },
+        {
+            "markedItem": 17,
+            "groverIterations": 0
+        },
+        {
+            "markedItem": 18,
+            "groverIterations": 0
+        },
+        {
+            "markedItem": 19,
+            "groverIterations": 0
+        },
+        {
+            "markedItem": 20,
+            "groverIterations": 0
+        },
+        {
+            "markedItem": 21,
+            "groverIterations": 0
+        },
+        {
+            "markedItem": 22,
+            "groverIterations": 0
+        },
+        {
+            "markedItem": 23,
+            "groverIterations": 0
+        },
+        {
+            "markedItem": 24,
+            "groverIterations": 0
+        },
+        {
+            "markedItem": 25,
+            "groverIterations": 0
+        },
+        {
+            "markedItem": 26,
+            "groverIterations": 0
+        },
+        {
+            "markedItem": 27,
+            "groverIterations": 0
+        },
+        {
+            "markedItem": 28,
+            "groverIterations": 0
+        },
+        {
+            "markedItem": 29,
+            "groverIterations": 0
+        },
+        {
+            "markedItem": 30,
+            "groverIterations": 0
+        },
+        {
+            "markedItem": 31,
+            "groverIterations": 0
+        },
+        {
+            "markedItem": 0,
+            "groverIterations": 1
+        },
+        {
+            "markedItem": 1,
+            "groverIterations": 1
+        },
+        {
+            "markedItem": 2,
+            "groverIterations": 1
+        },
+        {
+            "markedItem": 3,
+            "groverIterations": 1
+        },
+        {
+            "markedItem": 4,
+            "groverIterations": 1
+        },
+        {
+            "markedItem": 5,
+            "groverIterations": 1
+        },
+        {
+            "markedItem": 6,
+            "groverIterations": 1
+        },
+        {
+            "markedItem": 7,
+            "groverIterations": 1
+        },
+        {
+            "markedItem": 8,
+            "groverIterations": 1
+        },
+        {
+            "markedItem": 9,
+            "groverIterations": 1
+        },
+        {
+            "markedItem": 10,
+            "groverIterations": 1
+        },
+        {
+            "markedItem": 11,
+            "groverIterations": 1
+        },
+        {
+            "markedItem": 12,
+            "groverIterations": 1
+        },
+        {
+            "markedItem": 13,
+            "groverIterations": 1
+        },
+        {
+            "markedItem": 14,
+            "groverIterations": 1
+        },
+        {
+            "markedItem": 15,
+            "groverIterations": 1
+        },
+        {
+            "markedItem": 16,
+            "groverIterations": 1
+        },
+        {
+            "markedItem": 17,
+            "groverIterations": 1
+        },
+        {
+            "markedItem": 18,
+            "groverIterations": 1
+        },
+        {
+            "markedItem": 19,
+            "groverIterations": 1
+        },
+        {
+            "markedItem": 20,
+            "groverIterations": 1
+        },
+        {
+            "markedItem": 21,
+            "groverIterations": 1
+        },
+        {
+            "markedItem": 22,
+            "groverIterations": 1
+        },
+        {
+            "markedItem": 23,
+            "groverIterations": 1
+        },
+        {
+            "markedItem": 24,
+            "groverIterations": 1
+        },
+        {
+            "markedItem": 25,
+            "groverIterations": 1
+        },
+        {
+            "markedItem": 26,
+            "groverIterations": 1
+        },
+        {
+            "markedItem": 27,
+            "groverIterations": 1
+        },
+        {
+            "markedItem": 28,
+            "groverIterations": 1
+        },
+        {
+            "markedItem": 29,
+            "groverIterations": 1
+        },
+        {
+            "markedItem": 30,
+            "groverIterations": 1
+        },
+        {
+            "markedItem": 31,
+            "groverIterations": 1
+        },
+        {
+            "markedItem": 0,
+            "groverIterations": 2
+        },
+        {
+            "markedItem": 1,
+            "groverIterations": 2
+        },
+        {
+            "markedItem": 2,
+            "groverIterations": 2
+        },
+        {
+            "markedItem": 3,
+            "groverIterations": 2
+        },
+        {
+            "markedItem": 4,
+            "groverIterations": 2
+        },
+        {
+            "markedItem": 5,
+            "groverIterations": 2
+        },
+        {
+            "markedItem": 6,
+            "groverIterations": 2
+        },
+        {
+            "markedItem": 7,
+            "groverIterations": 2
+        },
+        {
+            "markedItem": 8,
+            "groverIterations": 2
+        },
+        {
+            "markedItem": 9,
+            "groverIterations": 2
+        },
+        {
+            "markedItem": 10,
+            "groverIterations": 2
+        },
+        {
+            "markedItem": 11,
+            "groverIterations": 2
+        },
+        {
+            "markedItem": 12,
+            "groverIterations": 2
+        },
+        {
+            "markedItem": 13,
+            "groverIterations": 2
+        },
+        {
+            "markedItem": 14,
+            "groverIterations": 2
+        },
+        {
+            "markedItem": 15,
+            "groverIterations": 2
+        },
+        {
+            "markedItem": 16,
+            "groverIterations": 2
+        },
+        {
+            "markedItem": 17,
+            "groverIterations": 2
+        },
+        {
+            "markedItem": 18,
+            "groverIterations": 2
+        },
+        {
+            "markedItem": 19,
+            "groverIterations": 2
+        },
+        {
+            "markedItem": 20,
+            "groverIterations": 2
+        },
+        {
+            "markedItem": 21,
+            "groverIterations": 2
+        },
+        {
+            "markedItem": 22,
+            "groverIterations": 2
+        },
+        {
+            "markedItem": 23,
+            "groverIterations": 2
+        },
+        {
+            "markedItem": 24,
+            "groverIterations": 2
+        },
+        {
+            "markedItem": 25,
+            "groverIterations": 2
+        },
+        {
+            "markedItem": 26,
+            "groverIterations": 2
+        },
+        {
+            "markedItem": 27,
+            "groverIterations": 2
+        },
+        {
+            "markedItem": 28,
+            "groverIterations": 2
+        },
+        {
+            "markedItem": 29,
+            "groverIterations": 2
+        },
+        {
+            "markedItem": 30,
+            "groverIterations": 2
+        },
+        {
+            "markedItem": 31,
+            "groverIterations": 2
+        },
+        {
+            "markedItem": 0,
+            "groverIterations": 3
+        },
+        {
+            "markedItem": 1,
+            "groverIterations": 3
+        },
+        {
+            "markedItem": 2,
+            "groverIterations": 3
+        },
+        {
+            "markedItem": 3,
+            "groverIterations": 3
+        },
+        {
+            "markedItem": 4,
+            "groverIterations": 3
+        },
+        {
+            "markedItem": 5,
+            "groverIterations": 3
+        },
+        {
+            "markedItem": 6,
+            "groverIterations": 3
+        },
+        {
+            "markedItem": 7,
+            "groverIterations": 3
+        },
+        {
+            "markedItem": 8,
+            "groverIterations": 3
+        },
+        {
+            "markedItem": 9,
+            "groverIterations": 3
+        },
+        {
+            "markedItem": 10,
+            "groverIterations": 3
+        },
+        {
+            "markedItem": 11,
+            "groverIterations": 3
+        },
+        {
+            "markedItem": 12,
+            "groverIterations": 3
+        },
+        {
+            "markedItem": 13,
+            "groverIterations": 3
+        },
+        {
+            "markedItem": 14,
+            "groverIterations": 3
+        },
+        {
+            "markedItem": 15,
+            "groverIterations": 3
+        },
+        {
+            "markedItem": 16,
+            "groverIterations": 3
+        },
+        {
+            "markedItem": 17,
+            "groverIterations": 3
+        },
+        {
+            "markedItem": 18,
+            "groverIterations": 3
+        },
+        {
+            "markedItem": 19,
+            "groverIterations": 3
+        },
+        {
+            "markedItem": 20,
+            "groverIterations": 3
+        },
+        {
+            "markedItem": 21,
+            "groverIterations": 3
+        },
+        {
+            "markedItem": 22,
+            "groverIterations": 3
+        },
+        {
+            "markedItem": 23,
+            "groverIterations": 3
+        },
+        {
+            "markedItem": 24,
+            "groverIterations": 3
+        },
+        {
+            "markedItem": 25,
+            "groverIterations": 3
+        },
+        {
+            "markedItem": 26,
+            "groverIterations": 3
+        },
+        {
+            "markedItem": 27,
+            "groverIterations": 3
+        },
+        {
+            "markedItem": 28,
+            "groverIterations": 3
+        },
+        {
+            "markedItem": 29,
+            "groverIterations": 3
+        },
+        {
+            "markedItem": 30,
+            "groverIterations": 3
+        },
+        {
+            "markedItem": 31,
+            "groverIterations": 3
+        },
+        {
+            "markedItem": 0,
+            "groverIterations": 4
+        },
+        {
+            "markedItem": 1,
+            "groverIterations": 4
+        },
+        {
+            "markedItem": 2,
+            "groverIterations": 4
+        },
+        {
+            "markedItem": 3,
+            "groverIterations": 4
+        },
+        {
+            "markedItem": 4,
+            "groverIterations": 4
+        },
+        {
+            "markedItem": 5,
+            "groverIterations": 4
+        },
+        {
+            "markedItem": 6,
+            "groverIterations": 4
+        },
+        {
+            "markedItem": 7,
+            "groverIterations": 4
+        },
+        {
+            "markedItem": 8,
+            "groverIterations": 4
+        },
+        {
+            "markedItem": 9,
+            "groverIterations": 4
+        },
+        {
+            "markedItem": 10,
+            "groverIterations": 4
+        },
+        {
+            "markedItem": 11,
+            "groverIterations": 4
+        },
+        {
+            "markedItem": 12,
+            "groverIterations": 4
+        },
+        {
+            "markedItem": 13,
+            "groverIterations": 4
+        },
+        {
+            "markedItem": 14,
+            "groverIterations": 4
+        },
+        {
+            "markedItem": 15,
+            "groverIterations": 4
+        },
+        {
+            "markedItem": 16,
+            "groverIterations": 4
+        },
+        {
+            "markedItem": 17,
+            "groverIterations": 4
+        },
+        {
+            "markedItem": 18,
+            "groverIterations": 4
+        },
+        {
+            "markedItem": 19,
+            "groverIterations": 4
+        },
+        {
+            "markedItem": 20,
+            "groverIterations": 4
+        },
+        {
+            "markedItem": 21,
+            "groverIterations": 4
+        },
+        {
+            "markedItem": 22,
+            "groverIterations": 4
+        },
+        {
+            "markedItem": 23,
+            "groverIterations": 4
+        },
+        {
+            "markedItem": 24,
+            "groverIterations": 4
+        },
+        {
+            "markedItem": 25,
+            "groverIterations": 4
+        },
+        {
+            "markedItem": 26,
+            "groverIterations": 4
+        },
+        {
+            "markedItem": 27,
+            "groverIterations": 4
+        },
+        {
+            "markedItem": 28,
+            "groverIterations": 4
+        },
+        {
+            "markedItem": 29,
+            "groverIterations": 4
+        },
+        {
+            "markedItem": 30,
+            "groverIterations": 4
+        },
+        {
+            "markedItem": 31,
+            "groverIterations": 4
+        },
+        {
+            "markedItem": 0,
+            "groverIterations": 5
+        },
+        {
+            "markedItem": 1,
+            "groverIterations": 5
+        },
+        {
+            "markedItem": 2,
+            "groverIterations": 5
+        },
+        {
+            "markedItem": 3,
+            "groverIterations": 5
+        },
+        {
+            "markedItem": 4,
+            "groverIterations": 5
+        },
+        {
+            "markedItem": 5,
+            "groverIterations": 5
+        },
+        {
+            "markedItem": 6,
+            "groverIterations": 5
+        },
+        {
+            "markedItem": 7,
+            "groverIterations": 5
+        },
+        {
+            "markedItem": 8,
+            "groverIterations": 5
+        },
+        {
+            "markedItem": 9,
+            "groverIterations": 5
+        },
+        {
+            "markedItem": 10,
+            "groverIterations": 5
+        },
+        {
+            "markedItem": 11,
+            "groverIterations": 5
+        },
+        {
+            "markedItem": 12,
+            "groverIterations": 5
+        },
+        {
+            "markedItem": 13,
+            "groverIterations": 5
+        },
+        {
+            "markedItem": 14,
+            "groverIterations": 5
+        },
+        {
+            "markedItem": 15,
+            "groverIterations": 5
+        },
+        {
+            "markedItem": 16,
+            "groverIterations": 5
+        },
+        {
+            "markedItem": 17,
+            "groverIterations": 5
+        },
+        {
+            "markedItem": 18,
+            "groverIterations": 5
+        },
+        {
+            "markedItem": 19,
+            "groverIterations": 5
+        },
+        {
+            "markedItem": 20,
+            "groverIterations": 5
+        },
+        {
+            "markedItem": 21,
+            "groverIterations": 5
+        },
+        {
+            "markedItem": 22,
+            "groverIterations": 5
+        },
+        {
+            "markedItem": 23,
+            "groverIterations": 5
+        },
+        {
+            "markedItem": 24,
+            "groverIterations": 5
+        },
+        {
+            "markedItem": 25,
+            "groverIterations": 5
+        },
+        {
+            "markedItem": 26,
+            "groverIterations": 5
+        },
+        {
+            "markedItem": 27,
+            "groverIterations": 5
+        },
+        {
+            "markedItem": 28,
+            "groverIterations": 5
+        },
+        {
+            "markedItem": 29,
+            "groverIterations": 5
+        },
+        {
+            "markedItem": 30,
+            "groverIterations": 5
+        },
+        {
+            "markedItem": 31,
+            "groverIterations": 5
+        },
+        {
+            "markedItem": 0,
+            "groverIterations": 6
+        },
+        {
+            "markedItem": 1,
+            "groverIterations": 6
+        },
+        {
+            "markedItem": 2,
+            "groverIterations": 6
+        },
+        {
+            "markedItem": 3,
+            "groverIterations": 6
+        },
+        {
+            "markedItem": 4,
+            "groverIterations": 6
+        },
+        {
+            "markedItem": 5,
+            "groverIterations": 6
+        },
+        {
+            "markedItem": 6,
+            "groverIterations": 6
+        },
+        {
+            "markedItem": 7,
+            "groverIterations": 6
+        },
+        {
+            "markedItem": 8,
+            "groverIterations": 6
+        },
+        {
+            "markedItem": 9,
+            "groverIterations": 6
+        },
+        {
+            "markedItem": 10,
+            "groverIterations": 6
+        },
+        {
+            "markedItem": 11,
+            "groverIterations": 6
+        },
+        {
+            "markedItem": 12,
+            "groverIterations": 6
+        },
+        {
+            "markedItem": 13,
+            "groverIterations": 6
+        },
+        {
+            "markedItem": 14,
+            "groverIterations": 6
+        },
+        {
+            "markedItem": 15,
+            "groverIterations": 6
+        },
+        {
+            "markedItem": 16,
+            "groverIterations": 6
+        },
+        {
+            "markedItem": 17,
+            "groverIterations": 6
+        },
+        {
+            "markedItem": 18,
+            "groverIterations": 6
+        },
+        {
+            "markedItem": 19,
+            "groverIterations": 6
+        },
+        {
+            "markedItem": 20,
+            "groverIterations": 6
+        },
+        {
+            "markedItem": 21,
+            "groverIterations": 6
+        },
+        {
+            "markedItem": 22,
+            "groverIterations": 6
+        },
+        {
+            "markedItem": 23,
+            "groverIterations": 6
+        },
+        {
+            "markedItem": 24,
+            "groverIterations": 6
+        },
+        {
+            "markedItem": 25,
+            "groverIterations": 6
+        },
+        {
+            "markedItem": 26,
+            "groverIterations": 6
+        },
+        {
+            "markedItem": 27,
+            "groverIterations": 6
+        },
+        {
+            "markedItem": 28,
+            "groverIterations": 6
+        },
+        {
+            "markedItem": 29,
+            "groverIterations": 6
+        },
+        {
+            "markedItem": 30,
+            "groverIterations": 6
+        },
+        {
+            "markedItem": 31,
+            "groverIterations": 6
+        },
+        {
+            "markedItem": 0,
+            "groverIterations": 7
+        },
+        {
+            "markedItem": 1,
+            "groverIterations": 7
+        },
+        {
+            "markedItem": 2,
+            "groverIterations": 7
+        },
+        {
+            "markedItem": 3,
+            "groverIterations": 7
+        },
+        {
+            "markedItem": 4,
+            "groverIterations": 7
+        },
+        {
+            "markedItem": 5,
+            "groverIterations": 7
+        },
+        {
+            "markedItem": 6,
+            "groverIterations": 7
+        },
+        {
+            "markedItem": 7,
+            "groverIterations": 7
+        },
+        {
+            "markedItem": 8,
+            "groverIterations": 7
+        },
+        {
+            "markedItem": 9,
+            "groverIterations": 7
+        },
+        {
+            "markedItem": 10,
+            "groverIterations": 7
+        },
+        {
+            "markedItem": 11,
+            "groverIterations": 7
+        },
+        {
+            "markedItem": 12,
+            "groverIterations": 7
+        },
+        {
+            "markedItem": 13,
+            "groverIterations": 7
+        },
+        {
+            "markedItem": 14,
+            "groverIterations": 7
+        },
+        {
+            "markedItem": 15,
+            "groverIterations": 7
+        },
+        {
+            "markedItem": 16,
+            "groverIterations": 7
+        },
+        {
+            "markedItem": 17,
+            "groverIterations": 7
+        },
+        {
+            "markedItem": 18,
+            "groverIterations": 7
+        },
+        {
+            "markedItem": 19,
+            "groverIterations": 7
+        },
+        {
+            "markedItem": 20,
+            "groverIterations": 7
+        },
+        {
+            "markedItem": 21,
+            "groverIterations": 7
+        },
+        {
+            "markedItem": 22,
+            "groverIterations": 7
+        },
+        {
+            "markedItem": 23,
+            "groverIterations": 7
+        },
+        {
+            "markedItem": 24,
+            "groverIterations": 7
+        },
+        {
+            "markedItem": 25,
+            "groverIterations": 7
+        },
+        {
+            "markedItem": 26,
+            "groverIterations": 7
+        },
+        {
+            "markedItem": 27,
+            "groverIterations": 7
+        },
+        {
+            "markedItem": 28,
+            "groverIterations": 7
+        },
+        {
+            "markedItem": 29,
+            "groverIterations": 7
+        },
+        {
+            "markedItem": 30,
+            "groverIterations": 7
+        },
+        {
+            "markedItem": 31,
+            "groverIterations": 7
+        },
+        {
+            "markedItem": 0,
+            "groverIterations": 8
+        },
+        {
+            "markedItem": 1,
+            "groverIterations": 8
+        },
+        {
+            "markedItem": 2,
+            "groverIterations": 8
+        },
+        {
+            "markedItem": 3,
+            "groverIterations": 8
+        },
+        {
+            "markedItem": 4,
+            "groverIterations": 8
+        },
+        {
+            "markedItem": 5,
+            "groverIterations": 8
+        },
+        {
+            "markedItem": 6,
+            "groverIterations": 8
+        },
+        {
+            "markedItem": 7,
+            "groverIterations": 8
+        },
+        {
+            "markedItem": 8,
+            "groverIterations": 8
+        },
+        {
+            "markedItem": 9,
+            "groverIterations": 8
+        },
+        {
+            "markedItem": 10,
+            "groverIterations": 8
+        },
+        {
+            "markedItem": 11,
+            "groverIterations": 8
+        },
+        {
+            "markedItem": 12,
+            "groverIterations": 8
+        },
+        {
+            "markedItem": 13,
+            "groverIterations": 8
+        },
+        {
+            "markedItem": 14,
+            "groverIterations": 8
+        },
+        {
+            "markedItem": 15,
+            "groverIterations": 8
+        },
+        {
+            "markedItem": 16,
+            "groverIterations": 8
+        },
+        {
+            "markedItem": 17,
+            "groverIterations": 8
+        },
+        {
+            "markedItem": 18,
+            "groverIterations": 8
+        },
+        {
+            "markedItem": 19,
+            "groverIterations": 8
+        },
+        {
+            "markedItem": 20,
+            "groverIterations": 8
+        },
+        {
+            "markedItem": 21,
+            "groverIterations": 8
+        },
+        {
+            "markedItem": 22,
+            "groverIterations": 8
+        },
+        {
+            "markedItem": 23,
+            "groverIterations": 8
+        },
+        {
+            "markedItem": 24,
+            "groverIterations": 8
+        },
+        {
+            "markedItem": 25,
+            "groverIterations": 8
+        },
+        {
+            "markedItem": 26,
+            "groverIterations": 8
+        },
+        {
+            "markedItem": 27,
+            "groverIterations": 8
+        },
+        {
+            "markedItem": 28,
+            "groverIterations": 8
+        },
+        {
+            "markedItem": 29,
+            "groverIterations": 8
+        },
+        {
+            "markedItem": 30,
+            "groverIterations": 8
+        },
+        {
+            "markedItem": 31,
+            "groverIterations": 8
+        }
+    ],
+    "status": "DONE",
+    "timestamps": {
+        "created": "2026-12-07T16:30:23.344358Z",
+        "finished": "2026-12-07T16:33:04.253424Z",
+        "running": "2026-12-07T16:30:24.764527Z"
+    },
+    "actualQpuSeconds": 122
+}

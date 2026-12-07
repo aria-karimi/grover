@@ -15,3 +15,8 @@ seed = 42   # "Answer to the Ultimate Question of Life, the Universe, and Everyt
 basisGates = ["rz", "sx", "x", "cz"]    # IBM Heron conventional gate basis
 optimizationLevel = 0
 seed = 42   # "Answer to the Ultimate Question of Life, the Universe, and Everything"
+
+[hardware]
+backend = "ibm_kingston"
+shots = 1000
+executionLimits = {4 = 20, 8 = 30, 16 = 60, 32 = 160}   # QPU time limits in seconds

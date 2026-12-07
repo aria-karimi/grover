@@ -1,0 +1,146 @@
+[
+    {
+        "searchSpaceSize": 4,
+        "markedItem": 0,
+        "groverIterations": 0,
+        "shots": 1000,
+        "counts": {
+            "0": 248,
+            "3": 263,
+            "2": 239,
+            "1": 250
+        }
+    },
+    {
+        "searchSpaceSize": 4,
+        "markedItem": 1,
+        "groverIterations": 0,
+        "shots": 1000,
+        "counts": {
+            "0": 256,
+            "1": 266,
+            "3": 228,
+            "2": 250
+        }
+    },
+    {
+        "searchSpaceSize": 4,
+        "markedItem": 2,
+        "groverIterations": 0,
+        "shots": 1000,
+        "counts": {
+            "2": 244,
+            "3": 256,
+            "1": 245,
+            "0": 255
+        }
+    },
+    {
+        "searchSpaceSize": 4,
+        "markedItem": 3,
+        "groverIterations": 0,
+        "shots": 1000,
+        "counts": {
+            "2": 248,
+            "1": 245,
+            "0": 237,
+            "3": 270
+        }
+    },
+    {
+        "searchSpaceSize": 4,
+        "markedItem": 0,
+        "groverIterations": 1,
+        "shots": 1000,
+        "counts": {
+            "0": 923,
+            "3": 22,
+            "2": 34,
+            "1": 21
+        }
+    },
+    {
+        "searchSpaceSize": 4,
+        "markedItem": 1,
+        "groverIterations": 1,
+        "shots": 1000,
+        "counts": {
+            "2": 37,
+            "1": 875,
+            "0": 54,
+            "3": 34
+        }
+    },
+    {
+        "searchSpaceSize": 4,
+        "markedItem": 2,
+        "groverIterations": 1,
+        "shots": 1000,
+        "counts": {
+            "2": 906,
+            "3": 27,
+            "0": 50,
+            "1": 17
+        }
+    },
+    {
+        "searchSpaceSize": 4,
+        "markedItem": 3,
+        "groverIterations": 1,
+        "shots": 1000,
+        "counts": {
+            "2": 48,
+            "3": 877,
+            "0": 25,
+            "1": 50
+        }
+    },
+    {
+        "searchSpaceSize": 4,
+        "markedItem": 0,
+        "groverIterations": 2,
+        "shots": 1000,
+        "counts": {
+            "1": 238,
+            "0": 260,
+            "3": 282,
+            "2": 220
+        }
+    },
+    {
+        "searchSpaceSize": 4,
+        "markedItem": 1,
+        "groverIterations": 2,
+        "shots": 1000,
+        "counts": {
+            "3": 213,
+            "0": 248,
+            "1": 262,
+            "2": 277
+        }
+    },
+    {
+        "searchSpaceSize": 4,
+        "markedItem": 2,
+        "groverIterations": 2,
+        "shots": 1000,
+        "counts": {
+            "2": 253,
+            "0": 249,
+            "1": 228,
+            "3": 270
+        }
+    },
+    {
+        "searchSpaceSize": 4,
+        "markedItem": 3,
+        "groverIterations": 2,
+        "shots": 1000,
+        "counts": {
+            "3": 219,
+            "0": 213,
+            "2": 299,
+            "1": 269
+        }
+    }
+]

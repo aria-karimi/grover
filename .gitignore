@@ -57,3 +57,7 @@ Thumbs.db
 *~
 *.swp
 *.swo
+
+# Hardware artifacts retained in the reproducibility archive
+/Findings/QuantumHardware/N*/calibration.json
+/Findings/QuantumHardware/N*/circuits.qpy

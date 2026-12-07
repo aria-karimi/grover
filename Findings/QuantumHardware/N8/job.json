@@ -1,0 +1,186 @@
+{
+    "jobId": "dcbdsda47qes73bmhvc0",
+    "jobTag": "grover-e6-n8-20c0",
+    "backend": "ibm_kingston",
+    "searchSpaceSize": 8,
+    "shots": 1000,
+    "optimizationLevel": 0,
+    "seedTranspiler": 42,
+    "options": {
+        "max_execution_time": 30,
+        "environment": {
+            "job_tags": [
+                "grover-e6-n8-20c0"
+            ]
+        }
+    },
+    "conditions": [
+        {
+            "markedItem": 0,
+            "groverIterations": 0
+        },
+        {
+            "markedItem": 1,
+            "groverIterations": 0
+        },
+        {
+            "markedItem": 2,
+            "groverIterations": 0
+        },
+        {
+            "markedItem": 3,
+            "groverIterations": 0
+        },
+        {
+            "markedItem": 4,
+            "groverIterations": 0
+        },
+        {
+            "markedItem": 5,
+            "groverIterations": 0
+        },
+        {
+            "markedItem": 6,
+            "groverIterations": 0
+        },
+        {
+            "markedItem": 7,
+            "groverIterations": 0
+        },
+        {
+            "markedItem": 0,
+            "groverIterations": 1
+        },
+        {
+            "markedItem": 1,
+            "groverIterations": 1
+        },
+        {
+            "markedItem": 2,
+            "groverIterations": 1
+        },
+        {
+            "markedItem": 3,
+            "groverIterations": 1
+        },
+        {
+            "markedItem": 4,
+            "groverIterations": 1
+        },
+        {
+            "markedItem": 5,
+            "groverIterations": 1
+        },
+        {
+            "markedItem": 6,
+            "groverIterations": 1
+        },
+        {
+            "markedItem": 7,
+            "groverIterations": 1
+        },
+        {
+            "markedItem": 0,
+            "groverIterations": 2
+        },
+        {
+            "markedItem": 1,
+            "groverIterations": 2
+        },
+        {
+            "markedItem": 2,
+            "groverIterations": 2
+        },
+        {
+            "markedItem": 3,
+            "groverIterations": 2
+        },
+        {
+            "markedItem": 4,
+            "groverIterations": 2
+        },
+        {
+            "markedItem": 5,
+            "groverIterations": 2
+        },
+        {
+            "markedItem": 6,
+            "groverIterations": 2
+        },
+        {
+            "markedItem": 7,
+            "groverIterations": 2
+        },
+        {
+            "markedItem": 0,
+            "groverIterations": 3
+        },
+        {
+            "markedItem": 1,
+            "groverIterations": 3
+        },
+        {
+            "markedItem": 2,
+            "groverIterations": 3
+        },
+        {
+            "markedItem": 3,
+            "groverIterations": 3
+        },
+        {
+            "markedItem": 4,
+            "groverIterations": 3
+        },
+        {
+            "markedItem": 5,
+            "groverIterations": 3
+        },
+        {
+            "markedItem": 6,
+            "groverIterations": 3
+        },
+        {
+            "markedItem": 7,
+            "groverIterations": 3
+        },
+        {
+            "markedItem": 0,
+            "groverIterations": 4
+        },
+        {
+            "markedItem": 1,
+            "groverIterations": 4
+        },
+        {
+            "markedItem": 2,
+            "groverIterations": 4
+        },
+        {
+            "markedItem": 3,
+            "groverIterations": 4
+        },
+        {
+            "markedItem": 4,
+            "groverIterations": 4
+        },
+        {
+            "markedItem": 5,
+            "groverIterations": 4
+        },
+        {
+            "markedItem": 6,
+            "groverIterations": 4
+        },
+        {
+            "markedItem": 7,
+            "groverIterations": 4
+        }
+    ],
+    "status": "DONE",
+    "timestamps": {
+        "created": "2026-12-07T16:26:29.942242Z",
+        "finished": "2026-12-07T16:26:49.106637Z",
+        "running": "2026-12-07T16:26:31.152865Z"
+    },
+    "actualQpuSeconds": 13
+}

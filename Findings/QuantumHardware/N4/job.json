@@ -1,0 +1,74 @@
+{
+    "jobId": "dcbdqh4aia7s73espleg",
+    "jobTag": "grover-e6-n4-ff15",
+    "backend": "ibm_kingston",
+    "searchSpaceSize": 4,
+    "shots": 1000,
+    "optimizationLevel": 0,
+    "seedTranspiler": 42,
+    "options": {
+        "max_execution_time": 20,
+        "environment": {
+            "job_tags": [
+                "grover-e6-n4-ff15"
+            ]
+        }
+    },
+    "conditions": [
+        {
+            "markedItem": 0,
+            "groverIterations": 0
+        },
+        {
+            "markedItem": 1,
+            "groverIterations": 0
+        },
+        {
+            "markedItem": 2,
+            "groverIterations": 0
+        },
+        {
+            "markedItem": 3,
+            "groverIterations": 0
+        },
+        {
+            "markedItem": 0,
+            "groverIterations": 1
+        },
+        {
+            "markedItem": 1,
+            "groverIterations": 1
+        },
+        {
+            "markedItem": 2,
+            "groverIterations": 1
+        },
+        {
+            "markedItem": 3,
+            "groverIterations": 1
+        },
+        {
+            "markedItem": 0,
+            "groverIterations": 2
+        },
+        {
+            "markedItem": 1,
+            "groverIterations": 2
+        },
+        {
+            "markedItem": 2,
+            "groverIterations": 2
+        },
+        {
+            "markedItem": 3,
+            "groverIterations": 2
+        }
+    ],
+    "status": "DONE",
+    "timestamps": {
+        "created": "2026-12-07T16:22:28.492025Z",
+        "finished": "2026-12-07T16:22:37.279319Z",
+        "running": "2026-12-07T16:22:29.945551Z"
+    },
+    "actualQpuSeconds": 5
+}
