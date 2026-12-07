@@ -1,0 +1,382 @@
+{
+    "confidenceLevel": 0.99,
+    "numberOfProbabilityIntervals": 452,
+    "results": [
+        {
+            "searchSpaceSize": 4,
+            "theoreticalOptimalIterations": 1,
+            "measuredOptimalIterations": 1,
+            "expectedClassicalQueries": 2.5,
+            "queryComparison": {
+                "queryMinimizingIterations": 1,
+                "expectedQuantumQueries": 2.2351421880310345,
+                "advantageFactor": 1.1184970752139407,
+                "advantageCiLow": 1.060487202662345,
+                "advantageCiHigh": 1.164162554208598,
+                "advantageConclusion": "quantum",
+                "oracleCostBreakEven": {
+                    "groverIterations": 1,
+                    "relativeCost": 1.2369941504278814,
+                    "ciLow": 1.1209744053246902,
+                    "ciHigh": 1.328325108417196
+                }
+            },
+            "measurements": [
+                {
+                    "groverIterations": 0,
+                    "theoreticalProbability": 0.25,
+                    "successes": 1028,
+                    "shots": 4000,
+                    "measuredProbability": 0.257,
+                    "ciLow": 0.23919987249383157,
+                    "ciHigh": 0.27480012750616845,
+                    "expectedAttempts": 3.898430230049535,
+                    "expectedQuantumQueries": 3.898430230049535,
+                    "zeroSuccessMarkedItems": []
+                },
+                {
+                    "groverIterations": 1,
+                    "theoreticalProbability": 1.0,
+                    "successes": 3581,
+                    "shots": 4000,
+                    "measuredProbability": 0.89525,
+                    "ciLow": 0.8827988747854065,
+                    "ciHigh": 0.9077011252145935,
+                    "expectedAttempts": 1.1175710940155172,
+                    "expectedQuantumQueries": 2.2351421880310345,
+                    "zeroSuccessMarkedItems": []
+                },
+                {
+                    "groverIterations": 2,
+                    "theoreticalProbability": 0.24999999999999956,
+                    "successes": 994,
+                    "shots": 4000,
+                    "measuredProbability": 0.2485,
+                    "ciLow": 0.2309053165653445,
+                    "ciHigh": 0.26609468343465553,
+                    "expectedAttempts": 4.045431738726548,
+                    "expectedQuantumQueries": 12.136295216179644,
+                    "zeroSuccessMarkedItems": []
+                }
+            ]
+        },
+        {
+            "searchSpaceSize": 8,
+            "theoreticalOptimalIterations": 2,
+            "measuredOptimalIterations": 2,
+            "expectedClassicalQueries": 4.5,
+            "queryComparison": {
+                "queryMinimizingIterations": 1,
+                "expectedQuantumQueries": 3.286919802337668,
+                "advantageFactor": 1.3690629131868643,
+                "advantageCiLow": 1.2181970129178472,
+                "advantageCiHigh": 1.5138532461907106,
+                "advantageConclusion": "quantum",
+                "oracleCostBreakEven": {
+                    "groverIterations": 1,
+                    "relativeCost": 1.7381258263737287,
+                    "ciLow": 1.4363940258356944,
+                    "ciHigh": 2.027706492381421
+                }
+            },
+            "measurements": [
+                {
+                    "groverIterations": 0,
+                    "theoreticalProbability": 0.12499999999999997,
+                    "successes": 985,
+                    "shots": 8000,
+                    "measuredProbability": 0.123125,
+                    "ciLow": 0.11366077140048099,
+                    "ciHigh": 0.132589228599519,
+                    "expectedAttempts": 8.162588460694256,
+                    "expectedQuantumQueries": 8.162588460694256,
+                    "zeroSuccessMarkedItems": []
+                },
+                {
+                    "groverIterations": 1,
+                    "theoreticalProbability": 0.7812499999999999,
+                    "successes": 4873,
+                    "shots": 8000,
+                    "measuredProbability": 0.609125,
+                    "ciLow": 0.5950778847382501,
+                    "ciHigh": 0.62317211526175,
+                    "expectedAttempts": 1.643459901168834,
+                    "expectedQuantumQueries": 3.286919802337668,
+                    "zeroSuccessMarkedItems": []
+                },
+                {
+                    "groverIterations": 2,
+                    "theoreticalProbability": 0.9453125000000001,
+                    "successes": 4895,
+                    "shots": 8000,
+                    "measuredProbability": 0.611875,
+                    "ciLow": 0.5978369448196363,
+                    "ciHigh": 0.6259130551803636,
+                    "expectedAttempts": 1.6347945263628931,
+                    "expectedQuantumQueries": 4.904383579088679,
+                    "zeroSuccessMarkedItems": []
+                },
+                {
+                    "groverIterations": 3,
+                    "theoreticalProbability": 0.330078125,
+                    "successes": 1975,
+                    "shots": 8000,
+                    "measuredProbability": 0.246875,
+                    "ciLow": 0.2344614576393965,
+                    "ciHigh": 0.25928854236060356,
+                    "expectedAttempts": 4.071435110273836,
+                    "expectedQuantumQueries": 16.285740441095346,
+                    "zeroSuccessMarkedItems": []
+                },
+                {
+                    "groverIterations": 4,
+                    "theoreticalProbability": 0.012207031249999894,
+                    "successes": 914,
+                    "shots": 8000,
+                    "measuredProbability": 0.11425,
+                    "ciLow": 0.1050892827758288,
+                    "ciHigh": 0.12341071722417121,
+                    "expectedAttempts": 8.836955640220127,
+                    "expectedQuantumQueries": 44.184778201100634,
+                    "zeroSuccessMarkedItems": []
+                }
+            ]
+        },
+        {
+            "searchSpaceSize": 16,
+            "theoreticalOptimalIterations": 3,
+            "measuredOptimalIterations": 2,
+            "expectedClassicalQueries": 8.5,
+            "queryComparison": {
+                "queryMinimizingIterations": 1,
+                "expectedQuantumQueries": 8.903938007406463,
+                "advantageFactor": 0.9546337803485986,
+                "advantageCiLow": 0.7289622170492309,
+                "advantageCiHigh": 1.2093678093448375,
+                "advantageConclusion": "inconclusive",
+                "oracleCostBreakEven": {
+                    "groverIterations": 1,
+                    "relativeCost": 0.9092675606971972,
+                    "ciLow": 0.45792443409846184,
+                    "ciHigh": 1.418735618689675
+                }
+            },
+            "measurements": [
+                {
+                    "groverIterations": 0,
+                    "theoreticalProbability": 0.0625,
+                    "successes": 997,
+                    "shots": 16000,
+                    "measuredProbability": 0.0623125,
+                    "ciLow": 0.0573901267893813,
+                    "ciHigh": 0.06723487321061869,
+                    "expectedAttempts": 16.284182349810393,
+                    "expectedQuantumQueries": 16.284182349810393,
+                    "zeroSuccessMarkedItems": []
+                },
+                {
+                    "groverIterations": 1,
+                    "theoreticalProbability": 0.47265625,
+                    "successes": 3627,
+                    "shots": 16000,
+                    "measuredProbability": 0.2266875,
+                    "ciLow": 0.21816733994094697,
+                    "ciHigh": 0.235207660059053,
+                    "expectedAttempts": 4.451969003703232,
+                    "expectedQuantumQueries": 8.903938007406463,
+                    "zeroSuccessMarkedItems": []
+                },
+                {
+                    "groverIterations": 2,
+                    "theoreticalProbability": 0.908447265625,
+                    "successes": 3742,
+                    "shots": 16000,
+                    "measuredProbability": 0.233875,
+                    "ciLow": 0.22526576710143043,
+                    "ciHigh": 0.24248423289856957,
+                    "expectedAttempts": 4.324460773073091,
+                    "expectedQuantumQueries": 12.973382319219272,
+                    "zeroSuccessMarkedItems": []
+                },
+                {
+                    "groverIterations": 3,
+                    "theoreticalProbability": 0.9613189697265625,
+                    "successes": 1995,
+                    "shots": 16000,
+                    "measuredProbability": 0.1246875,
+                    "ciLow": 0.11796716901864827,
+                    "ciHigh": 0.13140783098135173,
+                    "expectedAttempts": 8.183451449262447,
+                    "expectedQuantumQueries": 32.73380579704979,
+                    "zeroSuccessMarkedItems": []
+                },
+                {
+                    "groverIterations": 4,
+                    "theoreticalProbability": 0.5817041397094724,
+                    "successes": 1279,
+                    "shots": 16000,
+                    "measuredProbability": 0.0799375,
+                    "ciLow": 0.07441701438409808,
+                    "ciHigh": 0.08545798561590191,
+                    "expectedAttempts": 12.76303154838446,
+                    "expectedQuantumQueries": 63.8151577419223,
+                    "zeroSuccessMarkedItems": []
+                },
+                {
+                    "groverIterations": 5,
+                    "theoreticalProbability": 0.1254916787147522,
+                    "successes": 1093,
+                    "shots": 16000,
+                    "measuredProbability": 0.0683125,
+                    "ciLow": 0.0631766609472096,
+                    "ciHigh": 0.0734483390527904,
+                    "expectedAttempts": 14.99056791381171,
+                    "expectedQuantumQueries": 89.94340748287026,
+                    "zeroSuccessMarkedItems": []
+                },
+                {
+                    "groverIterations": 6,
+                    "theoreticalProbability": 0.020380768924951515,
+                    "successes": 897,
+                    "shots": 16000,
+                    "measuredProbability": 0.0560625,
+                    "ciLow": 0.05137696343449296,
+                    "ciHigh": 0.06074803656550704,
+                    "expectedAttempts": 17.99558290744413,
+                    "expectedQuantumQueries": 125.96908035210892,
+                    "zeroSuccessMarkedItems": []
+                }
+            ]
+        },
+        {
+            "searchSpaceSize": 32,
+            "theoreticalOptimalIterations": 4,
+            "measuredOptimalIterations": 1,
+            "expectedClassicalQueries": 16.5,
+            "queryComparison": {
+                "queryMinimizingIterations": 1,
+                "expectedQuantumQueries": 26.777849625593863,
+                "advantageFactor": 0.6161809193307871,
+                "advantageCiLow": 0.3632309953573332,
+                "advantageCiHigh": 0.9592366284804151,
+                "advantageConclusion": "classical",
+                "oracleCostBreakEven": {
+                    "groverIterations": 1,
+                    "relativeCost": 0.23236183866157423,
+                    "ciLow": -0.1039816434801199,
+                    "ciHigh": 0.9139061245737425
+                }
+            },
+            "measurements": [
+                {
+                    "groverIterations": 0,
+                    "theoreticalProbability": 0.031249999999999993,
+                    "successes": 948,
+                    "shots": 32000,
+                    "measuredProbability": 0.029625,
+                    "ciLow": 0.027183473246770746,
+                    "ciHigh": 0.03206652675322925,
+                    "expectedAttempts": 34.84426140786071,
+                    "expectedQuantumQueries": 34.84426140786071,
+                    "zeroSuccessMarkedItems": []
+                },
+                {
+                    "groverIterations": 1,
+                    "theoreticalProbability": 0.25830078125,
+                    "successes": 2419,
+                    "shots": 32000,
+                    "measuredProbability": 0.07559375,
+                    "ciLow": 0.07178712041671775,
+                    "ciHigh": 0.07940037958328225,
+                    "expectedAttempts": 13.388924812796931,
+                    "expectedQuantumQueries": 26.777849625593863,
+                    "zeroSuccessMarkedItems": []
+                },
+                {
+                    "groverIterations": 2,
+                    "theoreticalProbability": 0.6024246215820311,
+                    "successes": 2008,
+                    "shots": 32000,
+                    "measuredProbability": 0.06275,
+                    "ciLow": 0.05925887569634176,
+                    "ciHigh": 0.06624112430365825,
+                    "expectedAttempts": 16.29028057098878,
+                    "expectedQuantumQueries": 48.87084171296634,
+                    "zeroSuccessMarkedItems": []
+                },
+                {
+                    "groverIterations": 3,
+                    "theoreticalProbability": 0.896936535835266,
+                    "successes": 1342,
+                    "shots": 32000,
+                    "measuredProbability": 0.0419375,
+                    "ciLow": 0.03905120133765999,
+                    "ciHigh": 0.044823798662340014,
+                    "expectedAttempts": 24.408936772420887,
+                    "expectedQuantumQueries": 97.63574708968355,
+                    "zeroSuccessMarkedItems": []
+                },
+                {
+                    "groverIterations": 4,
+                    "theoreticalProbability": 0.9991823155432941,
+                    "successes": 1101,
+                    "shots": 32000,
+                    "measuredProbability": 0.03440625,
+                    "ciLow": 0.031781993200302845,
+                    "ciHigh": 0.037030506799697153,
+                    "expectedAttempts": 30.254650033957436,
+                    "expectedQuantumQueries": 151.2732501697872,
+                    "zeroSuccessMarkedItems": []
+                },
+                {
+                    "groverIterations": 5,
+                    "theoreticalProbability": 0.8596366611600389,
+                    "successes": 978,
+                    "shots": 32000,
+                    "measuredProbability": 0.0305625,
+                    "ciLow": 0.02808422636201859,
+                    "ciHigh": 0.03304077363798141,
+                    "expectedAttempts": 34.201203172769,
+                    "expectedQuantumQueries": 205.207219036614,
+                    "zeroSuccessMarkedItems": []
+                },
+                {
+                    "groverIterations": 6,
+                    "theoreticalProbability": 0.5458919990273899,
+                    "successes": 965,
+                    "shots": 32000,
+                    "measuredProbability": 0.03015625,
+                    "ciLow": 0.02769344060690279,
+                    "ciHigh": 0.032619059393097206,
+                    "expectedAttempts": 33.937464056215795,
+                    "expectedQuantumQueries": 237.56224839351057,
+                    "zeroSuccessMarkedItems": []
+                },
+                {
+                    "groverIterations": 7,
+                    "theoreticalProbability": 0.20991839986584915,
+                    "successes": 933,
+                    "shots": 32000,
+                    "measuredProbability": 0.02915625,
+                    "ciLow": 0.026733198599820557,
+                    "ciHigh": 0.03157930140017945,
+                    "expectedAttempts": 35.04287036097741,
+                    "expectedQuantumQueries": 280.3429628878193,
+                    "zeroSuccessMarkedItems": []
+                },
+                {
+                    "groverIterations": 8,
+                    "theoreticalProbability": 0.014453075769287534,
+                    "successes": 910,
+                    "shots": 32000,
+                    "measuredProbability": 0.0284375,
+                    "ciLow": 0.026044343485600592,
+                    "ciHigh": 0.03083065651439941,
+                    "expectedAttempts": 36.78940272887174,
+                    "expectedQuantumQueries": 331.10462455984566,
+                    "zeroSuccessMarkedItems": []
+                }
+            ]
+        }
+    ]
+}

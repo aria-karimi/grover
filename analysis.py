@@ -709,13 +709,177 @@ def saveE5Figure(directory, results, confidenceLevel):
     figure.savefig(directory / "queryAdvantageByNoise.pdf")
     plt.close(figure)
 
+def analyzeE6():
+    """Compare hardware success rates and query costs with the established baselines."""
+    directory = ROOT / "Findings" / "QuantumHardware"
+    confidenceLevel = config["measurement"]["confidenceLevel"]
+    searchSpaceSizes = sorted(int(N) for N in config["hardware"]["executionLimits"])
+    with open(ROOT / "Findings" / "E3_Noise" / "analysis.json", "r") as f:
+        simulations = {
+            row["searchSpaceSize"]: row["noiseResults"]
+            for row in json.load(f)["results"]
+        }
+    records = [
+        record
+        for N in searchSpaceSizes
+        for record in loadResults(f"QuantumHardware/N{N}")
+    ]
+    # Use None for the absent depolarization parameter when calling the simulation helpers.
+    bounds = expectedAttemptBounds(
+        [{**record, "depolarizingProbability": None} for record in records], confidenceLevel
+    )
+    groupedRecords = {}
+    for record in records:
+        key = (record["searchSpaceSize"], record["groverIterations"])
+        groupedRecords.setdefault(key, []).append(record)
+    results = []
+    for N in searchSpaceSizes:
+        kOpt = optimalIterations(N)
+        classicalQueries = (N + 1) / 2
+        measurements = []
+        attemptBounds = {}
+        for k in range(2 * kOpt + 1):
+            group = groupedRecords[(N, k)]
+            if sorted(record["markedItem"] for record in group) != list(range(N)):
+                raise ValueError(f"Expected one record per marked item for N={N}, k={k}.")
+            counts = [
+                (record["counts"].get(str(record["markedItem"]), 0), record["shots"])
+                for record in group
+            ]
+            zeroSuccessMarkedItems = [
+                record["markedItem"]
+                for record, (successes, _) in zip(group, counts)
+                if successes == 0
+            ]
+            # The marked item stays fixed during retries, as in E4.
+            expectedAttempts = (
+                mean(shots / successes for successes, shots in counts)
+                if not zeroSuccessMarkedItems else None
+            )
+            measurements.append({
+                "groverIterations": k,
+                "theoreticalProbability": idealSuccessProbability(N, k),
+                **summarizeNoise(counts, p = None, confidenceLevel = confidenceLevel),
+                "expectedAttempts": expectedAttempts,
+                "expectedQuantumQueries": (k + 1) * expectedAttempts if expectedAttempts is not None else None,
+                "zeroSuccessMarkedItems": zeroSuccessMarkedItems
+            })
+            attemptBounds[k] = bounds[(N, k, None)]
+        measuredPeak = max(measurements, key = lambda row: row["measuredProbability"])
+        results.append({
+            "searchSpaceSize": N,
+            "theoreticalOptimalIterations": kOpt,
+            "measuredOptimalIterations": measuredPeak["groverIterations"],
+            "expectedClassicalQueries": classicalQueries,
+            "queryComparison": summarizeBreakEven(measurements, attemptBounds, classicalQueries),
+            "measurements": measurements
+        })
+    with open(directory / "analysis.json", "w") as f:
+        json.dump({
+            "confidenceLevel": confidenceLevel,
+            "numberOfProbabilityIntervals": len(records),
+            "results": results
+        }, f, indent = 4)
+        f.write("\n")
+    saveE6Figure(directory / "Figures", results, simulations, confidenceLevel)
+    saveE6UncertaintyFigure(directory / "Figures", results, confidenceLevel)
+
+def plotE6Measurements(axis, measurements, confidenceLevel, baseline = 0):
+    """Plot hardware means and pointwise intervals relative to a baseline."""
+    probabilities = [row["measuredProbability"] for row in measurements]
+    axis.errorbar(
+        [row["groverIterations"] for row in measurements],
+        [value - baseline for value in probabilities],
+        yerr = [
+            [value - row["ciLow"] for value, row in zip(probabilities, measurements)],
+            [row["ciHigh"] - value for value, row in zip(probabilities, measurements)]
+        ],
+        fmt = "o-", color = "#172f4a", markersize = 3, capsize = 3.5, capthick = 0.8,
+        elinewidth = 1, zorder = 4, label = f"Hardware ({confidenceLevel:.0%} pointwise CI)"
+    )
+
+def saveE6Figure(directory, results, simulations, confidenceLevel):
+    """Plot hardware success rates against ideal theory and E3 controls."""
+    directory.mkdir(exist_ok = True)
+    numRows = (len(results) + 1) // 2
+    figure, axes = plt.subplots(
+        numRows, 2, sharey = True,
+        figsize = (7.8, 2.6 * numRows),
+        layout = "constrained"
+    )
+    for result, axis in zip(results, axes.flat):
+        N = result["searchSpaceSize"]
+        measurements = result["measurements"]
+        iterations = [row["groverIterations"] for row in measurements]
+        axis.plot(
+            iterations, [row["theoreticalProbability"] for row in measurements],
+            color = "#555555", linestyle = "--", label = "Ideal theory"
+        )
+        for series in simulations[N]:
+            p = series["depolarizingProbability"]
+            if p == 0:
+                continue
+            simulated = series["measurements"]
+            axis.plot(
+                [row["groverIterations"] for row in simulated],
+                [row["measuredProbability"] for row in simulated],
+                linewidth = 1.1, label = f"E3: p = {p:g}"
+            )
+        axis.axhline(
+            1 / N, color = "#555555",
+            linestyle = ":",
+            linewidth = 1,
+            label = "Chance (1/N)"
+        )
+        plotE6Measurements(axis, measurements, confidenceLevel)
+        axis.set_title(f"N = {N}", loc = "left")
+        axis.set_xticks(iterations)
+        axis.set_ylim(-0.025, 1.06)
+        axis.yaxis.set_major_formatter(PercentFormatter(xmax = 1))
+        axis.grid(axis = "y", alpha = 0.25)
+        axis.set_axisbelow(True)
+    if len(results) % 2:
+        axes.flat[-1].set_visible(False)
+    handles, labels = axes.flat[0].get_legend_handles_labels()
+    figure.legend(handles, labels, loc = "outside upper center", ncols = 3, frameon = False)
+    figure.supxlabel("Grover iterations")
+    figure.supylabel("Mean success probability")
+    figure.savefig(directory / "hardwareSuccessProbability.pdf")
+    plt.close(figure)
+
+def saveE6UncertaintyFigure(directory, results, confidenceLevel):
+    """Show shot uncertainty around the hardware gains over random guessing."""
+    numRows = (len(results) + 1) // 2
+    figure, axes = plt.subplots(
+        numRows, 2, figsize = (7.8, 2.6 * numRows), layout = "constrained"
+    )
+    for result, axis in zip(results, axes.flat):
+        N = result["searchSpaceSize"]
+        measurements = result["measurements"]
+        axis.axhline(0, color = "#555555", linestyle = ":", linewidth = 1, label = "Chance")
+        plotE6Measurements(axis, measurements, confidenceLevel, baseline = 1 / N)
+        axis.set_title(f"N = {N}", loc = "left")
+        axis.set_xticks([row["groverIterations"] for row in measurements])
+        axis.yaxis.set_major_formatter(PercentFormatter(xmax = 1, symbol = ""))
+        axis.grid(axis = "y", alpha = 0.25)
+        axis.set_axisbelow(True)
+    if len(results) % 2:
+        axes.flat[-1].set_visible(False)
+    handles, labels = axes.flat[0].get_legend_handles_labels()
+    figure.legend(handles, labels, loc = "outside upper center", ncols = 2, frameon = False)
+    figure.supxlabel("Grover iterations")
+    figure.supylabel("Success probability minus chance (percentage points)")
+    figure.savefig(directory / "hardwareSuccessAboveChance.pdf")
+    plt.close(figure)
+
 if __name__ == "__main__":
     analyses = {
         "E1": analyzeE1,
         "E2": analyzeE2,
         "E3": analyzeE3,
         "E4": analyzeE4,
-        "E5": analyzeE5
+        "E5": analyzeE5,
+        "E6": analyzeE6
     }
     parser = ArgumentParser(description = "Analyze saved Grover experiment results.")
     parser.add_argument(
